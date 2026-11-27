@@ -74,6 +74,7 @@ async function compareFoldScreenshot(localPngPath, refPngPath, diffOutPath) {
 async function main() {
   await fs.mkdir(path.join(COMP_DIR, "local-desktop"), { recursive: true });
   await fs.mkdir(path.join(COMP_DIR, "diffs"), { recursive: true });
+  await fs.mkdir(path.join(ROOT, "research", "reports"), { recursive: true });
 
   const server = spawn("npx", ["next", "start", "-p", "3456", "-H", "127.0.0.1"], {
     cwd: ROOT,
