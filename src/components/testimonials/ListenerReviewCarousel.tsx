@@ -42,7 +42,11 @@ export function ListenerReviewCarousel() {
 
                 <div className="testimonial-info-wrap">
                   <div style={{ display: "flex", flexDirection: "column", gap: "36px" }}>
-                    <div className="star-icon-list" aria-label={`${current.stars} out of 5 stars`}>
+                    <div
+                      className="star-icon-list"
+                      role="img"
+                      aria-label={`${current.stars} out of 5 stars`}
+                    >
                       {Array.from({ length: current.stars }).map((_, s) => (
                         <img
                           key={s}

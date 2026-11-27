@@ -221,7 +221,11 @@ async function main() {
 
     await browser.close();
   } finally {
-    server.kill();
+    if (process.platform === "win32" && server.pid) {
+      spawn("taskkill", ["/pid", String(server.pid), "/T", "/F"], { stdio: "ignore" });
+    } else {
+      server.kill();
+    }
   }
 }
 

@@ -5,9 +5,10 @@ import { ASSETS } from "@/lib/assets";
 interface EpisodeCardProps {
   episode: EpisodeRecord;
   variant?: "listing" | "carousel";
+  inert?: boolean;
 }
 
-export function EpisodeCard({ episode, variant = "listing" }: EpisodeCardProps) {
+export function EpisodeCard({ episode, variant = "listing", inert = false }: EpisodeCardProps) {
   return (
     <article
       className={`episode-card ${variant === "carousel" ? "episode-card--carousel" : ""}`}
@@ -39,6 +40,7 @@ export function EpisodeCard({ episode, variant = "listing" }: EpisodeCardProps) 
               <Link
                 href={`/episode/${episode.slug}`}
                 className="episode-cta-btn"
+                tabIndex={inert ? -1 : undefined}
               >
                 <span className="episode-cta-btn__text">Play Episode</span>
                 <span className="episode-cta-btn__overlay" aria-hidden="true" />

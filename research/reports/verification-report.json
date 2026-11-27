@@ -9,12 +9,12 @@
       "brokenImgs": [],
       "overflow": false,
       "nativeSelects": 0,
-      "scrollHeight": 12668,
+      "scrollHeight": 12738,
       "visualDiff": {
         "width": 1440,
         "height": 900,
-        "diffPixels": 222054,
-        "diffPercent": 17.13
+        "diffPixels": 91175,
+        "diffPercent": 7.04
       }
     },
     {
@@ -30,8 +30,8 @@
       "visualDiff": {
         "width": 1440,
         "height": 900,
-        "diffPixels": 11665,
-        "diffPercent": 0.9
+        "diffPixels": 6269,
+        "diffPercent": 0.48
       }
     },
     {
@@ -47,8 +47,8 @@
       "visualDiff": {
         "width": 1440,
         "height": 900,
-        "diffPixels": 135284,
-        "diffPercent": 10.44
+        "diffPixels": 123677,
+        "diffPercent": 9.54
       }
     },
     {
@@ -64,8 +64,8 @@
       "visualDiff": {
         "width": 1440,
         "height": 900,
-        "diffPixels": 44850,
-        "diffPercent": 3.46
+        "diffPixels": 32516,
+        "diffPercent": 2.51
       }
     },
     {
@@ -81,8 +81,8 @@
       "visualDiff": {
         "width": 1440,
         "height": 900,
-        "diffPixels": 12694,
-        "diffPercent": 0.98
+        "diffPixels": 1708,
+        "diffPercent": 0.13
       }
     },
     {
@@ -98,8 +98,8 @@
       "visualDiff": {
         "width": 1440,
         "height": 900,
-        "diffPixels": 112294,
-        "diffPercent": 8.66
+        "diffPixels": 100661,
+        "diffPercent": 7.77
       }
     },
     {
@@ -115,8 +115,8 @@
       "visualDiff": {
         "width": 1440,
         "height": 900,
-        "diffPixels": 38781,
-        "diffPercent": 2.99
+        "diffPixels": 30288,
+        "diffPercent": 2.34
       }
     },
     {
@@ -144,8 +144,8 @@
       "visualDiff": {
         "width": 1440,
         "height": 900,
-        "diffPixels": 128108,
-        "diffPercent": 9.88
+        "diffPixels": 118741,
+        "diffPercent": 9.16
       }
     },
     {
@@ -202,8 +202,8 @@
       "visualDiff": {
         "width": 1440,
         "height": 900,
-        "diffPixels": 81313,
-        "diffPercent": 6.27
+        "diffPixels": 80060,
+        "diffPercent": 6.18
       }
     },
     {
@@ -354,16 +354,6 @@
       "route": "/",
       "violations": [
         {
-          "id": "aria-hidden-focus",
-          "impact": "serious",
-          "nodes": 1
-        },
-        {
-          "id": "aria-prohibited-attr",
-          "impact": "serious",
-          "nodes": 1
-        },
-        {
           "id": "color-contrast",
           "impact": "serious",
           "nodes": 13
@@ -374,14 +364,9 @@
       "route": "/about",
       "violations": [
         {
-          "id": "aria-prohibited-attr",
-          "impact": "serious",
-          "nodes": 2
-        },
-        {
           "id": "color-contrast",
           "impact": "serious",
-          "nodes": 7
+          "nodes": 6
         }
       ]
     },

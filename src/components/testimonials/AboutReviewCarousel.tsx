@@ -31,7 +31,11 @@ export function AboutReviewCarousel({ heading }: { heading: string }) {
                 {pair.map((item) => (
                   <article key={item.id} className="about-review-card">
                     <div style={{ display: "flex", flexDirection: "column", gap: "30px" }}>
-                      <div className="star-icon-list" aria-label={`${item.stars} out of 5 stars`}>
+                      <div
+                        className="star-icon-list"
+                        role="img"
+                        aria-label={`${item.stars} out of 5 stars`}
+                      >
                         {Array.from({ length: item.stars }).map((_, s) => (
                           <img
                             key={s}

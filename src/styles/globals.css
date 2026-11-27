@@ -76,7 +76,6 @@ h6 {
   font-weight: 400;
   text-transform: uppercase;
   -webkit-text-stroke-color: var(--color-black);
-  paint-order: stroke fill;
 }
 
 .dim-heading--hero {
@@ -460,13 +459,13 @@ h6 {
    ========================================================================== */
 .home-hero-section {
   background-color: var(--color-listing-background);
-  min-height: calc(100vh - 70px);
+  min-height: 100vh;
   overflow: hidden;
   position: relative;
 }
 
 .home-hero-layout {
-  min-height: calc(100vh - 70px);
+  min-height: 100vh;
   padding-left: var(--space-7);
   padding-right: var(--space-7);
   padding-top: var(--space-10);
@@ -1600,7 +1599,7 @@ h6 {
 }
 
 .feature-text-item {
-  color: var(--color-text-muted);
+  color: #a3a3a3;
   font-size: var(--type-body);
   line-height: var(--lh-150);
   text-align: center;
@@ -2634,7 +2633,7 @@ h6 {
 }
 
 .about-paragraph {
-  color: var(--color-text-muted);
+  color: #a3a3a3;
   font-size: var(--type-body);
   line-height: var(--lh-130);
   font-weight: 400;

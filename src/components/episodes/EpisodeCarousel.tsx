@@ -53,6 +53,7 @@ export function EpisodeCarousel() {
                 key={`${dupIdx}-${ep.id}`}
                 episode={ep}
                 variant="carousel"
+                inert={dupIdx === 1}
               />
             ))}
           </div>
