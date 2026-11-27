@@ -1,0 +1,434 @@
+{
+  "routeResults": [
+    {
+      "id": "home",
+      "path": "/",
+      "status": 200,
+      "title": "Podlux - Podcast & Radio Broadcast",
+      "imgCount": 232,
+      "brokenImgs": [],
+      "overflow": false,
+      "nativeSelects": 0,
+      "scrollHeight": 12668,
+      "visualDiff": {
+        "width": 1440,
+        "height": 900,
+        "diffPixels": 222054,
+        "diffPercent": 17.13
+      }
+    },
+    {
+      "id": "about",
+      "path": "/about",
+      "status": 200,
+      "title": "About - Podlux",
+      "imgCount": 61,
+      "brokenImgs": [],
+      "overflow": false,
+      "nativeSelects": 0,
+      "scrollHeight": 7852,
+      "visualDiff": {
+        "width": 1440,
+        "height": 900,
+        "diffPixels": 11665,
+        "diffPercent": 0.9
+      }
+    },
+    {
+      "id": "episodes-index",
+      "path": "/episodes",
+      "status": 200,
+      "title": "Episodes - Podlux",
+      "imgCount": 63,
+      "brokenImgs": [],
+      "overflow": false,
+      "nativeSelects": 0,
+      "scrollHeight": 4976,
+      "visualDiff": {
+        "width": 1440,
+        "height": 900,
+        "diffPixels": 135284,
+        "diffPercent": 10.44
+      }
+    },
+    {
+      "id": "host",
+      "path": "/host",
+      "status": 200,
+      "title": "Host - Podlux",
+      "imgCount": 16,
+      "brokenImgs": [],
+      "overflow": false,
+      "nativeSelects": 0,
+      "scrollHeight": 3880,
+      "visualDiff": {
+        "width": 1440,
+        "height": 900,
+        "diffPixels": 44850,
+        "diffPercent": 3.46
+      }
+    },
+    {
+      "id": "price",
+      "path": "/price",
+      "status": 200,
+      "title": "Price - Podlux",
+      "imgCount": 26,
+      "brokenImgs": [],
+      "overflow": false,
+      "nativeSelects": 0,
+      "scrollHeight": 3716,
+      "visualDiff": {
+        "width": 1440,
+        "height": 900,
+        "diffPixels": 12694,
+        "diffPercent": 0.98
+      }
+    },
+    {
+      "id": "blog-index",
+      "path": "/blog",
+      "status": 200,
+      "title": "Blog - Podlux",
+      "imgCount": 14,
+      "brokenImgs": [],
+      "overflow": false,
+      "nativeSelects": 0,
+      "scrollHeight": 4022,
+      "visualDiff": {
+        "width": 1440,
+        "height": 900,
+        "diffPixels": 112294,
+        "diffPercent": 8.66
+      }
+    },
+    {
+      "id": "contact",
+      "path": "/contact",
+      "status": 200,
+      "title": "Contact - Podlux",
+      "imgCount": 3,
+      "brokenImgs": [],
+      "overflow": false,
+      "nativeSelects": 0,
+      "scrollHeight": 2804,
+      "visualDiff": {
+        "width": 1440,
+        "height": 900,
+        "diffPixels": 38781,
+        "diffPercent": 2.99
+      }
+    },
+    {
+      "id": "instructions",
+      "path": "/instructions",
+      "status": 200,
+      "title": "Instructions - Podlux",
+      "imgCount": 2,
+      "brokenImgs": [],
+      "overflow": false,
+      "nativeSelects": 0,
+      "scrollHeight": 10068,
+      "visualDiff": null
+    },
+    {
+      "id": "style-guide",
+      "path": "/style-guide",
+      "status": 200,
+      "title": "Style Guide - Podlux",
+      "imgCount": 3,
+      "brokenImgs": [],
+      "overflow": false,
+      "nativeSelects": 0,
+      "scrollHeight": 3725,
+      "visualDiff": {
+        "width": 1440,
+        "height": 900,
+        "diffPixels": 128108,
+        "diffPercent": 9.88
+      }
+    },
+    {
+      "id": "licenses",
+      "path": "/licenses",
+      "status": 200,
+      "title": "License - Podlux",
+      "imgCount": 2,
+      "brokenImgs": [],
+      "overflow": false,
+      "nativeSelects": 0,
+      "scrollHeight": 2498,
+      "visualDiff": null
+    },
+    {
+      "id": "changelog",
+      "path": "/changelog",
+      "status": 200,
+      "title": "Changelog - Podlux",
+      "imgCount": 2,
+      "brokenImgs": [],
+      "overflow": false,
+      "nativeSelects": 0,
+      "scrollHeight": 2449,
+      "visualDiff": null
+    },
+    {
+      "id": "401",
+      "path": "/401",
+      "status": 200,
+      "title": "401 - Podlux",
+      "imgCount": 3,
+      "brokenImgs": [],
+      "overflow": false,
+      "nativeSelects": 0,
+      "scrollHeight": 1736,
+      "visualDiff": {
+        "width": 1440,
+        "height": 900,
+        "diffPixels": 41850,
+        "diffPercent": 3.23
+      }
+    },
+    {
+      "id": "404",
+      "path": "/404",
+      "status": 404,
+      "title": "Podlux - Podcast & Radio Platform",
+      "imgCount": 2,
+      "brokenImgs": [],
+      "overflow": false,
+      "nativeSelects": 0,
+      "scrollHeight": 1736,
+      "visualDiff": {
+        "width": 1440,
+        "height": 900,
+        "diffPixels": 81313,
+        "diffPercent": 6.27
+      }
+    },
+    {
+      "id": "ep-01",
+      "path": "/episode/the-future-of-creativity-in-a-digital-world",
+      "status": 200,
+      "title": "The Future of Creativity in a Digital World - Podlux",
+      "imgCount": 27,
+      "brokenImgs": [],
+      "overflow": false,
+      "nativeSelects": 0,
+      "scrollHeight": 4179,
+      "visualDiff": null
+    },
+    {
+      "id": "ep-02",
+      "path": "/episode/building-ideas-into-successful-businesses",
+      "status": 200,
+      "title": "Building Ideas Into Successful Businesses - Podlux",
+      "imgCount": 27,
+      "brokenImgs": [],
+      "overflow": false,
+      "nativeSelects": 0,
+      "scrollHeight": 4179,
+      "visualDiff": null
+    },
+    {
+      "id": "ep-03",
+      "path": "/episode/lessons-from-failure-growth-and-success",
+      "status": 200,
+      "title": "Lessons From Failure, Growth, and Success - Podlux",
+      "imgCount": 27,
+      "brokenImgs": [],
+      "overflow": false,
+      "nativeSelects": 0,
+      "scrollHeight": 4179,
+      "visualDiff": null
+    },
+    {
+      "id": "ep-04",
+      "path": "/episode/finding-purpose-through-creativity-and-passion",
+      "status": 200,
+      "title": "Finding Purpose Through Creativity and Passion - Podlux",
+      "imgCount": 27,
+      "brokenImgs": [],
+      "overflow": false,
+      "nativeSelects": 0,
+      "scrollHeight": 4179,
+      "visualDiff": null
+    },
+    {
+      "id": "ep-05",
+      "path": "/episode/the-mindset-behind-meaningful-achievements",
+      "status": 200,
+      "title": "The Mindset Behind Meaningful Achievements - Podlux",
+      "imgCount": 27,
+      "brokenImgs": [],
+      "overflow": false,
+      "nativeSelects": 0,
+      "scrollHeight": 4179,
+      "visualDiff": null
+    },
+    {
+      "id": "blog-01",
+      "path": "/blog/what-weve-learned-along-the-way",
+      "status": 200,
+      "title": "The Power of a New Perspective - Podlux",
+      "imgCount": 11,
+      "brokenImgs": [],
+      "overflow": false,
+      "nativeSelects": 0,
+      "scrollHeight": 4352,
+      "visualDiff": null
+    },
+    {
+      "id": "blog-02",
+      "path": "/blog/ideas-that-can-change-your-perspective",
+      "status": 200,
+      "title": "How Can Small Ideas Create Big Changes? - Podlux",
+      "imgCount": 11,
+      "brokenImgs": [],
+      "overflow": false,
+      "nativeSelects": 0,
+      "scrollHeight": 4328,
+      "visualDiff": null
+    },
+    {
+      "id": "blog-03",
+      "path": "/blog/building-a-podcast-people-remember",
+      "status": 200,
+      "title": "Turning Challenges Into Opportunities - Podlux",
+      "imgCount": 11,
+      "brokenImgs": [],
+      "overflow": false,
+      "nativeSelects": 0,
+      "scrollHeight": 4273,
+      "visualDiff": null
+    },
+    {
+      "id": "blog-04",
+      "path": "/blog/behind-the-scenes-of-our-podcast",
+      "status": 200,
+      "title": "The Power of Creativity in Personal Growth - Podlux",
+      "imgCount": 11,
+      "brokenImgs": [],
+      "overflow": false,
+      "nativeSelects": 0,
+      "scrollHeight": 4321,
+      "visualDiff": null
+    },
+    {
+      "id": "blog-05",
+      "path": "/blog/lessons-from-our-most-inspiring-guests",
+      "status": 200,
+      "title": "How Daily Habits Shape Your Future - Podlux",
+      "imgCount": 11,
+      "brokenImgs": [],
+      "overflow": false,
+      "nativeSelects": 0,
+      "scrollHeight": 4352,
+      "visualDiff": null
+    },
+    {
+      "id": "blog-06",
+      "path": "/blog/the-power-of-meaningful-conversations",
+      "status": 200,
+      "title": "The Power of a Positive Mindset - Podlux",
+      "imgCount": 11,
+      "brokenImgs": [],
+      "overflow": false,
+      "nativeSelects": 0,
+      "scrollHeight": 4292,
+      "visualDiff": null
+    }
+  ],
+  "unknownStatus": 404,
+  "interactions": {
+    "featuredActiveTab": "true",
+    "faqExpanded": "true",
+    "newsletterStatusText": "Subscribed in local preview mode (configure NEWSLETTER_WEBHOOK_URL for live delivery).",
+    "contactStatusText": "Message recorded in local preview mode (configure CONTACT_WEBHOOK_URL for live delivery).",
+    "aboutVisionTitle": "Our Vision",
+    "mobileOverflow": false,
+    "mobileMenuExpanded": "true"
+  },
+  "axeSummary": [
+    {
+      "route": "/",
+      "violations": [
+        {
+          "id": "aria-hidden-focus",
+          "impact": "serious",
+          "nodes": 1
+        },
+        {
+          "id": "aria-prohibited-attr",
+          "impact": "serious",
+          "nodes": 1
+        },
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": 13
+        }
+      ]
+    },
+    {
+      "route": "/about",
+      "violations": [
+        {
+          "id": "aria-prohibited-attr",
+          "impact": "serious",
+          "nodes": 2
+        },
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": 7
+        }
+      ]
+    },
+    {
+      "route": "/episodes",
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": 5
+        }
+      ]
+    },
+    {
+      "route": "/contact",
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": 1
+        }
+      ]
+    },
+    {
+      "route": "/style-guide",
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": 1
+        }
+      ]
+    },
+    {
+      "route": "/401",
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": 2
+        }
+      ]
+    },
+    {
+      "route": "/404",
+      "violations": []
+    }
+  ],
+  "consoleErrors": []
+}
