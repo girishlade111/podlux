@@ -1,0 +1,170 @@
+[
+  {
+    "id": "home",
+    "localPath": "/",
+    "referenceUrl": "https://podlux.webflow.io/",
+    "pageType": "marketing",
+    "httpStatus": 200
+  },
+  {
+    "id": "about",
+    "localPath": "/about",
+    "referenceUrl": "https://podlux.webflow.io/about",
+    "pageType": "marketing",
+    "httpStatus": 200
+  },
+  {
+    "id": "episodes-index",
+    "localPath": "/episodes",
+    "referenceUrl": "https://podlux.webflow.io/episodes",
+    "pageType": "collection-index",
+    "httpStatus": 200
+  },
+  {
+    "id": "host",
+    "localPath": "/host",
+    "referenceUrl": "https://podlux.webflow.io/host",
+    "pageType": "marketing",
+    "httpStatus": 200
+  },
+  {
+    "id": "price",
+    "localPath": "/price",
+    "referenceUrl": "https://podlux.webflow.io/price",
+    "pageType": "marketing",
+    "httpStatus": 200
+  },
+  {
+    "id": "blog-index",
+    "localPath": "/blog",
+    "referenceUrl": "https://podlux.webflow.io/blog",
+    "pageType": "collection-index",
+    "httpStatus": 200
+  },
+  {
+    "id": "contact",
+    "localPath": "/contact",
+    "referenceUrl": "https://podlux.webflow.io/contact",
+    "pageType": "form",
+    "httpStatus": 200
+  },
+  {
+    "id": "instructions",
+    "localPath": "/instructions",
+    "referenceUrl": "https://podlux.webflow.io/instructions",
+    "pageType": "documentation",
+    "httpStatus": 200
+  },
+  {
+    "id": "style-guide",
+    "localPath": "/style-guide",
+    "referenceUrl": "https://podlux.webflow.io/style-guide",
+    "pageType": "documentation",
+    "httpStatus": 200
+  },
+  {
+    "id": "licenses",
+    "localPath": "/licenses",
+    "referenceUrl": "https://podlux.webflow.io/licenses",
+    "pageType": "documentation",
+    "httpStatus": 200
+  },
+  {
+    "id": "changelog",
+    "localPath": "/changelog",
+    "referenceUrl": "https://podlux.webflow.io/changelog",
+    "pageType": "documentation",
+    "httpStatus": 200
+  },
+  {
+    "id": "401",
+    "localPath": "/401",
+    "referenceUrl": "https://podlux.webflow.io/401",
+    "pageType": "utility",
+    "httpStatus": 200
+  },
+  {
+    "id": "404",
+    "localPath": "/404",
+    "referenceUrl": "https://podlux.webflow.io/404",
+    "pageType": "utility",
+    "httpStatus": 200
+  },
+  {
+    "id": "ep-01",
+    "localPath": "/episode/the-future-of-creativity-in-a-digital-world",
+    "referenceUrl": "https://podlux.webflow.io/episode/the-future-of-creativity-in-a-digital-world",
+    "pageType": "episode-detail",
+    "httpStatus": 200
+  },
+  {
+    "id": "ep-02",
+    "localPath": "/episode/building-ideas-into-successful-businesses",
+    "referenceUrl": "https://podlux.webflow.io/episode/building-ideas-into-successful-businesses",
+    "pageType": "episode-detail",
+    "httpStatus": 200
+  },
+  {
+    "id": "ep-03",
+    "localPath": "/episode/lessons-from-failure-growth-and-success",
+    "referenceUrl": "https://podlux.webflow.io/episode/lessons-from-failure-growth-and-success",
+    "pageType": "episode-detail",
+    "httpStatus": 200
+  },
+  {
+    "id": "ep-04",
+    "localPath": "/episode/finding-purpose-through-creativity-and-passion",
+    "referenceUrl": "https://podlux.webflow.io/episode/finding-purpose-through-creativity-and-passion",
+    "pageType": "episode-detail",
+    "httpStatus": 200
+  },
+  {
+    "id": "ep-05",
+    "localPath": "/episode/the-mindset-behind-meaningful-achievements",
+    "referenceUrl": "https://podlux.webflow.io/episode/the-mindset-behind-meaningful-achievements",
+    "pageType": "episode-detail",
+    "httpStatus": 200
+  },
+  {
+    "id": "blog-01",
+    "localPath": "/blog/what-weve-learned-along-the-way",
+    "referenceUrl": "https://podlux.webflow.io/blog/what-weve-learned-along-the-way",
+    "pageType": "blog-detail",
+    "httpStatus": 200
+  },
+  {
+    "id": "blog-02",
+    "localPath": "/blog/ideas-that-can-change-your-perspective",
+    "referenceUrl": "https://podlux.webflow.io/blog/ideas-that-can-change-your-perspective",
+    "pageType": "blog-detail",
+    "httpStatus": 200
+  },
+  {
+    "id": "blog-03",
+    "localPath": "/blog/building-a-podcast-people-remember",
+    "referenceUrl": "https://podlux.webflow.io/blog/building-a-podcast-people-remember",
+    "pageType": "blog-detail",
+    "httpStatus": 200
+  },
+  {
+    "id": "blog-04",
+    "localPath": "/blog/behind-the-scenes-of-our-podcast",
+    "referenceUrl": "https://podlux.webflow.io/blog/behind-the-scenes-of-our-podcast",
+    "pageType": "blog-detail",
+    "httpStatus": 200
+  },
+  {
+    "id": "blog-05",
+    "localPath": "/blog/lessons-from-our-most-inspiring-guests",
+    "referenceUrl": "https://podlux.webflow.io/blog/lessons-from-our-most-inspiring-guests",
+    "pageType": "blog-detail",
+    "httpStatus": 200
+  },
+  {
+    "id": "blog-06",
+    "localPath": "/blog/the-power-of-meaningful-conversations",
+    "referenceUrl": "https://podlux.webflow.io/blog/the-power-of-meaningful-conversations",
+    "pageType": "blog-detail",
+    "httpStatus": 200
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "assetGroup": "Fonts (Manrope, BBH Hegarty, Alfa Slab One)",
+    "licenseName": "SIL Open Font License 1.1",
+    "licenseUrl": "https://openfontlicense.org/",
+    "verificationStatus": "VERIFIED"
+  },
+  {
+    "assetGroup": "Studio & Episode Photography",
+    "licenseName": "Freepik License (Attribution: Designed by Freepik)",
+    "licenseUrl": "https://www.magnific.com/ai/docs/licenses-attribution",
+    "verificationStatus": "VERIFIED"
+  },
+  {
+    "assetGroup": "Host, Testimonial & Storyteller Portraits",
+    "licenseName": "Lummi AI License",
+    "licenseUrl": "https://www.lummi.ai/terms",
+    "verificationStatus": "VERIFIED"
+  },
+  {
+    "assetGroup": "Background Studio Video",
+    "licenseName": "Pexels License (ID 8068263)",
+    "licenseUrl": "https://www.pexels.com/video/man-talking-in-the-microphone-while-using-laptop-8068263/",
+    "verificationStatus": "VERIFIED"
+  },
+  {
+    "assetGroup": "Icons (MingCute, Heroicons, Meteor, Custom)",
+    "licenseName": "Apache 2.0 / MIT / Template",
+    "licenseUrl": "https://icon-sets.iconify.design/",
+    "verificationStatus": "VERIFIED"
+  }
+]

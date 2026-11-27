@@ -1,0 +1,62 @@
+[
+  {
+    "id": "disc-01",
+    "area": "Marketplace vs URLs",
+    "finding": "Official Marketplace lists 15 pages; 24 live navigable URLs verified (13 static + 5 episodes + 6 blogs).",
+    "status": "VERIFIED"
+  },
+  {
+    "id": "disc-02",
+    "area": "License Fonts",
+    "finding": "License page names Manrope and BBH Hegarty; Style Guide also names Geist and Alfa Slab One (wordmarks delivered as SVGs/WebP).",
+    "status": "VERIFIED"
+  },
+  {
+    "id": "disc-03",
+    "area": "Host Index",
+    "finding": "Host cards 04, 05, 06 all display '.04' on podlux.webflow.io/host.",
+    "status": "VERIFIED"
+  },
+  {
+    "id": "disc-04",
+    "area": "Episode Speakers",
+    "finding": "Listing cards show Edward Clarke, Daniel Thomas, Lucas Martin, William Henry, Amelia Rose; detail pages show America Rowland, Billy Vasquez, and Nicolas Barlow.",
+    "status": "VERIFIED"
+  },
+  {
+    "id": "disc-05",
+    "area": "Episode Body Copy",
+    "finding": "All 5 episode detail pages share identical 'Building a brand people trust' placeholder rich text.",
+    "status": "VERIFIED"
+  },
+  {
+    "id": "disc-06",
+    "area": "Audio Playback",
+    "finding": "Play Episode links route to /episode/[slug]; zero <audio> elements or media stream URLs exist on reference site.",
+    "status": "VERIFIED"
+  },
+  {
+    "id": "disc-07",
+    "area": "Blog CTA & Slugs",
+    "finding": "Blog card buttons read 'Book a Call' and navigate to /blog/[slug]; legacy slugs differ from card titles, and all 6 blog detail H1 headings display 'The Power of Meaningful Conversations.'",
+    "status": "VERIFIED"
+  },
+  {
+    "id": "disc-08",
+    "area": "Pricing Page Label",
+    "finding": "/price displays 'Recent Episodes' as its top section label instead of 'Pricing'.",
+    "status": "VERIFIED"
+  },
+  {
+    "id": "disc-09",
+    "area": "Newsletter Success Copy",
+    "finding": "Newsletter success box text reads 'Thank you for contacting us. We’ll get back to you shortly.'",
+    "status": "VERIFIED"
+  },
+  {
+    "id": "disc-10",
+    "area": "FAQ Claims",
+    "finding": "FAQ references Google Podcasts (legacy) and a guest application form on /host not present in DOM.",
+    "status": "VERIFIED"
+  }
+]

@@ -1,0 +1,81 @@
+{
+  "MarketingHeader": [
+    "logoPurple"
+  ],
+  "SiteFooter": [
+    "logoFooterWhite",
+    "footerBg"
+  ],
+  "PodcastHero": [
+    "heroWaveform",
+    "heroStarIcon",
+    "heroPurpleOutline",
+    "heroMicrophone",
+    "musicNotePurple",
+    "musicNoteOrange"
+  ],
+  "BroadcastTicker": [
+    "tickerSoundIcon"
+  ],
+  "GiantTypographyMarquee": [
+    "giantMarqueeSound",
+    "musicNoteOrange"
+  ],
+  "BackgroundPodcastVideo": [
+    "videoMp4",
+    "videoWebm",
+    "videoPoster",
+    "videoPauseIcon",
+    "videoPlayIcon"
+  ],
+  "EpisodeCard": [
+    "epSoundWhite",
+    "epChevrons",
+    "epClock",
+    "epMicSmall",
+    "epWatermarkMic",
+    "listenMarks",
+    "ep01Cover..ep05Cover"
+  ],
+  "FloatingPodcastGallery": [
+    "gallery01..gallery04"
+  ],
+  "FeaturedPodcastShowcase": [
+    "featuredBgGrid",
+    "featuredMain01..03",
+    "featuredSupport01..03"
+  ],
+  "HostCard": [
+    "hostCardBgRays",
+    "host01..host06"
+  ],
+  "PricingSection": [
+    "pricingSparkle",
+    "pricingCheck",
+    "pricingCross"
+  ],
+  "ListenerReviewCarousel": [
+    "reviewStar",
+    "reviewQuote",
+    "arrowLeft",
+    "arrowRight",
+    "homeReview01..04"
+  ],
+  "AboutReviewCarousel": [
+    "reviewStar",
+    "reviewQuote",
+    "arrowLeft",
+    "arrowRight",
+    "aboutReview01..06"
+  ],
+  "FAQSection": [
+    "faqArrow"
+  ],
+  "NewsletterPanel": [
+    "musicNotePurple",
+    "musicNoteOrange"
+  ],
+  "PasswordProtectionCard": [
+    "lock401"
+  ]
+}

@@ -1,0 +1,70 @@
+[
+  {
+    "id": "anim-lenis",
+    "name": "Lenis Smooth Scroll",
+    "technology": "Lenis 1.3.20 + ScrollTrigger",
+    "durationMs": 1500,
+    "easing": "(t) => 1 - Math.pow(1 - t, 3)",
+    "status": "VERIFIED"
+  },
+  {
+    "id": "anim-counter",
+    "name": "Statistics Counter",
+    "technology": "GSAP + ScrollTrigger",
+    "selector": ".counter",
+    "durationMs": 3000,
+    "easing": "power2.out",
+    "scrollStart": "top 85%",
+    "status": "VERIFIED"
+  },
+  {
+    "id": "anim-featured",
+    "name": "Featured Podcast Tab Change",
+    "technology": "GSAP Timeline",
+    "durationMs": 700,
+    "easing": "power3.out",
+    "imageFadeMs": 350,
+    "numberFadeMs": 300,
+    "status": "VERIFIED"
+  },
+  {
+    "id": "anim-hero-wave",
+    "name": "Hero Waveform Marquee",
+    "technology": "GSAP",
+    "durationMs": 28000,
+    "repeat": -1,
+    "status": "BROWSER-MEASURED"
+  },
+  {
+    "id": "anim-ticker",
+    "name": "Broadcast Topic Ticker",
+    "technology": "GSAP",
+    "durationMs": 24000,
+    "repeat": -1,
+    "status": "BROWSER-MEASURED"
+  },
+  {
+    "id": "anim-giant-marquee",
+    "name": "Giant 4-Row Typography Marquee",
+    "technology": "GSAP",
+    "durationMs": 28000,
+    "repeat": -1,
+    "status": "BROWSER-MEASURED"
+  },
+  {
+    "id": "anim-episode-carousel",
+    "name": "Homepage Episode Carousel",
+    "technology": "GSAP",
+    "durationMs": 42000,
+    "repeat": -1,
+    "status": "BROWSER-MEASURED"
+  },
+  {
+    "id": "anim-gallery",
+    "name": "Floating Gallery Entrance",
+    "technology": "GSAP + ScrollTrigger",
+    "durationMs": 1000,
+    "scrollStart": "top 80%",
+    "status": "BROWSER-MEASURED"
+  }
+]
