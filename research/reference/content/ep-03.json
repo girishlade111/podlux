@@ -1,0 +1,160 @@
+{
+  "title": "Lessons From Failure, Growth, and Success - Podlux - Webflow HTML website template",
+  "sections": [
+    {
+      "index": 0,
+      "className": "page-wrapper",
+      "textLen": 2426,
+      "textPreview": "About usPodcastsHostPricingBlogBook a CallAbout usPodcastsHostPricingBlogBook a CallEpisode 32hr 22minLessons From Failure, Growth, and SuccessNicolas BarlowEpisode DescriptionIn this episode of our p"
+    },
+    {
+      "index": 1,
+      "className": "",
+      "textLen": 0,
+      "textPreview": ""
+    }
+  ],
+  "episodes": [
+    {
+      "badge": "Episode 1",
+      "duration": "4hr 12min",
+      "title": "The Future of Creativity in a Digital World",
+      "ctaHref": "/episode/the-future-of-creativity-in-a-digital-world",
+      "ctaText": "Play Episode",
+      "speaker": "Edward Clarke",
+      "coverSrc": "https://cdn.prod.website-files.com/6af6ea277677c1a2aa85315d/6af6ebf01ff4560a0b5c22e5_One.webp",
+      "listenIcons": [
+        "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae7ff2bd883432b311c18f0_Icon%20Two.svg",
+        "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae7ff2bf56a03d13d55280c_Icon%20Four.svg",
+        "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae7ff2b4c5f5b90312cd5e6_Icon%20Three.svg",
+        "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae7ff2bd5d7d3e0a45b5651_Icon%20one.svg",
+        "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae7ff2be86c687666c2a9b5_Icon%20Five.svg"
+      ],
+      "otherIcons": [
+        {
+          "src": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6add96a7fc1021a5c26eaecf_White%20Icon.svg",
+          "className": "episod-sound-icon"
+        },
+        {
+          "src": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6add96e384aac2f5a36006fe_Arrow%20Icon.svg",
+          "className": ""
+        },
+        {
+          "src": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6add977657ea53ae58ee056d_Watch%20Icon.svg",
+          "className": "watch-icon"
+        },
+        {
+          "src": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6add9b367cf0487f2049d917_Micophone.svg",
+          "className": ""
+        },
+        {
+          "src": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae7ff2bd883432b311c18f0_Icon%20Two.svg",
+          "className": "icon-image"
+        },
+        {
+          "src": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae7ff2bf56a03d13d55280c_Icon%20Four.svg",
+          "className": "icon-image"
+        },
+        {
+          "src": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae7ff2b4c5f5b90312cd5e6_Icon%20Three.svg",
+          "className": "icon-image"
+        },
+        {
+          "src": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae7ff2bd5d7d3e0a45b5651_Icon%20one.svg",
+          "className": "icon-image"
+        },
+        {
+          "src": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae7ff2be86c687666c2a9b5_Icon%20Five.svg",
+          "className": "icon-image"
+        },
+        {
+          "src": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6add9bfe86ce994badcc7fc2_Micor%20Icon.svg",
+          "className": "micro-top-icon"
+        }
+      ]
+    },
+    {
+      "badge": "Episode 2",
+      "duration": "3hr 12min",
+      "title": "Building Ideas Into Successful Businesses",
+      "ctaHref": "/episode/building-ideas-into-successful-businesses",
+      "ctaText": "Play Episode",
+      "speaker": "Daniel Thomas",
+      "coverSrc": "https://cdn.prod.website-files.com/6af6ea277677c1a2aa85315d/6af6ec41e44fa3d6464faa1b_Image%20Two.webp",
+      "listenIcons": [
+        "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae7ff2bd883432b311c18f0_Icon%20Two.svg",
+        "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae7ff2bf56a03d13d55280c_Icon%20Four.svg",
+        "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae7ff2b4c5f5b90312cd5e6_Icon%20Three.svg",
+        "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae7ff2bd5d7d3e0a45b5651_Icon%20one.svg",
+        "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae7ff2be86c687666c2a9b5_Icon%20Five.svg"
+      ],
+      "otherIcons": [
+        {
+          "src": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6add96a7fc1021a5c26eaecf_White%20Icon.svg",
+          "className": "episod-sound-icon"
+        },
+        {
+          "src": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6add96e384aac2f5a36006fe_Arrow%20Icon.svg",
+          "className": ""
+        },
+        {
+          "src": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6add977657ea53ae58ee056d_Watch%20Icon.svg",
+          "className": "watch-icon"
+        },
+        {
+          "src": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6add9b367cf0487f2049d917_Micophone.svg",
+          "className": ""
+        },
+        {
+          "src": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae7ff2bd883432b311c18f0_Icon%20Two.svg",
+          "className": "icon-image"
+        },
+        {
+          "src": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae7ff2bf56a03d13d55280c_Icon%20Four.svg",
+          "className": "icon-image"
+        },
+        {
+          "src": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae7ff2b4c5f5b90312cd5e6_Icon%20Three.svg",
+          "className": "icon-image"
+        },
+        {
+          "src": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae7ff2bd5d7d3e0a45b5651_Icon%20one.svg",
+          "className": "icon-image"
+        },
+        {
+          "src": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae7ff2be86c687666c2a9b5_Icon%20Five.svg",
+          "className": "icon-image"
+        },
+        {
+          "src": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6add9bfe86ce994badcc7fc2_Micor%20Icon.svg",
+          "className": "micro-top-icon"
+        }
+      ]
+    }
+  ],
+  "hosts": [],
+  "pricing": [],
+  "faqs": [],
+  "blogs": [],
+  "testimonials": [],
+  "featured": [],
+  "richHtml": {
+    "episodeDetail": "<div class=\"episode-card-info-wrap two\" style=\"translate: none; rotate: none; scale: none; transform: translate3d(0px, 0%, 0px); opacity: 1;\"><div class=\"episod-top-box two\"><div class=\"episod-top-icon-box\"><div class=\"episod-icon-info-wrap\"><div class=\"round-box\"></div><div class=\"label-text episode\">Episode 3</div></div></div><div class=\"episod-info-wrap two\"><div class=\"episode-info-box\"><img src=\"https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6af7eb23c7280f9ee2c794c7_Time%20Icon.png\" loading=\"eager\" width=\"16\" height=\"16\" alt=\"Icon of a clock showing the time as approximately 10:10.\" class=\"watch-icon\"><div class=\"episode-text white\">2hr 22min</div></div><h1 class=\"episode-title\">Lessons From Failure, Growth, and Success</h1></div></div><div class=\"micor-info-box two\"><div class=\"micor-box\"><img src=\"https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6af7eb8561ae74f71bee12a7_White%20Icon%20Item.png\" loading=\"eager\" width=\"13\" height=\"18\" alt=\"White icon of a microphone with sound waves emitting upwards.\"><div class=\"micro-text white\">Nicolas Barlow</div></div></div></div><div class=\"episode-banner-image-box\" style=\"translate: none; rotate: none; scale: none; transform: translate3d(0px, 0%, 0px); opacity: 1;\"><img src=\"https://cdn.prod.website-files.com/6af6ea277677c1a2aa85315d/6af7ee0e78008228b62e4c83_Epid%20Three.webp\" loading=\"eager\" width=\"1336\" height=\"511\" alt=\"\" sizes=\"(max-width: 1439px) 100vw, 1336px\" srcset=\"https://cdn.prod.website-files.com/6af6ea277677c1a2aa85315d/6af7ee0e78008228b62e4c83_Epid%20Three-p-500.webp 500w, https://cdn.prod.website-files.com/6af6ea277677c1a2aa85315d/6af7ee0e78008228b62e4c83_Epid%20Three-p-800.webp 800w, https://cdn.prod.website-files.com/6af6ea277677c1a2aa85315d/6af7ee0e78008228b62e4c83_Epid%20Three-p-1080.webp 1080w, https://cdn.prod.website-files.com/6af6ea277677c1a2aa85315d/6af7ee0e78008228b62e4c83_Epid%20Three.webp 1336w\" class=\"episode-banner-image\"></div><div class=\"episode-rich w-richtext\"><h2>Episode Description</h2><p>In this episode of our podcast, we dive deep into the art and science of building a brand that people genuinely trust. Trust is the foundation of every successful business—without it, even the most innovative products struggle to connect with audiences. We explore practical strategies, proven techniques, and real-world examples of brands that have successfully created a loyal following. From understanding your audience’s core needs to crafting a consistent and authentic voice, we break down the steps that make a brand not just recognizable, but genuinely respected.</p><h2>The Power of Trust</h2><p>Trust is the foundation of every successful brand. Without it, even the most beautifully designed products or carefully crafted messages fall flat. In today’s crowded market, where consumers are bombarded with options and messages every single day, building a brand that people trust is not just a nice-to-have — it’s essential.</p><h2>Reliability Builds Reputation</h2><p>Another key component is reliability. A trusted brand delivers on its promises, every single time. Whether it’s shipping products on schedule, providing consistent service, or maintaining quality standards, reliability becomes the backbone of reputation. Consumers are more likely to recommend brands they can count on, and word-of-mouth remains one of the strongest tools in building long-term credibility.</p><h2>Trust is a Journey</h2><p>Building a brand that people trust isn’t an overnight process. It requires dedication, clear values, and a willingness to adapt while staying true to your core mission. But when done correctly, trust transforms casual customers into loyal advocates and elevates a brand beyond the competition. Every interaction, every message, and every product becomes an opportunity to reinforce and authenticity — the very pillars of trust.</p></div>",
+    "blogDetail": null,
+    "instructions": null,
+    "licenses": null,
+    "changelog": null,
+    "styleGuide": null,
+    "aboutHero": null,
+    "aboutInfo": null,
+    "aboutFeather": null,
+    "aboutJourney": null,
+    "contact": null,
+    "homeHero": null,
+    "homeAbout": null,
+    "homeMarquee": null,
+    "homeGallery": null,
+    "homeNewsletter": null,
+    "footer": "<div class=\"container\"><div class=\"footer-layout\" style=\"translate: none; rotate: none; scale: none; transform: translate3d(0px, 0%, 0px); opacity: 1;\"><div class=\"footer-menu-item-list\"><div class=\"footer-menu-item one\"><div class=\"footer-menu-box\"><div class=\"footer-menu-title\">Main Pages</div><div class=\"footer-menu-list\"><a href=\"/\" class=\"menu-item w-inline-block\"><div class=\"menu-link two\">Home</div><div class=\"menu-line two\" style=\"width: 0%;\"></div></a><a href=\"/about\" class=\"menu-item w-inline-block\"><div class=\"menu-link two\">About us</div><div class=\"menu-line two\" style=\"width: 0%;\"></div></a><a href=\"/episodes\" class=\"menu-item w-inline-block\"><div class=\"menu-link two\">Podcasts</div><div class=\"menu-line two\" style=\"width: 0%;\"></div></a><a href=\"/host\" class=\"menu-item w-inline-block\"><div class=\"menu-link two\">Host</div><div class=\"menu-line two\" style=\"width: 0%;\"></div></a><a href=\"/instructions\" class=\"menu-item w-inline-block\"><div class=\"menu-link two\">Instructions</div><div class=\"menu-line two\" style=\"width: 0%;\"></div></a></div></div></div><div class=\"footer-menu-item two\"><div class=\"footer-menu-box\"><div class=\"footer-menu-title\">Other Pages</div><div class=\"footer-menu-list\"><a href=\"/style-guide\" class=\"menu-item w-inline-block\"><div class=\"menu-link two\">Style Guide</div><div class=\"menu-line two\" style=\"width: 0%;\"></div></a><a href=\"/licenses\" class=\"menu-item w-inline-block\"><div class=\"menu-link two\">License</div><div class=\"menu-line two\" style=\"width: 0%;\"></div></a><a href=\"/changelog\" class=\"menu-item w-inline-block\"><div class=\"menu-link two\">Changelog</div><div class=\"menu-line two\" style=\"width: 0%;\"></div></a><a href=\"/401\" class=\"menu-item w-inline-block\"><div class=\"menu-link two\">Password Protection</div><div class=\"menu-line two\" style=\"width: 0%;\"></div></a><a href=\"/404\" class=\"menu-item w-inline-block\"><div class=\"menu-link two\">404</div><div class=\"menu-line two\" style=\"width: 0%;\"></div></a></div></div></div><div class=\"footer-menu-item three\"><div class=\"footer-menu-box\"><div class=\"footer-menu-title\">Information</div><div class=\"footer-menu-list\"><div class=\"menu-link-info\">Email: <a href=\"mailto:info@podlux.com\" class=\"menu-link-item\">info@podlux.com</a></div><div class=\"menu-link-info\">Phone: <a href=\"tel:(121)5685368\" class=\"menu-link-item\">(121) 568 5368</a></div></div></div></div></div><div class=\"footer-bottom\"><img width=\"1179\" height=\"221\" alt=\"Podlux logo\" src=\"https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6aed2e7b90bb60cd6d90a15b_1f06417d50215286899c9f1f76efd97f_Footer%20Logo%20Icon.svg\" loading=\"eager\" class=\"footer-logo\"></div><div class=\"footer-bottom info\"><div class=\"footer-bottom-text\">© Visioned and Crafted by&nbsp;&nbsp;<a href=\"https://flowgenstudio.framer.ai/\" target=\"_blank\" class=\"webflow-link\">Flowgen Studio</a>, Powered By&nbsp;&nbsp;<a href=\"https://webflow.com\" class=\"webflow-link\">Webflow</a><span>&nbsp;· Images designed by&nbsp;</span><a href=\"https://www.freepik.com\" class=\"webflow-link\">Freepik</a></div></div></div></div>"
+  }
+}

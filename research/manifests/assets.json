@@ -1,0 +1,4613 @@
+[
+  {
+    "id": "asset-001",
+    "sourceUrl": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6af831e3b85b58bb9a821f11_d2b95ce9863a2dc60b47302ac5678497_BG%20Image.png",
+    "originalFilename": "6af831e3b85b58bb9a821f11_d2b95ce9863a2dc60b47302ac5678497_BG Image.png",
+    "localFilename": "621ff82b_6af831e3b85b58bb9a821f11_d2b95ce9863a2dc60b47302ac5678497_BG_Image.png",
+    "referenceRoutes": [
+      "stylesheet"
+    ],
+    "discoveryTypes": [
+      "css-url"
+    ],
+    "mimeType": "image/png",
+    "originalFileSize": 114353,
+    "originalWidth": 5656,
+    "originalHeight": 289,
+    "hasTransparency": true,
+    "sha256": "0ae97e6d6cb7af54e96cae1f50f1143637e49a30991b43a4012f9232f6db0dc3",
+    "duplicateOf": null,
+    "masterPath": "assets-source/original/621ff82b_6af831e3b85b58bb9a821f11_d2b95ce9863a2dc60b47302ac5678497_BG_Image.png",
+    "deliveryPath": "/assets/cdn/621ff82b_6af831e3b85b58bb9a821f11_d2b95ce9863a2dc60b47302ac5678497_BG_Image.png",
+    "acquisitionStatus": "acquired"
+  },
+  {
+    "id": "asset-002",
+    "sourceUrl": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6afd9ab79fcbd42a6b5759d7_Footer%20Bog.webp",
+    "originalFilename": "6afd9ab79fcbd42a6b5759d7_Footer Bog.webp",
+    "localFilename": "d1a0c4cb_6afd9ab79fcbd42a6b5759d7_Footer_Bog.webp",
+    "referenceRoutes": [
+      "stylesheet"
+    ],
+    "discoveryTypes": [
+      "css-url"
+    ],
+    "mimeType": "image/webp",
+    "originalFileSize": 3926,
+    "originalWidth": 1440,
+    "originalHeight": 783,
+    "hasTransparency": false,
+    "sha256": "851e85f85d28c2e1710466b99a3dafdb08defb5f64a1224e0256ed3bc907561d",
+    "duplicateOf": null,
+    "masterPath": "assets-source/original/d1a0c4cb_6afd9ab79fcbd42a6b5759d7_Footer_Bog.webp",
+    "deliveryPath": "/assets/cdn/d1a0c4cb_6afd9ab79fcbd42a6b5759d7_Footer_Bog.webp",
+    "acquisitionStatus": "acquired"
+  },
+  {
+    "id": "asset-003",
+    "sourceUrl": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6aea8f6f1c60ec5428bbbcb0_Host%20Bg%20Image.webp",
+    "originalFilename": "6aea8f6f1c60ec5428bbbcb0_Host Bg Image.webp",
+    "localFilename": "fea7e46a_6aea8f6f1c60ec5428bbbcb0_Host_Bg_Image.webp",
+    "referenceRoutes": [
+      "stylesheet"
+    ],
+    "discoveryTypes": [
+      "css-url"
+    ],
+    "mimeType": "image/webp",
+    "originalFileSize": 1140,
+    "originalWidth": 352,
+    "originalHeight": 418,
+    "hasTransparency": true,
+    "sha256": "27c5bff41d4e6b46ce9ea039654904055cf378208267534a82bbde9609f8d81b",
+    "duplicateOf": null,
+    "masterPath": "assets-source/original/fea7e46a_6aea8f6f1c60ec5428bbbcb0_Host_Bg_Image.webp",
+    "deliveryPath": "/assets/cdn/fea7e46a_6aea8f6f1c60ec5428bbbcb0_Host_Bg_Image.webp",
+    "acquisitionStatus": "acquired"
+  },
+  {
+    "id": "asset-004",
+    "sourceUrl": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ad6bfc939d8c3b16a41609c_2442741209e3b8c3748c26cd58908543_Logo.svg",
+    "originalFilename": "6ad6bfc939d8c3b16a41609c_2442741209e3b8c3748c26cd58908543_Logo.svg",
+    "localFilename": "39fd8131_6ad6bfc939d8c3b16a41609c_2442741209e3b8c3748c26cd58908543_Logo.svg",
+    "referenceRoutes": [
+      "401",
+      "404",
+      "about",
+      "blog-01",
+      "blog-02",
+      "blog-03",
+      "blog-04",
+      "blog-05",
+      "blog-06",
+      "blog-index",
+      "changelog",
+      "contact",
+      "ep-01",
+      "ep-02",
+      "ep-03",
+      "ep-04",
+      "ep-05",
+      "episodes-index",
+      "home",
+      "host",
+      "instructions",
+      "licenses",
+      "price",
+      "style-guide"
+    ],
+    "discoveryTypes": [
+      "image",
+      "html-cdn"
+    ],
+    "mimeType": "image/svg+xml",
+    "originalFileSize": 3195,
+    "originalWidth": 126,
+    "originalHeight": 29,
+    "hasTransparency": null,
+    "sha256": "fb4aa0b062a26e74068f298b77cabd290cc512f05cd587530a8d52bf97d8e265",
+    "duplicateOf": null,
+    "masterPath": "assets-source/original/39fd8131_6ad6bfc939d8c3b16a41609c_2442741209e3b8c3748c26cd58908543_Logo.svg",
+    "deliveryPath": "/assets/cdn/39fd8131_6ad6bfc939d8c3b16a41609c_2442741209e3b8c3748c26cd58908543_Logo.svg",
+    "acquisitionStatus": "acquired"
+  },
+  {
+    "id": "asset-005",
+    "sourceUrl": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6af7f1e500c4433bf924e0e1_Lock%20Icon.webp",
+    "originalFilename": "6af7f1e500c4433bf924e0e1_Lock Icon.webp",
+    "localFilename": "461e6b8f_6af7f1e500c4433bf924e0e1_Lock_Icon.webp",
+    "referenceRoutes": [
+      "401"
+    ],
+    "discoveryTypes": [
+      "image",
+      "html-cdn"
+    ],
+    "mimeType": "image/webp",
+    "originalFileSize": 1032,
+    "originalWidth": 72,
+    "originalHeight": 72,
+    "hasTransparency": true,
+    "sha256": "52e2729aa989f9e1fc1f64e4832b05e736177ce9169698282455b72041ee677b",
+    "duplicateOf": null,
+    "masterPath": "assets-source/original/461e6b8f_6af7f1e500c4433bf924e0e1_Lock_Icon.webp",
+    "deliveryPath": "/assets/cdn/461e6b8f_6af7f1e500c4433bf924e0e1_Lock_Icon.webp",
+    "acquisitionStatus": "acquired"
+  },
+  {
+    "id": "asset-006",
+    "sourceUrl": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6aed2e7b90bb60cd6d90a15b_1f06417d50215286899c9f1f76efd97f_Footer%20Logo%20Icon.svg",
+    "originalFilename": "6aed2e7b90bb60cd6d90a15b_1f06417d50215286899c9f1f76efd97f_Footer Logo Icon.svg",
+    "localFilename": "e9be814b_6aed2e7b90bb60cd6d90a15b_1f06417d50215286899c9f1f76efd97f_Footer_Logo_Icon.svg",
+    "referenceRoutes": [
+      "401",
+      "404",
+      "about",
+      "blog-01",
+      "blog-02",
+      "blog-03",
+      "blog-04",
+      "blog-05",
+      "blog-06",
+      "blog-index",
+      "changelog",
+      "contact",
+      "ep-01",
+      "ep-02",
+      "ep-03",
+      "ep-04",
+      "ep-05",
+      "episodes-index",
+      "home",
+      "host",
+      "instructions",
+      "licenses",
+      "price",
+      "style-guide"
+    ],
+    "discoveryTypes": [
+      "image",
+      "html-cdn"
+    ],
+    "mimeType": "image/svg+xml",
+    "originalFileSize": 3193,
+    "originalWidth": 126,
+    "originalHeight": 29,
+    "hasTransparency": null,
+    "sha256": "e8436f47c640a2acf992799facf756307e469e75a71733b00e2f1402da012eb1",
+    "duplicateOf": null,
+    "masterPath": "assets-source/original/e9be814b_6aed2e7b90bb60cd6d90a15b_1f06417d50215286899c9f1f76efd97f_Footer_Logo_Icon.svg",
+    "deliveryPath": "/assets/cdn/e9be814b_6aed2e7b90bb60cd6d90a15b_1f06417d50215286899c9f1f76efd97f_Footer_Logo_Icon.svg",
+    "acquisitionStatus": "acquired"
+  },
+  {
+    "id": "asset-007",
+    "sourceUrl": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6af3fa4dc140a5e0d98307cb_About%20Banner%20Image.webp",
+    "originalFilename": "6af3fa4dc140a5e0d98307cb_About Banner Image.webp",
+    "localFilename": "7d84b516_6af3fa4dc140a5e0d98307cb_About_Banner_Image.webp",
+    "referenceRoutes": [
+      "about"
+    ],
+    "discoveryTypes": [
+      "image",
+      "image-srcset",
+      "html-cdn"
+    ],
+    "mimeType": "image/webp",
+    "originalFileSize": 116340,
+    "originalWidth": 1440,
+    "originalHeight": 730,
+    "hasTransparency": false,
+    "sha256": "0a953448f16f5ddfd17938eaeb89f2a3b06dbc67aff61c133757a3e8b7b4ed9b",
+    "duplicateOf": null,
+    "masterPath": "assets-source/original/7d84b516_6af3fa4dc140a5e0d98307cb_About_Banner_Image.webp",
+    "deliveryPath": "/assets/cdn/7d84b516_6af3fa4dc140a5e0d98307cb_About_Banner_Image.webp",
+    "acquisitionStatus": "acquired"
+  },
+  {
+    "id": "asset-008",
+    "sourceUrl": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6af3fa4dc140a5e0d98307cb_About%20Banner%20Image-p-500.webp",
+    "originalFilename": "6af3fa4dc140a5e0d98307cb_About Banner Image-p-500.webp",
+    "localFilename": "570eaffb_6af3fa4dc140a5e0d98307cb_About_Banner_Image-p-500.webp",
+    "referenceRoutes": [
+      "about"
+    ],
+    "discoveryTypes": [
+      "image-srcset",
+      "html-cdn"
+    ],
+    "mimeType": "image/webp",
+    "originalFileSize": 11686,
+    "originalWidth": 500,
+    "originalHeight": 253,
+    "hasTransparency": false,
+    "sha256": "25f8950a3d7d6a4734f1a5c295ab8e17f816d94f65e3d013041343227a0c38ed",
+    "duplicateOf": null,
+    "masterPath": "assets-source/original/570eaffb_6af3fa4dc140a5e0d98307cb_About_Banner_Image-p-500.webp",
+    "deliveryPath": "/assets/cdn/570eaffb_6af3fa4dc140a5e0d98307cb_About_Banner_Image-p-500.webp",
+    "acquisitionStatus": "acquired"
+  },
+  {
+    "id": "asset-009",
+    "sourceUrl": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6af3fa4dc140a5e0d98307cb_About%20Banner%20Image-p-800.webp",
+    "originalFilename": "6af3fa4dc140a5e0d98307cb_About Banner Image-p-800.webp",
+    "localFilename": "a86b3242_6af3fa4dc140a5e0d98307cb_About_Banner_Image-p-800.webp",
+    "referenceRoutes": [
+      "about"
+    ],
+    "discoveryTypes": [
+      "image-srcset",
+      "html-cdn"
+    ],
+    "mimeType": "image/webp",
+    "originalFileSize": 20610,
+    "originalWidth": 800,
+    "originalHeight": 406,
+    "hasTransparency": false,
+    "sha256": "fc5845f2b1800f1615d2a92f1e0687b1a884919ef7995b5e00017c2dbb99df90",
+    "duplicateOf": null,
+    "masterPath": "assets-source/original/a86b3242_6af3fa4dc140a5e0d98307cb_About_Banner_Image-p-800.webp",
+    "deliveryPath": "/assets/cdn/a86b3242_6af3fa4dc140a5e0d98307cb_About_Banner_Image-p-800.webp",
+    "acquisitionStatus": "acquired"
+  },
+  {
+    "id": "asset-010",
+    "sourceUrl": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6af3fa4dc140a5e0d98307cb_About%20Banner%20Image-p-1080.webp",
+    "originalFilename": "6af3fa4dc140a5e0d98307cb_About Banner Image-p-1080.webp",
+    "localFilename": "e4dc1147_6af3fa4dc140a5e0d98307cb_About_Banner_Image-p-1080.webp",
+    "referenceRoutes": [
+      "about"
+    ],
+    "discoveryTypes": [
+      "image-srcset",
+      "html-cdn"
+    ],
+    "mimeType": "image/webp",
+    "originalFileSize": 29162,
+    "originalWidth": 1080,
+    "originalHeight": 548,
+    "hasTransparency": false,
+    "sha256": "f61f6679497e5816ff756ce1bce1f58324138beeb943c7d34d7466e7d45524ad",
+    "duplicateOf": null,
+    "masterPath": "assets-source/original/e4dc1147_6af3fa4dc140a5e0d98307cb_About_Banner_Image-p-1080.webp",
+    "deliveryPath": "/assets/cdn/e4dc1147_6af3fa4dc140a5e0d98307cb_About_Banner_Image-p-1080.webp",
+    "acquisitionStatus": "acquired"
+  },
+  {
+    "id": "asset-011",
+    "sourceUrl": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ad9994c6d36a47e5ddef14e_Sound%20Icon.svg",
+    "originalFilename": "6ad9994c6d36a47e5ddef14e_Sound Icon.svg",
+    "localFilename": "10315f5f_6ad9994c6d36a47e5ddef14e_Sound_Icon.svg",
+    "referenceRoutes": [
+      "about",
+      "home"
+    ],
+    "discoveryTypes": [
+      "image",
+      "html-cdn"
+    ],
+    "mimeType": "image/svg+xml",
+    "originalFileSize": 7227,
+    "originalWidth": 30,
+    "originalHeight": 30,
+    "hasTransparency": null,
+    "sha256": "527b2549c4f1fe9ade6c59564c530af2ce63173d35e0b68218c0a412f0ca1b2e",
+    "duplicateOf": null,
+    "masterPath": "assets-source/original/10315f5f_6ad9994c6d36a47e5ddef14e_Sound_Icon.svg",
+    "deliveryPath": "/assets/cdn/10315f5f_6ad9994c6d36a47e5ddef14e_Sound_Icon.svg",
+    "acquisitionStatus": "acquired"
+  },
+  {
+    "id": "asset-012",
+    "sourceUrl": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ad99ddc9291300ea51b384a_Label%20Icon.svg",
+    "originalFilename": "6ad99ddc9291300ea51b384a_Label Icon.svg",
+    "localFilename": "a36e77f4_6ad99ddc9291300ea51b384a_Label_Icon.svg",
+    "referenceRoutes": [
+      "about",
+      "home"
+    ],
+    "discoveryTypes": [
+      "image",
+      "html-cdn"
+    ],
+    "mimeType": "image/svg+xml",
+    "originalFileSize": 3006,
+    "originalWidth": 14,
+    "originalHeight": 14,
+    "hasTransparency": null,
+    "sha256": "a43b15a783e795792af9e255d74f83104def20d4440f37ef6821a5102f342e97",
+    "duplicateOf": null,
+    "masterPath": "assets-source/original/a36e77f4_6ad99ddc9291300ea51b384a_Label_Icon.svg",
+    "deliveryPath": "/assets/cdn/a36e77f4_6ad99ddc9291300ea51b384a_Label_Icon.svg",
+    "acquisitionStatus": "acquired"
+  },
+  {
+    "id": "asset-013",
+    "sourceUrl": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6af3fe82ecc9702c7a097e53_Card%20Icon.svg",
+    "originalFilename": "6af3fe82ecc9702c7a097e53_Card Icon.svg",
+    "localFilename": "b62c2e3d_6af3fe82ecc9702c7a097e53_Card_Icon.svg",
+    "referenceRoutes": [
+      "about"
+    ],
+    "discoveryTypes": [
+      "image",
+      "html-cdn"
+    ],
+    "mimeType": "image/svg+xml",
+    "originalFileSize": 1971,
+    "originalWidth": 46,
+    "originalHeight": 44,
+    "hasTransparency": null,
+    "sha256": "039dce7e1633fafcda79587cf33e329bfc5322ad3214ece27656c5b7490a90de",
+    "duplicateOf": null,
+    "masterPath": "assets-source/original/b62c2e3d_6af3fe82ecc9702c7a097e53_Card_Icon.svg",
+    "deliveryPath": "/assets/cdn/b62c2e3d_6af3fe82ecc9702c7a097e53_Card_Icon.svg",
+    "acquisitionStatus": "acquired"
+  },
+  {
+    "id": "asset-014",
+    "sourceUrl": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6af40049364465a1feb2a7bd_Card%20Icon%20Two.svg",
+    "originalFilename": "6af40049364465a1feb2a7bd_Card Icon Two.svg",
+    "localFilename": "3722c61e_6af40049364465a1feb2a7bd_Card_Icon_Two.svg",
+    "referenceRoutes": [
+      "about"
+    ],
+    "discoveryTypes": [
+      "image",
+      "html-cdn"
+    ],
+    "mimeType": "image/svg+xml",
+    "originalFileSize": 27557,
+    "originalWidth": 46,
+    "originalHeight": 46,
+    "hasTransparency": null,
+    "sha256": "5d27f21152a74d661c257b94913bfacb396614ceda7c98c2b3a8346f92ed2491",
+    "duplicateOf": null,
+    "masterPath": "assets-source/original/3722c61e_6af40049364465a1feb2a7bd_Card_Icon_Two.svg",
+    "deliveryPath": "/assets/cdn/3722c61e_6af40049364465a1feb2a7bd_Card_Icon_Two.svg",
+    "acquisitionStatus": "acquired"
+  },
+  {
+    "id": "asset-015",
+    "sourceUrl": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6af4004486ed7e29e8dbf642_Card%20Icon%20Three.svg",
+    "originalFilename": "6af4004486ed7e29e8dbf642_Card Icon Three.svg",
+    "localFilename": "fa1084ee_6af4004486ed7e29e8dbf642_Card_Icon_Three.svg",
+    "referenceRoutes": [
+      "about"
+    ],
+    "discoveryTypes": [
+      "image",
+      "html-cdn"
+    ],
+    "mimeType": "image/svg+xml",
+    "originalFileSize": 925,
+    "originalWidth": 32,
+    "originalHeight": 42,
+    "hasTransparency": null,
+    "sha256": "3bbe09be22828850b8069b6199ebcc84097fd3627a739ac249b908ba5f34b2ba",
+    "duplicateOf": null,
+    "masterPath": "assets-source/original/fa1084ee_6af4004486ed7e29e8dbf642_Card_Icon_Three.svg",
+    "deliveryPath": "/assets/cdn/fa1084ee_6af4004486ed7e29e8dbf642_Card_Icon_Three.svg",
+    "acquisitionStatus": "acquired"
+  },
+  {
+    "id": "asset-016",
+    "sourceUrl": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6af950b51224a3892dd7bcf0_Mar%20Top.png",
+    "originalFilename": "6af950b51224a3892dd7bcf0_Mar Top.png",
+    "localFilename": "4dc2ba2d_6af950b51224a3892dd7bcf0_Mar_Top.png",
+    "referenceRoutes": [
+      "about",
+      "home"
+    ],
+    "discoveryTypes": [
+      "image",
+      "html-cdn"
+    ],
+    "mimeType": "image/png",
+    "originalFileSize": 2898,
+    "originalWidth": 1440,
+    "originalHeight": 88,
+    "hasTransparency": true,
+    "sha256": "6b4194a1370c4470c8f865a88200a9273f6a95825d620e2a22d2879f86f4c44e",
+    "duplicateOf": null,
+    "masterPath": "assets-source/original/4dc2ba2d_6af950b51224a3892dd7bcf0_Mar_Top.png",
+    "deliveryPath": "/assets/cdn/4dc2ba2d_6af950b51224a3892dd7bcf0_Mar_Top.png",
+    "acquisitionStatus": "acquired"
+  },
+  {
+    "id": "asset-017",
+    "sourceUrl": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6af950b579c0e4f0e73d7626_Mar%20Bottom.png",
+    "originalFilename": "6af950b579c0e4f0e73d7626_Mar Bottom.png",
+    "localFilename": "c10076fe_6af950b579c0e4f0e73d7626_Mar_Bottom.png",
+    "referenceRoutes": [
+      "about",
+      "home"
+    ],
+    "discoveryTypes": [
+      "image",
+      "html-cdn"
+    ],
+    "mimeType": "image/png",
+    "originalFileSize": 2863,
+    "originalWidth": 1440,
+    "originalHeight": 88,
+    "hasTransparency": true,
+    "sha256": "cfa3bbf190dc58b1fd883916a4f44fb2689d76164882aeea0d49b7ceb778512a",
+    "duplicateOf": null,
+    "masterPath": "assets-source/original/c10076fe_6af950b579c0e4f0e73d7626_Mar_Bottom.png",
+    "deliveryPath": "/assets/cdn/c10076fe_6af950b579c0e4f0e73d7626_Mar_Bottom.png",
+    "acquisitionStatus": "acquired"
+  },
+  {
+    "id": "asset-018",
+    "sourceUrl": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6b05a785000aec916bd0b4db_podlux-feature-award.svg",
+    "originalFilename": "6b05a785000aec916bd0b4db_podlux-feature-award.svg",
+    "localFilename": "a044da42_6b05a785000aec916bd0b4db_podlux-feature-award.svg",
+    "referenceRoutes": [
+      "about"
+    ],
+    "discoveryTypes": [
+      "image",
+      "html-cdn"
+    ],
+    "mimeType": "image/svg+xml",
+    "originalFileSize": 371,
+    "originalWidth": 28,
+    "originalHeight": 28,
+    "hasTransparency": null,
+    "sha256": "1598e19fe70e84b4588629d1d63fea362c9ed7901fc105c59f858d71b133264b",
+    "duplicateOf": null,
+    "masterPath": "assets-source/original/a044da42_6b05a785000aec916bd0b4db_podlux-feature-award.svg",
+    "deliveryPath": "/assets/cdn/a044da42_6b05a785000aec916bd0b4db_podlux-feature-award.svg",
+    "acquisitionStatus": "acquired"
+  },
+  {
+    "id": "asset-019",
+    "sourceUrl": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6b05a78574f7c6eeee60aa13_podlux-feature-shield.svg",
+    "originalFilename": "6b05a78574f7c6eeee60aa13_podlux-feature-shield.svg",
+    "localFilename": "9642df77_6b05a78574f7c6eeee60aa13_podlux-feature-shield.svg",
+    "referenceRoutes": [
+      "about"
+    ],
+    "discoveryTypes": [
+      "image",
+      "html-cdn"
+    ],
+    "mimeType": "image/svg+xml",
+    "originalFileSize": 331,
+    "originalWidth": 28,
+    "originalHeight": 28,
+    "hasTransparency": null,
+    "sha256": "7c2c4e3b484486a178ad4d5d9839be02d1900ef4064ee1efef597145e2ec9b1c",
+    "duplicateOf": null,
+    "masterPath": "assets-source/original/9642df77_6b05a78574f7c6eeee60aa13_podlux-feature-shield.svg",
+    "deliveryPath": "/assets/cdn/9642df77_6b05a78574f7c6eeee60aa13_podlux-feature-shield.svg",
+    "acquisitionStatus": "acquired"
+  },
+  {
+    "id": "asset-020",
+    "sourceUrl": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6b05a785000aec916bd0b4fe_podlux-feature-users.svg",
+    "originalFilename": "6b05a785000aec916bd0b4fe_podlux-feature-users.svg",
+    "localFilename": "c3491124_6b05a785000aec916bd0b4fe_podlux-feature-users.svg",
+    "referenceRoutes": [
+      "about"
+    ],
+    "discoveryTypes": [
+      "image",
+      "html-cdn"
+    ],
+    "mimeType": "image/svg+xml",
+    "originalFileSize": 582,
+    "originalWidth": 28,
+    "originalHeight": 28,
+    "hasTransparency": null,
+    "sha256": "aaff509cf983ca2dd726dd99da2c5e37d926588cf99e7bd6a0304b99b0c3ef52",
+    "duplicateOf": null,
+    "masterPath": "assets-source/original/c3491124_6b05a785000aec916bd0b4fe_podlux-feature-users.svg",
+    "deliveryPath": "/assets/cdn/c3491124_6b05a785000aec916bd0b4fe_podlux-feature-users.svg",
+    "acquisitionStatus": "acquired"
+  },
+  {
+    "id": "asset-021",
+    "sourceUrl": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6af53f87644a6e1125d6927a_Journy%20Image.webp",
+    "originalFilename": "6af53f87644a6e1125d6927a_Journy Image.webp",
+    "localFilename": "3425f3ef_6af53f87644a6e1125d6927a_Journy_Image.webp",
+    "referenceRoutes": [
+      "about"
+    ],
+    "discoveryTypes": [
+      "image",
+      "image-srcset",
+      "html-cdn"
+    ],
+    "mimeType": "image/webp",
+    "originalFileSize": 28050,
+    "originalWidth": 537,
+    "originalHeight": 508,
+    "hasTransparency": false,
+    "sha256": "819be1e76a30b66e9163231c99b48c2bab20970e025b83b62e55919d11f186cf",
+    "duplicateOf": null,
+    "masterPath": "assets-source/original/3425f3ef_6af53f87644a6e1125d6927a_Journy_Image.webp",
+    "deliveryPath": "/assets/cdn/3425f3ef_6af53f87644a6e1125d6927a_Journy_Image.webp",
+    "acquisitionStatus": "acquired"
+  },
+  {
+    "id": "asset-022",
+    "sourceUrl": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6af53f87644a6e1125d6927a_Journy%20Image-p-500.webp",
+    "originalFilename": "6af53f87644a6e1125d6927a_Journy Image-p-500.webp",
+    "localFilename": "7b219872_6af53f87644a6e1125d6927a_Journy_Image-p-500.webp",
+    "referenceRoutes": [
+      "about"
+    ],
+    "discoveryTypes": [
+      "image-srcset",
+      "html-cdn"
+    ],
+    "mimeType": "image/webp",
+    "originalFileSize": 25300,
+    "originalWidth": 500,
+    "originalHeight": 473,
+    "hasTransparency": false,
+    "sha256": "0be976499454ec53872c28b591af6e874a20404fc56209d8ac3d8976bf5a040e",
+    "duplicateOf": null,
+    "masterPath": "assets-source/original/7b219872_6af53f87644a6e1125d6927a_Journy_Image-p-500.webp",
+    "deliveryPath": "/assets/cdn/7b219872_6af53f87644a6e1125d6927a_Journy_Image-p-500.webp",
+    "acquisitionStatus": "acquired"
+  },
+  {
+    "id": "asset-023",
+    "sourceUrl": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6af00e2cf1f7f9c3e5b0ebee_Image%20Left%20Three.webp",
+    "originalFilename": "6af00e2cf1f7f9c3e5b0ebee_Image Left Three.webp",
+    "localFilename": "9b906bc9_6af00e2cf1f7f9c3e5b0ebee_Image_Left_Three.webp",
+    "referenceRoutes": [
+      "about",
+      "home"
+    ],
+    "discoveryTypes": [
+      "image",
+      "image-srcset",
+      "html-cdn"
+    ],
+    "mimeType": "image/webp",
+    "originalFileSize": 30732,
+    "originalWidth": 687,
+    "originalHeight": 669,
+    "hasTransparency": true,
+    "sha256": "d03f4746e5a61c174cc78eb1b097302a97c7fa32b1f46b908eddbf2999d9f7c9",
+    "duplicateOf": null,
+    "masterPath": "assets-source/original/9b906bc9_6af00e2cf1f7f9c3e5b0ebee_Image_Left_Three.webp",
+    "deliveryPath": "/assets/cdn/9b906bc9_6af00e2cf1f7f9c3e5b0ebee_Image_Left_Three.webp",
+    "acquisitionStatus": "acquired"
+  },
+  {
+    "id": "asset-024",
+    "sourceUrl": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6af00e2cf1f7f9c3e5b0ebee_Image%20Left%20Three-p-500.webp",
+    "originalFilename": "6af00e2cf1f7f9c3e5b0ebee_Image Left Three-p-500.webp",
+    "localFilename": "06c73587_6af00e2cf1f7f9c3e5b0ebee_Image_Left_Three-p-500.webp",
+    "referenceRoutes": [
+      "about",
+      "home"
+    ],
+    "discoveryTypes": [
+      "image-srcset",
+      "html-cdn"
+    ],
+    "mimeType": "image/webp",
+    "originalFileSize": 25092,
+    "originalWidth": 500,
+    "originalHeight": 487,
+    "hasTransparency": true,
+    "sha256": "db395c65421508e6c966b0d687f440cca5637ca7de4d46c89dca62e515d7981a",
+    "duplicateOf": null,
+    "masterPath": "assets-source/original/06c73587_6af00e2cf1f7f9c3e5b0ebee_Image_Left_Three-p-500.webp",
+    "deliveryPath": "/assets/cdn/06c73587_6af00e2cf1f7f9c3e5b0ebee_Image_Left_Three-p-500.webp",
+    "acquisitionStatus": "acquired"
+  },
+  {
+    "id": "asset-025",
+    "sourceUrl": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6b05a78522d768ba48597516_podlux-star.svg",
+    "originalFilename": "6b05a78522d768ba48597516_podlux-star.svg",
+    "localFilename": "5b25149a_6b05a78522d768ba48597516_podlux-star.svg",
+    "referenceRoutes": [
+      "about",
+      "home"
+    ],
+    "discoveryTypes": [
+      "image",
+      "html-cdn"
+    ],
+    "mimeType": "image/svg+xml",
+    "originalFileSize": 302,
+    "originalWidth": 15,
+    "originalHeight": 14,
+    "hasTransparency": null,
+    "sha256": "5e506d3337a4122a4dbc064594b38c0e915fa4fcddf8c24f8728bd1ae39c261c",
+    "duplicateOf": null,
+    "masterPath": "assets-source/original/5b25149a_6b05a78522d768ba48597516_podlux-star.svg",
+    "deliveryPath": "/assets/cdn/5b25149a_6b05a78522d768ba48597516_podlux-star.svg",
+    "acquisitionStatus": "acquired"
+  },
+  {
+    "id": "asset-026",
+    "sourceUrl": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6af542d2a8806f8d35025215_e1da37a2a89952184251c1d7b3247054_Imgae%20One.png",
+    "originalFilename": "6af542d2a8806f8d35025215_e1da37a2a89952184251c1d7b3247054_Imgae One.png",
+    "localFilename": "38d56b1e_6af542d2a8806f8d35025215_e1da37a2a89952184251c1d7b3247054_Imgae_One.png",
+    "referenceRoutes": [
+      "about"
+    ],
+    "discoveryTypes": [
+      "image",
+      "html-cdn"
+    ],
+    "mimeType": "image/png",
+    "originalFileSize": 5256,
+    "originalWidth": 49,
+    "originalHeight": 49,
+    "hasTransparency": true,
+    "sha256": "91901152fe5513de0dbd11c0078333ed648b48ad27fc23a0ea6fea92b3d6a8f9",
+    "duplicateOf": null,
+    "masterPath": "assets-source/original/38d56b1e_6af542d2a8806f8d35025215_e1da37a2a89952184251c1d7b3247054_Imgae_One.png",
+    "deliveryPath": "/assets/cdn/38d56b1e_6af542d2a8806f8d35025215_e1da37a2a89952184251c1d7b3247054_Imgae_One.png",
+    "acquisitionStatus": "acquired"
+  },
+  {
+    "id": "asset-027",
+    "sourceUrl": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6aeb4efc970096c683072e01_Qoutation%20Icon.svg",
+    "originalFilename": "6aeb4efc970096c683072e01_Qoutation Icon.svg",
+    "localFilename": "2de363c4_6aeb4efc970096c683072e01_Qoutation_Icon.svg",
+    "referenceRoutes": [
+      "about",
+      "home"
+    ],
+    "discoveryTypes": [
+      "image",
+      "html-cdn"
+    ],
+    "mimeType": "image/svg+xml",
+    "originalFileSize": 1313,
+    "originalWidth": 58,
+    "originalHeight": 49,
+    "hasTransparency": null,
+    "sha256": "db2d35397848819b4503ba152e2826f3a580a2ba023e756fea27d6d793ef63ad",
+    "duplicateOf": null,
+    "masterPath": "assets-source/original/2de363c4_6aeb4efc970096c683072e01_Qoutation_Icon.svg",
+    "deliveryPath": "/assets/cdn/2de363c4_6aeb4efc970096c683072e01_Qoutation_Icon.svg",
+    "acquisitionStatus": "acquired"
+  },
+  {
+    "id": "asset-028",
+    "sourceUrl": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6af542ce47907d0f958c334f_64e660ac0c1b9f6347911f2d867813f5_Image%20Two.png",
+    "originalFilename": "6af542ce47907d0f958c334f_64e660ac0c1b9f6347911f2d867813f5_Image Two.png",
+    "localFilename": "301fde65_6af542ce47907d0f958c334f_64e660ac0c1b9f6347911f2d867813f5_Image_Two.png",
+    "referenceRoutes": [
+      "about"
+    ],
+    "discoveryTypes": [
+      "image",
+      "html-cdn"
+    ],
+    "mimeType": "image/png",
+    "originalFileSize": 5418,
+    "originalWidth": 49,
+    "originalHeight": 49,
+    "hasTransparency": true,
+    "sha256": "ce811cf4d09e0f12aaf32cd2e18bc37cfcc1e6767a50429db99dab96e42403ed",
+    "duplicateOf": null,
+    "masterPath": "assets-source/original/301fde65_6af542ce47907d0f958c334f_64e660ac0c1b9f6347911f2d867813f5_Image_Two.png",
+    "deliveryPath": "/assets/cdn/301fde65_6af542ce47907d0f958c334f_64e660ac0c1b9f6347911f2d867813f5_Image_Two.png",
+    "acquisitionStatus": "acquired"
+  },
+  {
+    "id": "asset-029",
+    "sourceUrl": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6af54be6f1a1c823365d2c43_aca41be7e27f32324d31642474eba9a2_Image%20Three.png",
+    "originalFilename": "6af54be6f1a1c823365d2c43_aca41be7e27f32324d31642474eba9a2_Image Three.png",
+    "localFilename": "a13361d4_6af54be6f1a1c823365d2c43_aca41be7e27f32324d31642474eba9a2_Image_Three.png",
+    "referenceRoutes": [
+      "about"
+    ],
+    "discoveryTypes": [
+      "image",
+      "html-cdn"
+    ],
+    "mimeType": "image/png",
+    "originalFileSize": 5663,
+    "originalWidth": 49,
+    "originalHeight": 49,
+    "hasTransparency": true,
+    "sha256": "86195c0efabf27064aa7b7cd27e608e648d5f1453246e8bae084e13fcb6aba8c",
+    "duplicateOf": null,
+    "masterPath": "assets-source/original/a13361d4_6af54be6f1a1c823365d2c43_aca41be7e27f32324d31642474eba9a2_Image_Three.png",
+    "deliveryPath": "/assets/cdn/a13361d4_6af54be6f1a1c823365d2c43_aca41be7e27f32324d31642474eba9a2_Image_Three.png",
+    "acquisitionStatus": "acquired"
+  },
+  {
+    "id": "asset-030",
+    "sourceUrl": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6af54bd9ee940d6959fcd21e_c2218402da36ebb4a7a8ea51210c4fde_Image%20Six.png",
+    "originalFilename": "6af54bd9ee940d6959fcd21e_c2218402da36ebb4a7a8ea51210c4fde_Image Six.png",
+    "localFilename": "507d3ee6_6af54bd9ee940d6959fcd21e_c2218402da36ebb4a7a8ea51210c4fde_Image_Six.png",
+    "referenceRoutes": [
+      "about"
+    ],
+    "discoveryTypes": [
+      "image",
+      "html-cdn"
+    ],
+    "mimeType": "image/png",
+    "originalFileSize": 5719,
+    "originalWidth": 49,
+    "originalHeight": 49,
+    "hasTransparency": true,
+    "sha256": "3c1f28afcf451407c0f0f4487d4946594a0627daf1198f06f4df1d3219b30f42",
+    "duplicateOf": null,
+    "masterPath": "assets-source/original/507d3ee6_6af54bd9ee940d6959fcd21e_c2218402da36ebb4a7a8ea51210c4fde_Image_Six.png",
+    "deliveryPath": "/assets/cdn/507d3ee6_6af54bd9ee940d6959fcd21e_c2218402da36ebb4a7a8ea51210c4fde_Image_Six.png",
+    "acquisitionStatus": "acquired"
+  },
+  {
+    "id": "asset-031",
+    "sourceUrl": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6af54bdff1a1c823365d2b19_ace11ce3d9cb4b94db362ba39fe8c5e6_Image%20Five.png",
+    "originalFilename": "6af54bdff1a1c823365d2b19_ace11ce3d9cb4b94db362ba39fe8c5e6_Image Five.png",
+    "localFilename": "ba6266b0_6af54bdff1a1c823365d2b19_ace11ce3d9cb4b94db362ba39fe8c5e6_Image_Five.png",
+    "referenceRoutes": [
+      "about"
+    ],
+    "discoveryTypes": [
+      "image",
+      "html-cdn"
+    ],
+    "mimeType": "image/png",
+    "originalFileSize": 5786,
+    "originalWidth": 49,
+    "originalHeight": 49,
+    "hasTransparency": true,
+    "sha256": "0dcf5080e7ab669a64acec7ab17dd6011ccca11cd6aa13c6ecbbb4a63e511ec2",
+    "duplicateOf": null,
+    "masterPath": "assets-source/original/ba6266b0_6af54bdff1a1c823365d2b19_ace11ce3d9cb4b94db362ba39fe8c5e6_Image_Five.png",
+    "deliveryPath": "/assets/cdn/ba6266b0_6af54bdff1a1c823365d2b19_ace11ce3d9cb4b94db362ba39fe8c5e6_Image_Five.png",
+    "acquisitionStatus": "acquired"
+  },
+  {
+    "id": "asset-032",
+    "sourceUrl": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6af54be274e47a86a258720d_818ff6d9e43166ad967b7d8299d96a61_Image%20Four.png",
+    "originalFilename": "6af54be274e47a86a258720d_818ff6d9e43166ad967b7d8299d96a61_Image Four.png",
+    "localFilename": "02337147_6af54be274e47a86a258720d_818ff6d9e43166ad967b7d8299d96a61_Image_Four.png",
+    "referenceRoutes": [
+      "about"
+    ],
+    "discoveryTypes": [
+      "image",
+      "html-cdn"
+    ],
+    "mimeType": "image/png",
+    "originalFileSize": 5515,
+    "originalWidth": 49,
+    "originalHeight": 49,
+    "hasTransparency": true,
+    "sha256": "b8e9359352a72ed17faef2a0504c607e9ad265a2b12aa893f128c49c1aa0fc66",
+    "duplicateOf": null,
+    "masterPath": "assets-source/original/02337147_6af54be274e47a86a258720d_818ff6d9e43166ad967b7d8299d96a61_Image_Four.png",
+    "deliveryPath": "/assets/cdn/02337147_6af54be274e47a86a258720d_818ff6d9e43166ad967b7d8299d96a61_Image_Four.png",
+    "acquisitionStatus": "acquired"
+  },
+  {
+    "id": "asset-033",
+    "sourceUrl": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6b05a78581215f109d4dba16_podlux-arrow-left.svg",
+    "originalFilename": "6b05a78581215f109d4dba16_podlux-arrow-left.svg",
+    "localFilename": "c2d06e36_6b05a78581215f109d4dba16_podlux-arrow-left.svg",
+    "referenceRoutes": [
+      "about",
+      "home"
+    ],
+    "discoveryTypes": [
+      "image",
+      "html-cdn"
+    ],
+    "mimeType": "image/svg+xml",
+    "originalFileSize": 232,
+    "originalWidth": 17,
+    "originalHeight": 17,
+    "hasTransparency": null,
+    "sha256": "b422a602a5e5c88fa60d3ed4bf9106a929cd052ea5ff8dfb3339c277abe2e4e1",
+    "duplicateOf": null,
+    "masterPath": "assets-source/original/c2d06e36_6b05a78581215f109d4dba16_podlux-arrow-left.svg",
+    "deliveryPath": "/assets/cdn/c2d06e36_6b05a78581215f109d4dba16_podlux-arrow-left.svg",
+    "acquisitionStatus": "acquired"
+  },
+  {
+    "id": "asset-034",
+    "sourceUrl": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6b05a785000aec916bd0b4c8_podlux-arrow-right.svg",
+    "originalFilename": "6b05a785000aec916bd0b4c8_podlux-arrow-right.svg",
+    "localFilename": "55b8afab_6b05a785000aec916bd0b4c8_podlux-arrow-right.svg",
+    "referenceRoutes": [
+      "about",
+      "home"
+    ],
+    "discoveryTypes": [
+      "image",
+      "html-cdn"
+    ],
+    "mimeType": "image/svg+xml",
+    "originalFileSize": 225,
+    "originalWidth": 15,
+    "originalHeight": 10,
+    "hasTransparency": null,
+    "sha256": "0243bbc72d614d744d137c155a150f342c47bbfd397ed37e71ccf81188ab9645",
+    "duplicateOf": null,
+    "masterPath": "assets-source/original/55b8afab_6b05a785000aec916bd0b4c8_podlux-arrow-right.svg",
+    "deliveryPath": "/assets/cdn/55b8afab_6b05a785000aec916bd0b4c8_podlux-arrow-right.svg",
+    "acquisitionStatus": "acquired"
+  },
+  {
+    "id": "asset-035",
+    "sourceUrl": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6aed23fe643e646ea6ddd578_Arrwo%20Icon%20FAQ.svg",
+    "originalFilename": "6aed23fe643e646ea6ddd578_Arrwo Icon FAQ.svg",
+    "localFilename": "d189e822_6aed23fe643e646ea6ddd578_Arrwo_Icon_FAQ.svg",
+    "referenceRoutes": [
+      "about",
+      "blog-01",
+      "blog-02",
+      "blog-03",
+      "blog-04",
+      "blog-05",
+      "blog-06",
+      "blog-index",
+      "episodes-index",
+      "home",
+      "host",
+      "price"
+    ],
+    "discoveryTypes": [
+      "image",
+      "html-cdn"
+    ],
+    "mimeType": "image/svg+xml",
+    "originalFileSize": 224,
+    "originalWidth": 14,
+    "originalHeight": 8,
+    "hasTransparency": null,
+    "sha256": "433175d97a5697a053d45e9008eba2a86fd767f6d65e7261e0d9db50a88bd270",
+    "duplicateOf": null,
+    "masterPath": "assets-source/original/d189e822_6aed23fe643e646ea6ddd578_Arrwo_Icon_FAQ.svg",
+    "deliveryPath": "/assets/cdn/d189e822_6aed23fe643e646ea6ddd578_Arrwo_Icon_FAQ.svg",
+    "acquisitionStatus": "acquired"
+  },
+  {
+    "id": "asset-036",
+    "sourceUrl": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6aed295d16ce867181b8fb6e_Music%20Icon.svg",
+    "originalFilename": "6aed295d16ce867181b8fb6e_Music Icon.svg",
+    "localFilename": "97c039f4_6aed295d16ce867181b8fb6e_Music_Icon.svg",
+    "referenceRoutes": [
+      "about",
+      "home",
+      "host",
+      "price"
+    ],
+    "discoveryTypes": [
+      "image",
+      "html-cdn"
+    ],
+    "mimeType": "image/svg+xml",
+    "originalFileSize": 1411,
+    "originalWidth": 49,
+    "originalHeight": 87,
+    "hasTransparency": null,
+    "sha256": "9b9bbce912507b9cf0ee4dffe1fedd7be952f2854920bac17dc661c96d0195c2",
+    "duplicateOf": null,
+    "masterPath": "assets-source/original/97c039f4_6aed295d16ce867181b8fb6e_Music_Icon.svg",
+    "deliveryPath": "/assets/cdn/97c039f4_6aed295d16ce867181b8fb6e_Music_Icon.svg",
+    "acquisitionStatus": "acquired"
+  },
+  {
+    "id": "asset-037",
+    "sourceUrl": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6aed295a04aa34248fa31580_Music%20Icon%20Two.svg",
+    "originalFilename": "6aed295a04aa34248fa31580_Music Icon Two.svg",
+    "localFilename": "c9a6780c_6aed295a04aa34248fa31580_Music_Icon_Two.svg",
+    "referenceRoutes": [
+      "about",
+      "home",
+      "host",
+      "price"
+    ],
+    "discoveryTypes": [
+      "image",
+      "html-cdn"
+    ],
+    "mimeType": "image/svg+xml",
+    "originalFileSize": 1412,
+    "originalWidth": 92,
+    "originalHeight": 66,
+    "hasTransparency": null,
+    "sha256": "4bff271e61142e10b8ff014b4e5182e876725345cf2e9d3a7ce6803aeb37fb72",
+    "duplicateOf": null,
+    "masterPath": "assets-source/original/c9a6780c_6aed295a04aa34248fa31580_Music_Icon_Two.svg",
+    "deliveryPath": "/assets/cdn/c9a6780c_6aed295a04aa34248fa31580_Music_Icon_Two.svg",
+    "acquisitionStatus": "acquired"
+  },
+  {
+    "id": "asset-038",
+    "sourceUrl": "https://cdn.prod.website-files.com/6af6ea277677c1a2aa85315d/6af70a83168a74e89fe6ceec_Banner%20Six.webp",
+    "originalFilename": "6af70a83168a74e89fe6ceec_Banner Six.webp",
+    "localFilename": "15258785_6af70a83168a74e89fe6ceec_Banner_Six.webp",
+    "referenceRoutes": [
+      "blog-01"
+    ],
+    "discoveryTypes": [
+      "image",
+      "image-srcset",
+      "html-cdn"
+    ],
+    "mimeType": "image/webp",
+    "originalFileSize": 56938,
+    "originalWidth": 1336,
+    "originalHeight": 511,
+    "hasTransparency": false,
+    "sha256": "80488585f3181a78773b02cc038bcf5264023685f5b45bac51308b6e6ec27940",
+    "duplicateOf": null,
+    "masterPath": "assets-source/original/15258785_6af70a83168a74e89fe6ceec_Banner_Six.webp",
+    "deliveryPath": "/assets/cdn/15258785_6af70a83168a74e89fe6ceec_Banner_Six.webp",
+    "acquisitionStatus": "acquired"
+  },
+  {
+    "id": "asset-039",
+    "sourceUrl": "https://cdn.prod.website-files.com/6af6ea277677c1a2aa85315d/6af70a83168a74e89fe6ceec_Banner%20Six-p-500.webp",
+    "originalFilename": "6af70a83168a74e89fe6ceec_Banner Six-p-500.webp",
+    "localFilename": "066002e0_6af70a83168a74e89fe6ceec_Banner_Six-p-500.webp",
+    "referenceRoutes": [
+      "blog-01"
+    ],
+    "discoveryTypes": [
+      "image-srcset",
+      "html-cdn"
+    ],
+    "mimeType": "image/webp",
+    "originalFileSize": 15132,
+    "originalWidth": 500,
+    "originalHeight": 191,
+    "hasTransparency": false,
+    "sha256": "875d7f7f79df6de26c4c0a1556a7f18380be63c6fa1ac7f130cc8b7f53c8fd8a",
+    "duplicateOf": null,
+    "masterPath": "assets-source/original/066002e0_6af70a83168a74e89fe6ceec_Banner_Six-p-500.webp",
+    "deliveryPath": "/assets/cdn/066002e0_6af70a83168a74e89fe6ceec_Banner_Six-p-500.webp",
+    "acquisitionStatus": "acquired"
+  },
+  {
+    "id": "asset-040",
+    "sourceUrl": "https://cdn.prod.website-files.com/6af6ea277677c1a2aa85315d/6af70a83168a74e89fe6ceec_Banner%20Six-p-800.webp",
+    "originalFilename": "6af70a83168a74e89fe6ceec_Banner Six-p-800.webp",
+    "localFilename": "2e050a96_6af70a83168a74e89fe6ceec_Banner_Six-p-800.webp",
+    "referenceRoutes": [
+      "blog-01"
+    ],
+    "discoveryTypes": [
+      "image-srcset",
+      "html-cdn"
+    ],
+    "mimeType": "image/webp",
+    "originalFileSize": 29588,
+    "originalWidth": 800,
+    "originalHeight": 306,
+    "hasTransparency": false,
+    "sha256": "a4f25c61cf43ef8c80ecf442ecaf616f4ef3bbd38dd12e1a82a87790db8b11d6",
+    "duplicateOf": null,
+    "masterPath": "assets-source/original/2e050a96_6af70a83168a74e89fe6ceec_Banner_Six-p-800.webp",
+    "deliveryPath": "/assets/cdn/2e050a96_6af70a83168a74e89fe6ceec_Banner_Six-p-800.webp",
+    "acquisitionStatus": "acquired"
+  },
+  {
+    "id": "asset-041",
+    "sourceUrl": "https://cdn.prod.website-files.com/6af6ea277677c1a2aa85315d/6af70a83168a74e89fe6ceec_Banner%20Six-p-1080.webp",
+    "originalFilename": "6af70a83168a74e89fe6ceec_Banner Six-p-1080.webp",
+    "localFilename": "b53c8968_6af70a83168a74e89fe6ceec_Banner_Six-p-1080.webp",
+    "referenceRoutes": [
+      "blog-01"
+    ],
+    "discoveryTypes": [
+      "image-srcset",
+      "html-cdn"
+    ],
+    "mimeType": "image/webp",
+    "originalFileSize": 44654,
+    "originalWidth": 1080,
+    "originalHeight": 413,
+    "hasTransparency": false,
+    "sha256": "a54cfadc207cc7f3ca51f9eb7a23a12c43560ad8e1f093e34cbfd5714130abca",
+    "duplicateOf": null,
+    "masterPath": "assets-source/original/b53c8968_6af70a83168a74e89fe6ceec_Banner_Six-p-1080.webp",
+    "deliveryPath": "/assets/cdn/b53c8968_6af70a83168a74e89fe6ceec_Banner_Six-p-1080.webp",
+    "acquisitionStatus": "acquired"
+  },
+  {
+    "id": "asset-042",
+    "sourceUrl": "https://cdn.prod.website-files.com/6af6ea277677c1a2aa85315d/6afd9c9c8426cd4eaebd1783_One-p-500.jpeg",
+    "originalFilename": "6afd9c9c8426cd4eaebd1783_One-p-500.jpeg",
+    "localFilename": "9af3f202_6afd9c9c8426cd4eaebd1783_One-p-500.jpeg",
+    "referenceRoutes": [
+      "blog-01"
+    ],
+    "discoveryTypes": [
+      "image",
+      "image-srcset",
+      "html-cdn"
+    ],
+    "mimeType": "image/jpeg",
+    "originalFileSize": 36659,
+    "originalWidth": 500,
+    "originalHeight": 667,
+    "hasTransparency": false,
+    "sha256": "45e0d3f83a6c79d16d3ec50d685893f3bc1f84c26b145cf2705748f8443d9b2c",
+    "duplicateOf": null,
+    "masterPath": "assets-source/original/9af3f202_6afd9c9c8426cd4eaebd1783_One-p-500.jpeg",
+    "deliveryPath": "/assets/cdn/9af3f202_6afd9c9c8426cd4eaebd1783_One-p-500.jpeg",
+    "acquisitionStatus": "acquired"
+  },
+  {
+    "id": "asset-043",
+    "sourceUrl": "https://cdn.prod.website-files.com/6af6ea277677c1a2aa85315d/6afd9c9c8426cd4eaebd1783_One.jpeg",
+    "originalFilename": "6afd9c9c8426cd4eaebd1783_One.jpeg",
+    "localFilename": "75abf850_6afd9c9c8426cd4eaebd1783_One.jpeg",
+    "referenceRoutes": [
+      "blog-01"
+    ],
+    "discoveryTypes": [
+      "image",
+      "image-srcset",
+      "html-cdn"
+    ],
+    "mimeType": "image/jpeg",
+    "originalFileSize": 149000,
+    "originalWidth": 1200,
+    "originalHeight": 1600,
+    "hasTransparency": false,
+    "sha256": "53d3392624efae74e67adb6a7c92b2d72be7627c7ba20762027a0cf3c1b83347",
+    "duplicateOf": null,
+    "masterPath": "assets-source/original/75abf850_6afd9c9c8426cd4eaebd1783_One.jpeg",
+    "deliveryPath": "/assets/cdn/75abf850_6afd9c9c8426cd4eaebd1783_One.jpeg",
+    "acquisitionStatus": "acquired"
+  },
+  {
+    "id": "asset-044",
+    "sourceUrl": "https://cdn.prod.website-files.com/6af6ea277677c1a2aa85315d/6afd9c9c8426cd4eaebd1783_One-p-800.jpeg",
+    "originalFilename": "6afd9c9c8426cd4eaebd1783_One-p-800.jpeg",
+    "localFilename": "3b1dee3a_6afd9c9c8426cd4eaebd1783_One-p-800.jpeg",
+    "referenceRoutes": [
+      "blog-01"
+    ],
+    "discoveryTypes": [
+      "image-srcset",
+      "html-cdn"
+    ],
+    "mimeType": "image/jpeg",
+    "originalFileSize": 78788,
+    "originalWidth": 800,
+    "originalHeight": 1067,
+    "hasTransparency": false,
+    "sha256": "24e993b7df85e76ab4b8d68b1556577950908720ccc2d3c767416be8aab2096f",
+    "duplicateOf": null,
+    "masterPath": "assets-source/original/3b1dee3a_6afd9c9c8426cd4eaebd1783_One-p-800.jpeg",
+    "deliveryPath": "/assets/cdn/3b1dee3a_6afd9c9c8426cd4eaebd1783_One-p-800.jpeg",
+    "acquisitionStatus": "acquired"
+  },
+  {
+    "id": "asset-045",
+    "sourceUrl": "https://cdn.prod.website-files.com/6af6ea277677c1a2aa85315d/6afd9c9c8426cd4eaebd1783_One-p-1080.jpeg",
+    "originalFilename": "6afd9c9c8426cd4eaebd1783_One-p-1080.jpeg",
+    "localFilename": "9609a805_6afd9c9c8426cd4eaebd1783_One-p-1080.jpeg",
+    "referenceRoutes": [
+      "blog-01"
+    ],
+    "discoveryTypes": [
+      "image-srcset",
+      "html-cdn"
+    ],
+    "mimeType": "image/jpeg",
+    "originalFileSize": 127099,
+    "originalWidth": 1080,
+    "originalHeight": 1440,
+    "hasTransparency": false,
+    "sha256": "92452c9cbad1c9eccc822c9a7335e3087189f5d284b00a644e56e28c3daa1faa",
+    "duplicateOf": null,
+    "masterPath": "assets-source/original/9609a805_6afd9c9c8426cd4eaebd1783_One-p-1080.jpeg",
+    "deliveryPath": "/assets/cdn/9609a805_6afd9c9c8426cd4eaebd1783_One-p-1080.jpeg",
+    "acquisitionStatus": "acquired"
+  },
+  {
+    "id": "asset-046",
+    "sourceUrl": "https://cdn.prod.website-files.com/6af6ea277677c1a2aa85315d/6af70866ebfd079082887765_Rich%20Image.webp",
+    "originalFilename": "6af70866ebfd079082887765_Rich Image.webp",
+    "localFilename": "16ab0e43_6af70866ebfd079082887765_Rich_Image.webp",
+    "referenceRoutes": [
+      "blog-01",
+      "blog-02",
+      "blog-03",
+      "blog-04",
+      "blog-05",
+      "blog-06"
+    ],
+    "discoveryTypes": [
+      "image",
+      "html-cdn"
+    ],
+    "mimeType": "image/webp",
+    "originalFileSize": 12048,
+    "originalWidth": 746,
+    "originalHeight": 395,
+    "hasTransparency": false,
+    "sha256": "b783787f23ffbf81992cb4f35361b590f96720e00cd7e1e631c9c5367361c316",
+    "duplicateOf": null,
+    "masterPath": "assets-source/original/16ab0e43_6af70866ebfd079082887765_Rich_Image.webp",
+    "deliveryPath": "/assets/cdn/16ab0e43_6af70866ebfd079082887765_Rich_Image.webp",
+    "acquisitionStatus": "acquired"
+  },
+  {
+    "id": "asset-047",
+    "sourceUrl": "https://cdn.prod.website-files.com/6af6ea277677c1a2aa85315d/6af709e4d113813d628d4af4_Banner%20Five.webp",
+    "originalFilename": "6af709e4d113813d628d4af4_Banner Five.webp",
+    "localFilename": "3e36d2a9_6af709e4d113813d628d4af4_Banner_Five.webp",
+    "referenceRoutes": [
+      "blog-02"
+    ],
+    "discoveryTypes": [
+      "image",
+      "image-srcset",
+      "html-cdn"
+    ],
+    "mimeType": "image/webp",
+    "originalFileSize": 45018,
+    "originalWidth": 1336,
+    "originalHeight": 511,
+    "hasTransparency": false,
+    "sha256": "45720f36763029a59ba532ab083b8ca038bf9b290d3ae47e075f7c479abf13b0",
+    "duplicateOf": null,
+    "masterPath": "assets-source/original/3e36d2a9_6af709e4d113813d628d4af4_Banner_Five.webp",
+    "deliveryPath": "/assets/cdn/3e36d2a9_6af709e4d113813d628d4af4_Banner_Five.webp",
+    "acquisitionStatus": "acquired"
+  },
+  {
+    "id": "asset-048",
+    "sourceUrl": "https://cdn.prod.website-files.com/6af6ea277677c1a2aa85315d/6af709e4d113813d628d4af4_Banner%20Five-p-500.webp",
+    "originalFilename": "6af709e4d113813d628d4af4_Banner Five-p-500.webp",
+    "localFilename": "ccd76af3_6af709e4d113813d628d4af4_Banner_Five-p-500.webp",
+    "referenceRoutes": [
+      "blog-02"
+    ],
+    "discoveryTypes": [
+      "image-srcset",
+      "html-cdn"
+    ],
+    "mimeType": "image/webp",
+    "originalFileSize": 13796,
+    "originalWidth": 500,
+    "originalHeight": 191,
+    "hasTransparency": false,
+    "sha256": "6a637664b6d563657c28b0f613d5b33867ba3c7ee022d304b03a858ee4e25b0d",
+    "duplicateOf": null,
+    "masterPath": "assets-source/original/ccd76af3_6af709e4d113813d628d4af4_Banner_Five-p-500.webp",
+    "deliveryPath": "/assets/cdn/ccd76af3_6af709e4d113813d628d4af4_Banner_Five-p-500.webp",
+    "acquisitionStatus": "acquired"
+  },
+  {
+    "id": "asset-049",
+    "sourceUrl": "https://cdn.prod.website-files.com/6af6ea277677c1a2aa85315d/6af709e4d113813d628d4af4_Banner%20Five-p-800.webp",
+    "originalFilename": "6af709e4d113813d628d4af4_Banner Five-p-800.webp",
+    "localFilename": "87864a63_6af709e4d113813d628d4af4_Banner_Five-p-800.webp",
+    "referenceRoutes": [
+      "blog-02"
+    ],
+    "discoveryTypes": [
+      "image-srcset",
+      "html-cdn"
+    ],
+    "mimeType": "image/webp",
+    "originalFileSize": 26134,
+    "originalWidth": 800,
+    "originalHeight": 306,
+    "hasTransparency": false,
+    "sha256": "05633764000bbb798bfc52b465401373f29e91c7bccb6ca8da443737af3922e6",
+    "duplicateOf": null,
+    "masterPath": "assets-source/original/87864a63_6af709e4d113813d628d4af4_Banner_Five-p-800.webp",
+    "deliveryPath": "/assets/cdn/87864a63_6af709e4d113813d628d4af4_Banner_Five-p-800.webp",
+    "acquisitionStatus": "acquired"
+  },
+  {
+    "id": "asset-050",
+    "sourceUrl": "https://cdn.prod.website-files.com/6af6ea277677c1a2aa85315d/6af709e4d113813d628d4af4_Banner%20Five-p-1080.webp",
+    "originalFilename": "6af709e4d113813d628d4af4_Banner Five-p-1080.webp",
+    "localFilename": "100fb49e_6af709e4d113813d628d4af4_Banner_Five-p-1080.webp",
+    "referenceRoutes": [
+      "blog-02"
+    ],
+    "discoveryTypes": [
+      "image-srcset",
+      "html-cdn"
+    ],
+    "mimeType": "image/webp",
+    "originalFileSize": 38274,
+    "originalWidth": 1080,
+    "originalHeight": 413,
+    "hasTransparency": false,
+    "sha256": "841dd745ec6f3be01246590bfda8777bb783d69cf099b322dcb6588898228768",
+    "duplicateOf": null,
+    "masterPath": "assets-source/original/100fb49e_6af709e4d113813d628d4af4_Banner_Five-p-1080.webp",
+    "deliveryPath": "/assets/cdn/100fb49e_6af709e4d113813d628d4af4_Banner_Five-p-1080.webp",
+    "acquisitionStatus": "acquired"
+  },
+  {
+    "id": "asset-051",
+    "sourceUrl": "https://cdn.prod.website-files.com/6af6ea277677c1a2aa85315d/6afd9d413f5e3f89c7bfe383_Two-p-500.jpeg",
+    "originalFilename": "6afd9d413f5e3f89c7bfe383_Two-p-500.jpeg",
+    "localFilename": "eb2daaa4_6afd9d413f5e3f89c7bfe383_Two-p-500.jpeg",
+    "referenceRoutes": [
+      "blog-02"
+    ],
+    "discoveryTypes": [
+      "image",
+      "image-srcset",
+      "html-cdn"
+    ],
+    "mimeType": "image/jpeg",
+    "originalFileSize": 37872,
+    "originalWidth": 500,
+    "originalHeight": 667,
+    "hasTransparency": false,
+    "sha256": "80429d5c8e4cf81cd45d104019eeabb718dbe20f25d81e88909788813763a54b",
+    "duplicateOf": null,
+    "masterPath": "assets-source/original/eb2daaa4_6afd9d413f5e3f89c7bfe383_Two-p-500.jpeg",
+    "deliveryPath": "/assets/cdn/eb2daaa4_6afd9d413f5e3f89c7bfe383_Two-p-500.jpeg",
+    "acquisitionStatus": "acquired"
+  },
+  {
+    "id": "asset-052",
+    "sourceUrl": "https://cdn.prod.website-files.com/6af6ea277677c1a2aa85315d/6afd9d413f5e3f89c7bfe383_Two.jpeg",
+    "originalFilename": "6afd9d413f5e3f89c7bfe383_Two.jpeg",
+    "localFilename": "a1dcc281_6afd9d413f5e3f89c7bfe383_Two.jpeg",
+    "referenceRoutes": [
+      "blog-02"
+    ],
+    "discoveryTypes": [
+      "image",
+      "image-srcset",
+      "html-cdn"
+    ],
+    "mimeType": "image/jpeg",
+    "originalFileSize": 147706,
+    "originalWidth": 1200,
+    "originalHeight": 1600,
+    "hasTransparency": false,
+    "sha256": "24ceb0a46f5b200d7af74bc0fac863c63dfc77511b4178ee874c48c2ead18862",
+    "duplicateOf": null,
+    "masterPath": "assets-source/original/a1dcc281_6afd9d413f5e3f89c7bfe383_Two.jpeg",
+    "deliveryPath": "/assets/cdn/a1dcc281_6afd9d413f5e3f89c7bfe383_Two.jpeg",
+    "acquisitionStatus": "acquired"
+  },
+  {
+    "id": "asset-053",
+    "sourceUrl": "https://cdn.prod.website-files.com/6af6ea277677c1a2aa85315d/6afd9d413f5e3f89c7bfe383_Two-p-800.jpeg",
+    "originalFilename": "6afd9d413f5e3f89c7bfe383_Two-p-800.jpeg",
+    "localFilename": "44999293_6afd9d413f5e3f89c7bfe383_Two-p-800.jpeg",
+    "referenceRoutes": [
+      "blog-02"
+    ],
+    "discoveryTypes": [
+      "image-srcset",
+      "html-cdn"
+    ],
+    "mimeType": "image/jpeg",
+    "originalFileSize": 81099,
+    "originalWidth": 800,
+    "originalHeight": 1067,
+    "hasTransparency": false,
+    "sha256": "c204caf8a2d0d8026bb026578ea34ca2e64f7ac6362501c7b2967b22370b0b5a",
+    "duplicateOf": null,
+    "masterPath": "assets-source/original/44999293_6afd9d413f5e3f89c7bfe383_Two-p-800.jpeg",
+    "deliveryPath": "/assets/cdn/44999293_6afd9d413f5e3f89c7bfe383_Two-p-800.jpeg",
+    "acquisitionStatus": "acquired"
+  },
+  {
+    "id": "asset-054",
+    "sourceUrl": "https://cdn.prod.website-files.com/6af6ea277677c1a2aa85315d/6afd9d413f5e3f89c7bfe383_Two-p-1080.jpeg",
+    "originalFilename": "6afd9d413f5e3f89c7bfe383_Two-p-1080.jpeg",
+    "localFilename": "26f2e650_6afd9d413f5e3f89c7bfe383_Two-p-1080.jpeg",
+    "referenceRoutes": [
+      "blog-02"
+    ],
+    "discoveryTypes": [
+      "image-srcset",
+      "html-cdn"
+    ],
+    "mimeType": "image/jpeg",
+    "originalFileSize": 128768,
+    "originalWidth": 1080,
+    "originalHeight": 1440,
+    "hasTransparency": false,
+    "sha256": "c743fb226731af8c6c1027c99534026c4d6d333f4511efa2070084505826ca06",
+    "duplicateOf": null,
+    "masterPath": "assets-source/original/26f2e650_6afd9d413f5e3f89c7bfe383_Two-p-1080.jpeg",
+    "deliveryPath": "/assets/cdn/26f2e650_6afd9d413f5e3f89c7bfe383_Two-p-1080.jpeg",
+    "acquisitionStatus": "acquired"
+  },
+  {
+    "id": "asset-055",
+    "sourceUrl": "https://cdn.prod.website-files.com/6af6ea277677c1a2aa85315d/6af709add113813d628d2f6d_Banner%20Four.webp",
+    "originalFilename": "6af709add113813d628d2f6d_Banner Four.webp",
+    "localFilename": "48b881ff_6af709add113813d628d2f6d_Banner_Four.webp",
+    "referenceRoutes": [
+      "blog-03"
+    ],
+    "discoveryTypes": [
+      "image",
+      "image-srcset",
+      "html-cdn"
+    ],
+    "mimeType": "image/webp",
+    "originalFileSize": 78200,
+    "originalWidth": 1336,
+    "originalHeight": 511,
+    "hasTransparency": false,
+    "sha256": "ee3a64b69c17038161c8dba8a07993b9ab3619e5812c2516a83d8761d6188c35",
+    "duplicateOf": null,
+    "masterPath": "assets-source/original/48b881ff_6af709add113813d628d2f6d_Banner_Four.webp",
+    "deliveryPath": "/assets/cdn/48b881ff_6af709add113813d628d2f6d_Banner_Four.webp",
+    "acquisitionStatus": "acquired"
+  },
+  {
+    "id": "asset-056",
+    "sourceUrl": "https://cdn.prod.website-files.com/6af6ea277677c1a2aa85315d/6af709add113813d628d2f6d_Banner%20Four-p-500.webp",
+    "originalFilename": "6af709add113813d628d2f6d_Banner Four-p-500.webp",
+    "localFilename": "c7086d46_6af709add113813d628d2f6d_Banner_Four-p-500.webp",
+    "referenceRoutes": [
+      "blog-03"
+    ],
+    "discoveryTypes": [
+      "image-srcset",
+      "html-cdn"
+    ],
+    "mimeType": "image/webp",
+    "originalFileSize": 18800,
+    "originalWidth": 500,
+    "originalHeight": 191,
+    "hasTransparency": false,
+    "sha256": "3d5760a020cc0d945b190fa86ac250ddeef7d384c4a15d14f189533999d1d3f1",
+    "duplicateOf": null,
+    "masterPath": "assets-source/original/c7086d46_6af709add113813d628d2f6d_Banner_Four-p-500.webp",
+    "deliveryPath": "/assets/cdn/c7086d46_6af709add113813d628d2f6d_Banner_Four-p-500.webp",
+    "acquisitionStatus": "acquired"
+  },
+  {
+    "id": "asset-057",
+    "sourceUrl": "https://cdn.prod.website-files.com/6af6ea277677c1a2aa85315d/6af709add113813d628d2f6d_Banner%20Four-p-800.webp",
+    "originalFilename": "6af709add113813d628d2f6d_Banner Four-p-800.webp",
+    "localFilename": "8c63f882_6af709add113813d628d2f6d_Banner_Four-p-800.webp",
+    "referenceRoutes": [
+      "blog-03"
+    ],
+    "discoveryTypes": [
+      "image-srcset",
+      "html-cdn"
+    ],
+    "mimeType": "image/webp",
+    "originalFileSize": 39264,
+    "originalWidth": 800,
+    "originalHeight": 306,
+    "hasTransparency": false,
+    "sha256": "3ec8e91610cea368314a3cda103e599ab1c0acae43562ff5261cf1bd4cb36a09",
+    "duplicateOf": null,
+    "masterPath": "assets-source/original/8c63f882_6af709add113813d628d2f6d_Banner_Four-p-800.webp",
+    "deliveryPath": "/assets/cdn/8c63f882_6af709add113813d628d2f6d_Banner_Four-p-800.webp",
+    "acquisitionStatus": "acquired"
+  },
+  {
+    "id": "asset-058",
+    "sourceUrl": "https://cdn.prod.website-files.com/6af6ea277677c1a2aa85315d/6af709add113813d628d2f6d_Banner%20Four-p-1080.webp",
+    "originalFilename": "6af709add113813d628d2f6d_Banner Four-p-1080.webp",
+    "localFilename": "f785191a_6af709add113813d628d2f6d_Banner_Four-p-1080.webp",
+    "referenceRoutes": [
+      "blog-03"
+    ],
+    "discoveryTypes": [
+      "image-srcset",
+      "html-cdn"
+    ],
+    "mimeType": "image/webp",
+    "originalFileSize": 60326,
+    "originalWidth": 1080,
+    "originalHeight": 413,
+    "hasTransparency": false,
+    "sha256": "f18cbbd22474b0729db80e8b4b125b6a903ddbeb9ae8a5a9677219d507ff71b9",
+    "duplicateOf": null,
+    "masterPath": "assets-source/original/f785191a_6af709add113813d628d2f6d_Banner_Four-p-1080.webp",
+    "deliveryPath": "/assets/cdn/f785191a_6af709add113813d628d2f6d_Banner_Four-p-1080.webp",
+    "acquisitionStatus": "acquired"
+  },
+  {
+    "id": "asset-059",
+    "sourceUrl": "https://cdn.prod.website-files.com/6af6ea277677c1a2aa85315d/6afd9d75b868c7a33cc002a5_Three-p-500.jpeg",
+    "originalFilename": "6afd9d75b868c7a33cc002a5_Three-p-500.jpeg",
+    "localFilename": "9fdfc1e1_6afd9d75b868c7a33cc002a5_Three-p-500.jpeg",
+    "referenceRoutes": [
+      "blog-03"
+    ],
+    "discoveryTypes": [
+      "image",
+      "image-srcset",
+      "html-cdn"
+    ],
+    "mimeType": "image/jpeg",
+    "originalFileSize": 31321,
+    "originalWidth": 500,
+    "originalHeight": 667,
+    "hasTransparency": false,
+    "sha256": "a6eb8a975bbaa394a32549e28e824e615ea3475adf597a1b469259e2ff9e378c",
+    "duplicateOf": null,
+    "masterPath": "assets-source/original/9fdfc1e1_6afd9d75b868c7a33cc002a5_Three-p-500.jpeg",
+    "deliveryPath": "/assets/cdn/9fdfc1e1_6afd9d75b868c7a33cc002a5_Three-p-500.jpeg",
+    "acquisitionStatus": "acquired"
+  },
+  {
+    "id": "asset-060",
+    "sourceUrl": "https://cdn.prod.website-files.com/6af6ea277677c1a2aa85315d/6afd9d75b868c7a33cc002a5_Three.jpeg",
+    "originalFilename": "6afd9d75b868c7a33cc002a5_Three.jpeg",
+    "localFilename": "0c284a72_6afd9d75b868c7a33cc002a5_Three.jpeg",
+    "referenceRoutes": [
+      "blog-03"
+    ],
+    "discoveryTypes": [
+      "image",
+      "image-srcset",
+      "html-cdn"
+    ],
+    "mimeType": "image/jpeg",
+    "originalFileSize": 128794,
+    "originalWidth": 1200,
+    "originalHeight": 1600,
+    "hasTransparency": false,
+    "sha256": "b51cacd5b8987c5b8c0cdb41b9dc047b9170ebb9f97f829118aeca235f9036ac",
+    "duplicateOf": null,
+    "masterPath": "assets-source/original/0c284a72_6afd9d75b868c7a33cc002a5_Three.jpeg",
+    "deliveryPath": "/assets/cdn/0c284a72_6afd9d75b868c7a33cc002a5_Three.jpeg",
+    "acquisitionStatus": "acquired"
+  },
+  {
+    "id": "asset-061",
+    "sourceUrl": "https://cdn.prod.website-files.com/6af6ea277677c1a2aa85315d/6afd9d75b868c7a33cc002a5_Three-p-800.jpeg",
+    "originalFilename": "6afd9d75b868c7a33cc002a5_Three-p-800.jpeg",
+    "localFilename": "a4489616_6afd9d75b868c7a33cc002a5_Three-p-800.jpeg",
+    "referenceRoutes": [
+      "blog-03"
+    ],
+    "discoveryTypes": [
+      "image-srcset",
+      "html-cdn"
+    ],
+    "mimeType": "image/jpeg",
+    "originalFileSize": 68947,
+    "originalWidth": 800,
+    "originalHeight": 1067,
+    "hasTransparency": false,
+    "sha256": "b7c9e252717e1109b668529e6541678a4192becb09b3828c6b2e57eaef5395a1",
+    "duplicateOf": null,
+    "masterPath": "assets-source/original/a4489616_6afd9d75b868c7a33cc002a5_Three-p-800.jpeg",
+    "deliveryPath": "/assets/cdn/a4489616_6afd9d75b868c7a33cc002a5_Three-p-800.jpeg",
+    "acquisitionStatus": "acquired"
+  },
+  {
+    "id": "asset-062",
+    "sourceUrl": "https://cdn.prod.website-files.com/6af6ea277677c1a2aa85315d/6afd9d75b868c7a33cc002a5_Three-p-1080.jpeg",
+    "originalFilename": "6afd9d75b868c7a33cc002a5_Three-p-1080.jpeg",
+    "localFilename": "475f762f_6afd9d75b868c7a33cc002a5_Three-p-1080.jpeg",
+    "referenceRoutes": [
+      "blog-03"
+    ],
+    "discoveryTypes": [
+      "image-srcset",
+      "html-cdn"
+    ],
+    "mimeType": "image/jpeg",
+    "originalFileSize": 111326,
+    "originalWidth": 1080,
+    "originalHeight": 1440,
+    "hasTransparency": false,
+    "sha256": "53a4b55ba08503c4119792312fff991e5048d568b914a40b67f17d808962e01e",
+    "duplicateOf": null,
+    "masterPath": "assets-source/original/475f762f_6afd9d75b868c7a33cc002a5_Three-p-1080.jpeg",
+    "deliveryPath": "/assets/cdn/475f762f_6afd9d75b868c7a33cc002a5_Three-p-1080.jpeg",
+    "acquisitionStatus": "acquired"
+  },
+  {
+    "id": "asset-063",
+    "sourceUrl": "https://cdn.prod.website-files.com/6af6ea277677c1a2aa85315d/6af70979ccd067747862b9f7_Banner%20Three.webp",
+    "originalFilename": "6af70979ccd067747862b9f7_Banner Three.webp",
+    "localFilename": "5afceccb_6af70979ccd067747862b9f7_Banner_Three.webp",
+    "referenceRoutes": [
+      "blog-04"
+    ],
+    "discoveryTypes": [
+      "image",
+      "image-srcset",
+      "html-cdn"
+    ],
+    "mimeType": "image/webp",
+    "originalFileSize": 28086,
+    "originalWidth": 1336,
+    "originalHeight": 511,
+    "hasTransparency": false,
+    "sha256": "9e827b3e361ab18a3741e2cd81b47a947c473befdf21598baed00366899555cb",
+    "duplicateOf": null,
+    "masterPath": "assets-source/original/5afceccb_6af70979ccd067747862b9f7_Banner_Three.webp",
+    "deliveryPath": "/assets/cdn/5afceccb_6af70979ccd067747862b9f7_Banner_Three.webp",
+    "acquisitionStatus": "acquired"
+  },
+  {
+    "id": "asset-064",
+    "sourceUrl": "https://cdn.prod.website-files.com/6af6ea277677c1a2aa85315d/6af70979ccd067747862b9f7_Banner%20Three-p-500.webp",
+    "originalFilename": "6af70979ccd067747862b9f7_Banner Three-p-500.webp",
+    "localFilename": "56c93a23_6af70979ccd067747862b9f7_Banner_Three-p-500.webp",
+    "referenceRoutes": [
+      "blog-04"
+    ],
+    "discoveryTypes": [
+      "image-srcset",
+      "html-cdn"
+    ],
+    "mimeType": "image/webp",
+    "originalFileSize": 10050,
+    "originalWidth": 500,
+    "originalHeight": 191,
+    "hasTransparency": false,
+    "sha256": "1382483fdabd97db83774cf660b916cff1aaf3ef5c40afa9c5979659498deee2",
+    "duplicateOf": null,
+    "masterPath": "assets-source/original/56c93a23_6af70979ccd067747862b9f7_Banner_Three-p-500.webp",
+    "deliveryPath": "/assets/cdn/56c93a23_6af70979ccd067747862b9f7_Banner_Three-p-500.webp",
+    "acquisitionStatus": "acquired"
+  },
+  {
+    "id": "asset-065",
+    "sourceUrl": "https://cdn.prod.website-files.com/6af6ea277677c1a2aa85315d/6af70979ccd067747862b9f7_Banner%20Three-p-800.webp",
+    "originalFilename": "6af70979ccd067747862b9f7_Banner Three-p-800.webp",
+    "localFilename": "03cf3444_6af70979ccd067747862b9f7_Banner_Three-p-800.webp",
+    "referenceRoutes": [
+      "blog-04"
+    ],
+    "discoveryTypes": [
+      "image-srcset",
+      "html-cdn"
+    ],
+    "mimeType": "image/webp",
+    "originalFileSize": 19008,
+    "originalWidth": 800,
+    "originalHeight": 306,
+    "hasTransparency": false,
+    "sha256": "30c599b310d59508fad0417df3dfb0b57f84fbe39589a269b47ce70f612fb627",
+    "duplicateOf": null,
+    "masterPath": "assets-source/original/03cf3444_6af70979ccd067747862b9f7_Banner_Three-p-800.webp",
+    "deliveryPath": "/assets/cdn/03cf3444_6af70979ccd067747862b9f7_Banner_Three-p-800.webp",
+    "acquisitionStatus": "acquired"
+  },
+  {
+    "id": "asset-066",
+    "sourceUrl": "https://cdn.prod.website-files.com/6af6ea277677c1a2aa85315d/6afd9d8b6b27b040702f0a5c_Four-p-500.jpeg",
+    "originalFilename": "6afd9d8b6b27b040702f0a5c_Four-p-500.jpeg",
+    "localFilename": "b62edd16_6afd9d8b6b27b040702f0a5c_Four-p-500.jpeg",
+    "referenceRoutes": [
+      "blog-04"
+    ],
+    "discoveryTypes": [
+      "image",
+      "image-srcset",
+      "html-cdn"
+    ],
+    "mimeType": "image/jpeg",
+    "originalFileSize": 32994,
+    "originalWidth": 500,
+    "originalHeight": 667,
+    "hasTransparency": false,
+    "sha256": "94ebf62224d010d05298d42ad947f20c7c73a3e4631073461dfd3fc7035ea230",
+    "duplicateOf": null,
+    "masterPath": "assets-source/original/b62edd16_6afd9d8b6b27b040702f0a5c_Four-p-500.jpeg",
+    "deliveryPath": "/assets/cdn/b62edd16_6afd9d8b6b27b040702f0a5c_Four-p-500.jpeg",
+    "acquisitionStatus": "acquired"
+  },
+  {
+    "id": "asset-067",
+    "sourceUrl": "https://cdn.prod.website-files.com/6af6ea277677c1a2aa85315d/6afd9d8b6b27b040702f0a5c_Four.jpeg",
+    "originalFilename": "6afd9d8b6b27b040702f0a5c_Four.jpeg",
+    "localFilename": "07a05c35_6afd9d8b6b27b040702f0a5c_Four.jpeg",
+    "referenceRoutes": [
+      "blog-04"
+    ],
+    "discoveryTypes": [
+      "image",
+      "image-srcset",
+      "html-cdn"
+    ],
+    "mimeType": "image/jpeg",
+    "originalFileSize": 130551,
+    "originalWidth": 1200,
+    "originalHeight": 1600,
+    "hasTransparency": false,
+    "sha256": "72f3dcb62c7cd88b9cabec8e65c09ca5652a160d3a0ecc2beb04248f672b482e",
+    "duplicateOf": null,
+    "masterPath": "assets-source/original/07a05c35_6afd9d8b6b27b040702f0a5c_Four.jpeg",
+    "deliveryPath": "/assets/cdn/07a05c35_6afd9d8b6b27b040702f0a5c_Four.jpeg",
+    "acquisitionStatus": "acquired"
+  },
+  {
+    "id": "asset-068",
+    "sourceUrl": "https://cdn.prod.website-files.com/6af6ea277677c1a2aa85315d/6afd9d8b6b27b040702f0a5c_Four-p-800.jpeg",
+    "originalFilename": "6afd9d8b6b27b040702f0a5c_Four-p-800.jpeg",
+    "localFilename": "5a963f68_6afd9d8b6b27b040702f0a5c_Four-p-800.jpeg",
+    "referenceRoutes": [
+      "blog-04"
+    ],
+    "discoveryTypes": [
+      "image-srcset",
+      "html-cdn"
+    ],
+    "mimeType": "image/jpeg",
+    "originalFileSize": 70292,
+    "originalWidth": 800,
+    "originalHeight": 1067,
+    "hasTransparency": false,
+    "sha256": "e3161156113e8505fbc119efcd91e87542feb979d9b9321f446de35ed2f4df65",
+    "duplicateOf": null,
+    "masterPath": "assets-source/original/5a963f68_6afd9d8b6b27b040702f0a5c_Four-p-800.jpeg",
+    "deliveryPath": "/assets/cdn/5a963f68_6afd9d8b6b27b040702f0a5c_Four-p-800.jpeg",
+    "acquisitionStatus": "acquired"
+  },
+  {
+    "id": "asset-069",
+    "sourceUrl": "https://cdn.prod.website-files.com/6af6ea277677c1a2aa85315d/6afd9d8b6b27b040702f0a5c_Four-p-1080.jpeg",
+    "originalFilename": "6afd9d8b6b27b040702f0a5c_Four-p-1080.jpeg",
+    "localFilename": "be7c4628_6afd9d8b6b27b040702f0a5c_Four-p-1080.jpeg",
+    "referenceRoutes": [
+      "blog-04"
+    ],
+    "discoveryTypes": [
+      "image-srcset",
+      "html-cdn"
+    ],
+    "mimeType": "image/jpeg",
+    "originalFileSize": 112025,
+    "originalWidth": 1080,
+    "originalHeight": 1440,
+    "hasTransparency": false,
+    "sha256": "1d381282dd39cf871389f1a306d81dba1b52e25ebe1259217718d540db56f078",
+    "duplicateOf": null,
+    "masterPath": "assets-source/original/be7c4628_6afd9d8b6b27b040702f0a5c_Four-p-1080.jpeg",
+    "deliveryPath": "/assets/cdn/be7c4628_6afd9d8b6b27b040702f0a5c_Four-p-1080.jpeg",
+    "acquisitionStatus": "acquired"
+  },
+  {
+    "id": "asset-070",
+    "sourceUrl": "https://cdn.prod.website-files.com/6af6ea277677c1a2aa85315d/6af7093bfa9846b5cfd9cb66_Banner%20Tw.webp",
+    "originalFilename": "6af7093bfa9846b5cfd9cb66_Banner Tw.webp",
+    "localFilename": "d56a76fc_6af7093bfa9846b5cfd9cb66_Banner_Tw.webp",
+    "referenceRoutes": [
+      "blog-05"
+    ],
+    "discoveryTypes": [
+      "image",
+      "image-srcset",
+      "html-cdn"
+    ],
+    "mimeType": "image/webp",
+    "originalFileSize": 13584,
+    "originalWidth": 1336,
+    "originalHeight": 511,
+    "hasTransparency": false,
+    "sha256": "865e9a6d8d270d584f695c04fb3b471b898ac4a39f3c7f9c5d9eafd5c295ae76",
+    "duplicateOf": null,
+    "masterPath": "assets-source/original/d56a76fc_6af7093bfa9846b5cfd9cb66_Banner_Tw.webp",
+    "deliveryPath": "/assets/cdn/d56a76fc_6af7093bfa9846b5cfd9cb66_Banner_Tw.webp",
+    "acquisitionStatus": "acquired"
+  },
+  {
+    "id": "asset-071",
+    "sourceUrl": "https://cdn.prod.website-files.com/6af6ea277677c1a2aa85315d/6af7093bfa9846b5cfd9cb66_Banner%20Tw-p-500.webp",
+    "originalFilename": "6af7093bfa9846b5cfd9cb66_Banner Tw-p-500.webp",
+    "localFilename": "a12032f4_6af7093bfa9846b5cfd9cb66_Banner_Tw-p-500.webp",
+    "referenceRoutes": [
+      "blog-05"
+    ],
+    "discoveryTypes": [
+      "image-srcset",
+      "html-cdn"
+    ],
+    "mimeType": "image/webp",
+    "originalFileSize": 4464,
+    "originalWidth": 500,
+    "originalHeight": 191,
+    "hasTransparency": false,
+    "sha256": "2fb8fb681d423df5313a1baa19b78356ef6065dc8a1ced44814f449e497d7202",
+    "duplicateOf": null,
+    "masterPath": "assets-source/original/a12032f4_6af7093bfa9846b5cfd9cb66_Banner_Tw-p-500.webp",
+    "deliveryPath": "/assets/cdn/a12032f4_6af7093bfa9846b5cfd9cb66_Banner_Tw-p-500.webp",
+    "acquisitionStatus": "acquired"
+  },
+  {
+    "id": "asset-072",
+    "sourceUrl": "https://cdn.prod.website-files.com/6af6ea277677c1a2aa85315d/6af7093bfa9846b5cfd9cb66_Banner%20Tw-p-800.webp",
+    "originalFilename": "6af7093bfa9846b5cfd9cb66_Banner Tw-p-800.webp",
+    "localFilename": "c2602c82_6af7093bfa9846b5cfd9cb66_Banner_Tw-p-800.webp",
+    "referenceRoutes": [
+      "blog-05"
+    ],
+    "discoveryTypes": [
+      "image-srcset",
+      "html-cdn"
+    ],
+    "mimeType": "image/webp",
+    "originalFileSize": 8426,
+    "originalWidth": 800,
+    "originalHeight": 306,
+    "hasTransparency": false,
+    "sha256": "dd15fdd98810253bdf05f735c9b6a59b823d107f4eb688dadc741f12c8f28d10",
+    "duplicateOf": null,
+    "masterPath": "assets-source/original/c2602c82_6af7093bfa9846b5cfd9cb66_Banner_Tw-p-800.webp",
+    "deliveryPath": "/assets/cdn/c2602c82_6af7093bfa9846b5cfd9cb66_Banner_Tw-p-800.webp",
+    "acquisitionStatus": "acquired"
+  },
+  {
+    "id": "asset-073",
+    "sourceUrl": "https://cdn.prod.website-files.com/6af6ea277677c1a2aa85315d/6af7093bfa9846b5cfd9cb66_Banner%20Tw-p-1080.webp",
+    "originalFilename": "6af7093bfa9846b5cfd9cb66_Banner Tw-p-1080.webp",
+    "localFilename": "8813817d_6af7093bfa9846b5cfd9cb66_Banner_Tw-p-1080.webp",
+    "referenceRoutes": [
+      "blog-05"
+    ],
+    "discoveryTypes": [
+      "image-srcset",
+      "html-cdn"
+    ],
+    "mimeType": "image/webp",
+    "originalFileSize": 12256,
+    "originalWidth": 1080,
+    "originalHeight": 413,
+    "hasTransparency": false,
+    "sha256": "d0d35a0553d55a606c769779cf5cdddcf5f1ea75731e4ada67ff44e41fb11f0d",
+    "duplicateOf": null,
+    "masterPath": "assets-source/original/8813817d_6af7093bfa9846b5cfd9cb66_Banner_Tw-p-1080.webp",
+    "deliveryPath": "/assets/cdn/8813817d_6af7093bfa9846b5cfd9cb66_Banner_Tw-p-1080.webp",
+    "acquisitionStatus": "acquired"
+  },
+  {
+    "id": "asset-074",
+    "sourceUrl": "https://cdn.prod.website-files.com/6af6ea277677c1a2aa85315d/6afd9d9e8426cd4eaebd8828_Five-p-500.jpeg",
+    "originalFilename": "6afd9d9e8426cd4eaebd8828_Five-p-500.jpeg",
+    "localFilename": "96465e24_6afd9d9e8426cd4eaebd8828_Five-p-500.jpeg",
+    "referenceRoutes": [
+      "blog-05"
+    ],
+    "discoveryTypes": [
+      "image",
+      "image-srcset",
+      "html-cdn"
+    ],
+    "mimeType": "image/jpeg",
+    "originalFileSize": 30439,
+    "originalWidth": 500,
+    "originalHeight": 667,
+    "hasTransparency": false,
+    "sha256": "85ab3f6934b4a9610bf1e22c45ad908359dd3cda38f13bc9301d9a1cf5973290",
+    "duplicateOf": null,
+    "masterPath": "assets-source/original/96465e24_6afd9d9e8426cd4eaebd8828_Five-p-500.jpeg",
+    "deliveryPath": "/assets/cdn/96465e24_6afd9d9e8426cd4eaebd8828_Five-p-500.jpeg",
+    "acquisitionStatus": "acquired"
+  },
+  {
+    "id": "asset-075",
+    "sourceUrl": "https://cdn.prod.website-files.com/6af6ea277677c1a2aa85315d/6afd9d9e8426cd4eaebd8828_Five.jpeg",
+    "originalFilename": "6afd9d9e8426cd4eaebd8828_Five.jpeg",
+    "localFilename": "7c873102_6afd9d9e8426cd4eaebd8828_Five.jpeg",
+    "referenceRoutes": [
+      "blog-05"
+    ],
+    "discoveryTypes": [
+      "image",
+      "image-srcset",
+      "html-cdn"
+    ],
+    "mimeType": "image/jpeg",
+    "originalFileSize": 120577,
+    "originalWidth": 1200,
+    "originalHeight": 1600,
+    "hasTransparency": false,
+    "sha256": "2c847f5a7645981ca075e71a9e9e45f5802d7900db6a37d0b679ddf7f074042c",
+    "duplicateOf": null,
+    "masterPath": "assets-source/original/7c873102_6afd9d9e8426cd4eaebd8828_Five.jpeg",
+    "deliveryPath": "/assets/cdn/7c873102_6afd9d9e8426cd4eaebd8828_Five.jpeg",
+    "acquisitionStatus": "acquired"
+  },
+  {
+    "id": "asset-076",
+    "sourceUrl": "https://cdn.prod.website-files.com/6af6ea277677c1a2aa85315d/6afd9d9e8426cd4eaebd8828_Five-p-800.jpeg",
+    "originalFilename": "6afd9d9e8426cd4eaebd8828_Five-p-800.jpeg",
+    "localFilename": "cd807196_6afd9d9e8426cd4eaebd8828_Five-p-800.jpeg",
+    "referenceRoutes": [
+      "blog-05"
+    ],
+    "discoveryTypes": [
+      "image-srcset",
+      "html-cdn"
+    ],
+    "mimeType": "image/jpeg",
+    "originalFileSize": 63644,
+    "originalWidth": 800,
+    "originalHeight": 1067,
+    "hasTransparency": false,
+    "sha256": "72f6777cdb42bbeeb501f4cc766f97b50b8e2d1cf43a214a7ec787b8c1048142",
+    "duplicateOf": null,
+    "masterPath": "assets-source/original/cd807196_6afd9d9e8426cd4eaebd8828_Five-p-800.jpeg",
+    "deliveryPath": "/assets/cdn/cd807196_6afd9d9e8426cd4eaebd8828_Five-p-800.jpeg",
+    "acquisitionStatus": "acquired"
+  },
+  {
+    "id": "asset-077",
+    "sourceUrl": "https://cdn.prod.website-files.com/6af6ea277677c1a2aa85315d/6afd9d9e8426cd4eaebd8828_Five-p-1080.jpeg",
+    "originalFilename": "6afd9d9e8426cd4eaebd8828_Five-p-1080.jpeg",
+    "localFilename": "f3730ee9_6afd9d9e8426cd4eaebd8828_Five-p-1080.jpeg",
+    "referenceRoutes": [
+      "blog-05"
+    ],
+    "discoveryTypes": [
+      "image-srcset",
+      "html-cdn"
+    ],
+    "mimeType": "image/jpeg",
+    "originalFileSize": 101468,
+    "originalWidth": 1080,
+    "originalHeight": 1440,
+    "hasTransparency": false,
+    "sha256": "5a2827ece418784f9769dd5f54236e6a06c7de2107580234e8e34f2601833dbd",
+    "duplicateOf": null,
+    "masterPath": "assets-source/original/f3730ee9_6afd9d9e8426cd4eaebd8828_Five-p-1080.jpeg",
+    "deliveryPath": "/assets/cdn/f3730ee9_6afd9d9e8426cd4eaebd8828_Five-p-1080.jpeg",
+    "acquisitionStatus": "acquired"
+  },
+  {
+    "id": "asset-078",
+    "sourceUrl": "https://cdn.prod.website-files.com/6af6ea277677c1a2aa85315d/6af70803f858f3ee967f6b7b_Banner%20One.webp",
+    "originalFilename": "6af70803f858f3ee967f6b7b_Banner One.webp",
+    "localFilename": "4ffbca6e_6af70803f858f3ee967f6b7b_Banner_One.webp",
+    "referenceRoutes": [
+      "blog-06"
+    ],
+    "discoveryTypes": [
+      "image",
+      "image-srcset",
+      "html-cdn"
+    ],
+    "mimeType": "image/webp",
+    "originalFileSize": 50160,
+    "originalWidth": 1336,
+    "originalHeight": 511,
+    "hasTransparency": false,
+    "sha256": "37cdebb6df1f39c3a75189b22730da155845e010f1a01b2ad38359abcf1c36ec",
+    "duplicateOf": null,
+    "masterPath": "assets-source/original/4ffbca6e_6af70803f858f3ee967f6b7b_Banner_One.webp",
+    "deliveryPath": "/assets/cdn/4ffbca6e_6af70803f858f3ee967f6b7b_Banner_One.webp",
+    "acquisitionStatus": "acquired"
+  },
+  {
+    "id": "asset-079",
+    "sourceUrl": "https://cdn.prod.website-files.com/6af6ea277677c1a2aa85315d/6af70803f858f3ee967f6b7b_Banner%20One-p-500.webp",
+    "originalFilename": "6af70803f858f3ee967f6b7b_Banner One-p-500.webp",
+    "localFilename": "6fc8f27f_6af70803f858f3ee967f6b7b_Banner_One-p-500.webp",
+    "referenceRoutes": [
+      "blog-06"
+    ],
+    "discoveryTypes": [
+      "image-srcset",
+      "html-cdn"
+    ],
+    "mimeType": "image/webp",
+    "originalFileSize": 15176,
+    "originalWidth": 500,
+    "originalHeight": 191,
+    "hasTransparency": false,
+    "sha256": "938f922db394a612e565471bb0321a88a74535da6297ac72278688f06cb07702",
+    "duplicateOf": null,
+    "masterPath": "assets-source/original/6fc8f27f_6af70803f858f3ee967f6b7b_Banner_One-p-500.webp",
+    "deliveryPath": "/assets/cdn/6fc8f27f_6af70803f858f3ee967f6b7b_Banner_One-p-500.webp",
+    "acquisitionStatus": "acquired"
+  },
+  {
+    "id": "asset-080",
+    "sourceUrl": "https://cdn.prod.website-files.com/6af6ea277677c1a2aa85315d/6af70803f858f3ee967f6b7b_Banner%20One-p-800.webp",
+    "originalFilename": "6af70803f858f3ee967f6b7b_Banner One-p-800.webp",
+    "localFilename": "05b7a4c3_6af70803f858f3ee967f6b7b_Banner_One-p-800.webp",
+    "referenceRoutes": [
+      "blog-06"
+    ],
+    "discoveryTypes": [
+      "image-srcset",
+      "html-cdn"
+    ],
+    "mimeType": "image/webp",
+    "originalFileSize": 30404,
+    "originalWidth": 800,
+    "originalHeight": 306,
+    "hasTransparency": false,
+    "sha256": "2e006ea57eb128a6907647e37622fdb3a8e6a98eaa435088b07ab55ed9aeac64",
+    "duplicateOf": null,
+    "masterPath": "assets-source/original/05b7a4c3_6af70803f858f3ee967f6b7b_Banner_One-p-800.webp",
+    "deliveryPath": "/assets/cdn/05b7a4c3_6af70803f858f3ee967f6b7b_Banner_One-p-800.webp",
+    "acquisitionStatus": "acquired"
+  },
+  {
+    "id": "asset-081",
+    "sourceUrl": "https://cdn.prod.website-files.com/6af6ea277677c1a2aa85315d/6af70803f858f3ee967f6b7b_Banner%20One-p-1080.webp",
+    "originalFilename": "6af70803f858f3ee967f6b7b_Banner One-p-1080.webp",
+    "localFilename": "c7d3f3a5_6af70803f858f3ee967f6b7b_Banner_One-p-1080.webp",
+    "referenceRoutes": [
+      "blog-06"
+    ],
+    "discoveryTypes": [
+      "image-srcset",
+      "html-cdn"
+    ],
+    "mimeType": "image/webp",
+    "originalFileSize": 48214,
+    "originalWidth": 1080,
+    "originalHeight": 413,
+    "hasTransparency": false,
+    "sha256": "f6074f5207928c8657daa9adb06fd70eb2d7e79bb3b0b23a5e4301b9d3f67590",
+    "duplicateOf": null,
+    "masterPath": "assets-source/original/c7d3f3a5_6af70803f858f3ee967f6b7b_Banner_One-p-1080.webp",
+    "deliveryPath": "/assets/cdn/c7d3f3a5_6af70803f858f3ee967f6b7b_Banner_One-p-1080.webp",
+    "acquisitionStatus": "acquired"
+  },
+  {
+    "id": "asset-082",
+    "sourceUrl": "https://cdn.prod.website-files.com/6af6ea277677c1a2aa85315d/6afd9db1974cf9bcd4775271_Six-p-500.jpeg",
+    "originalFilename": "6afd9db1974cf9bcd4775271_Six-p-500.jpeg",
+    "localFilename": "0c904a3a_6afd9db1974cf9bcd4775271_Six-p-500.jpeg",
+    "referenceRoutes": [
+      "blog-06"
+    ],
+    "discoveryTypes": [
+      "image",
+      "image-srcset",
+      "html-cdn"
+    ],
+    "mimeType": "image/jpeg",
+    "originalFileSize": 38299,
+    "originalWidth": 500,
+    "originalHeight": 667,
+    "hasTransparency": false,
+    "sha256": "d7e5e0ddaa42c1b2fc3ec6ebbb6906af72b10e953fef69041d2e457e27f41dc2",
+    "duplicateOf": null,
+    "masterPath": "assets-source/original/0c904a3a_6afd9db1974cf9bcd4775271_Six-p-500.jpeg",
+    "deliveryPath": "/assets/cdn/0c904a3a_6afd9db1974cf9bcd4775271_Six-p-500.jpeg",
+    "acquisitionStatus": "acquired"
+  },
+  {
+    "id": "asset-083",
+    "sourceUrl": "https://cdn.prod.website-files.com/6af6ea277677c1a2aa85315d/6afd9db1974cf9bcd4775271_Six.jpeg",
+    "originalFilename": "6afd9db1974cf9bcd4775271_Six.jpeg",
+    "localFilename": "7e3fea27_6afd9db1974cf9bcd4775271_Six.jpeg",
+    "referenceRoutes": [
+      "blog-06"
+    ],
+    "discoveryTypes": [
+      "image",
+      "image-srcset",
+      "html-cdn"
+    ],
+    "mimeType": "image/jpeg",
+    "originalFileSize": 163682,
+    "originalWidth": 1200,
+    "originalHeight": 1600,
+    "hasTransparency": false,
+    "sha256": "80d60354ac497daf502646bea7e5c602e5e77725168a4096f33ad0ef5889ce57",
+    "duplicateOf": null,
+    "masterPath": "assets-source/original/7e3fea27_6afd9db1974cf9bcd4775271_Six.jpeg",
+    "deliveryPath": "/assets/cdn/7e3fea27_6afd9db1974cf9bcd4775271_Six.jpeg",
+    "acquisitionStatus": "acquired"
+  },
+  {
+    "id": "asset-084",
+    "sourceUrl": "https://cdn.prod.website-files.com/6af6ea277677c1a2aa85315d/6afd9db1974cf9bcd4775271_Six-p-800.jpeg",
+    "originalFilename": "6afd9db1974cf9bcd4775271_Six-p-800.jpeg",
+    "localFilename": "a1105648_6afd9db1974cf9bcd4775271_Six-p-800.jpeg",
+    "referenceRoutes": [
+      "blog-06"
+    ],
+    "discoveryTypes": [
+      "image-srcset",
+      "html-cdn"
+    ],
+    "mimeType": "image/jpeg",
+    "originalFileSize": 84972,
+    "originalWidth": 800,
+    "originalHeight": 1067,
+    "hasTransparency": false,
+    "sha256": "728360e768b4eb1cdff81ab0502343dccbac8be20e3455a61e564f587e6de148",
+    "duplicateOf": null,
+    "masterPath": "assets-source/original/a1105648_6afd9db1974cf9bcd4775271_Six-p-800.jpeg",
+    "deliveryPath": "/assets/cdn/a1105648_6afd9db1974cf9bcd4775271_Six-p-800.jpeg",
+    "acquisitionStatus": "acquired"
+  },
+  {
+    "id": "asset-085",
+    "sourceUrl": "https://cdn.prod.website-files.com/6af6ea277677c1a2aa85315d/6afd9db1974cf9bcd4775271_Six-p-1080.jpeg",
+    "originalFilename": "6afd9db1974cf9bcd4775271_Six-p-1080.jpeg",
+    "localFilename": "ff52f3eb_6afd9db1974cf9bcd4775271_Six-p-1080.jpeg",
+    "referenceRoutes": [
+      "blog-06"
+    ],
+    "discoveryTypes": [
+      "image-srcset",
+      "html-cdn"
+    ],
+    "mimeType": "image/jpeg",
+    "originalFileSize": 140434,
+    "originalWidth": 1080,
+    "originalHeight": 1440,
+    "hasTransparency": false,
+    "sha256": "125e1ebc76e8357fd0fbec194acc465865c5d50dcb1f05fb9ca885aa4bfccd88",
+    "duplicateOf": null,
+    "masterPath": "assets-source/original/ff52f3eb_6afd9db1974cf9bcd4775271_Six-p-1080.jpeg",
+    "deliveryPath": "/assets/cdn/ff52f3eb_6afd9db1974cf9bcd4775271_Six-p-1080.jpeg",
+    "acquisitionStatus": "acquired"
+  },
+  {
+    "id": "asset-086",
+    "sourceUrl": "https://cdn.prod.website-files.com/6af6ea277677c1a2aa85315d/6af70a3ef6467d07c3b8fcc9_Blog%20Six.webp",
+    "originalFilename": "6af70a3ef6467d07c3b8fcc9_Blog Six.webp",
+    "localFilename": "97309f17_6af70a3ef6467d07c3b8fcc9_Blog_Six.webp",
+    "referenceRoutes": [
+      "blog-index",
+      "blog-01"
+    ],
+    "discoveryTypes": [
+      "image",
+      "image-srcset",
+      "html-cdn"
+    ],
+    "mimeType": "image/webp",
+    "originalFileSize": 20666,
+    "originalWidth": 542,
+    "originalHeight": 314,
+    "hasTransparency": true,
+    "sha256": "8cfc5cf075467ada2d0d66bd81a753b521f6816386496e7591315382ea6a50c6",
+    "duplicateOf": null,
+    "masterPath": "assets-source/original/97309f17_6af70a3ef6467d07c3b8fcc9_Blog_Six.webp",
+    "deliveryPath": "/assets/cdn/97309f17_6af70a3ef6467d07c3b8fcc9_Blog_Six.webp",
+    "acquisitionStatus": "acquired"
+  },
+  {
+    "id": "asset-087",
+    "sourceUrl": "https://cdn.prod.website-files.com/6af6ea277677c1a2aa85315d/6af70a3ef6467d07c3b8fcc9_Blog%20Six-p-500.webp",
+    "originalFilename": "6af70a3ef6467d07c3b8fcc9_Blog Six-p-500.webp",
+    "localFilename": "f68b937d_6af70a3ef6467d07c3b8fcc9_Blog_Six-p-500.webp",
+    "referenceRoutes": [
+      "blog-index"
+    ],
+    "discoveryTypes": [
+      "image-srcset",
+      "html-cdn"
+    ],
+    "mimeType": "image/webp",
+    "originalFileSize": 19482,
+    "originalWidth": 500,
+    "originalHeight": 290,
+    "hasTransparency": true,
+    "sha256": "6a136625e961c51472198e80fdc6d07140dcdaccce99e7c6849133b0a326fe47",
+    "duplicateOf": null,
+    "masterPath": "assets-source/original/f68b937d_6af70a3ef6467d07c3b8fcc9_Blog_Six-p-500.webp",
+    "deliveryPath": "/assets/cdn/f68b937d_6af70a3ef6467d07c3b8fcc9_Blog_Six-p-500.webp",
+    "acquisitionStatus": "acquired"
+  },
+  {
+    "id": "asset-088",
+    "sourceUrl": "https://cdn.prod.website-files.com/6af6ea277677c1a2aa85315d/6af709d93020f144022a8584_Blog%20FIve.webp",
+    "originalFilename": "6af709d93020f144022a8584_Blog FIve.webp",
+    "localFilename": "0c8c3350_6af709d93020f144022a8584_Blog_FIve.webp",
+    "referenceRoutes": [
+      "blog-index",
+      "blog-02"
+    ],
+    "discoveryTypes": [
+      "image",
+      "html-cdn"
+    ],
+    "mimeType": "image/webp",
+    "originalFileSize": 17078,
+    "originalWidth": 542,
+    "originalHeight": 314,
+    "hasTransparency": true,
+    "sha256": "1a7da6dad64d987e628c841ea4425f252c9009e8e700a058e6b3c352f7aad435",
+    "duplicateOf": null,
+    "masterPath": "assets-source/original/0c8c3350_6af709d93020f144022a8584_Blog_FIve.webp",
+    "deliveryPath": "/assets/cdn/0c8c3350_6af709d93020f144022a8584_Blog_FIve.webp",
+    "acquisitionStatus": "acquired"
+  },
+  {
+    "id": "asset-089",
+    "sourceUrl": "https://cdn.prod.website-files.com/6af6ea277677c1a2aa85315d/6af709a4d81aef46cbac1551_Blog%20Four.webp",
+    "originalFilename": "6af709a4d81aef46cbac1551_Blog Four.webp",
+    "localFilename": "fc16d561_6af709a4d81aef46cbac1551_Blog_Four.webp",
+    "referenceRoutes": [
+      "blog-index",
+      "blog-03"
+    ],
+    "discoveryTypes": [
+      "image",
+      "image-srcset",
+      "html-cdn"
+    ],
+    "mimeType": "image/webp",
+    "originalFileSize": 26110,
+    "originalWidth": 542,
+    "originalHeight": 314,
+    "hasTransparency": true,
+    "sha256": "77668d0b62ee22eb44fe8a5199c92e7e03fe4f5bea4a5a6ce7650d0bc7ee9581",
+    "duplicateOf": null,
+    "masterPath": "assets-source/original/fc16d561_6af709a4d81aef46cbac1551_Blog_Four.webp",
+    "deliveryPath": "/assets/cdn/fc16d561_6af709a4d81aef46cbac1551_Blog_Four.webp",
+    "acquisitionStatus": "acquired"
+  },
+  {
+    "id": "asset-090",
+    "sourceUrl": "https://cdn.prod.website-files.com/6af6ea277677c1a2aa85315d/6af709a4d81aef46cbac1551_Blog%20Four-p-500.webp",
+    "originalFilename": "6af709a4d81aef46cbac1551_Blog Four-p-500.webp",
+    "localFilename": "6b9c551e_6af709a4d81aef46cbac1551_Blog_Four-p-500.webp",
+    "referenceRoutes": [
+      "blog-index"
+    ],
+    "discoveryTypes": [
+      "image-srcset",
+      "html-cdn"
+    ],
+    "mimeType": "image/webp",
+    "originalFileSize": 23720,
+    "originalWidth": 500,
+    "originalHeight": 290,
+    "hasTransparency": true,
+    "sha256": "c50d9fbc33bfb314c6b6fa02a09517925bd03c4eb037eac945631894f22d17e4",
+    "duplicateOf": null,
+    "masterPath": "assets-source/original/6b9c551e_6af709a4d81aef46cbac1551_Blog_Four-p-500.webp",
+    "deliveryPath": "/assets/cdn/6b9c551e_6af709a4d81aef46cbac1551_Blog_Four-p-500.webp",
+    "acquisitionStatus": "acquired"
+  },
+  {
+    "id": "asset-091",
+    "sourceUrl": "https://cdn.prod.website-files.com/6af6ea277677c1a2aa85315d/6af7097098628af79b8f882d_Blog%20Three.webp",
+    "originalFilename": "6af7097098628af79b8f882d_Blog Three.webp",
+    "localFilename": "56d19e08_6af7097098628af79b8f882d_Blog_Three.webp",
+    "referenceRoutes": [
+      "blog-index",
+      "blog-04"
+    ],
+    "discoveryTypes": [
+      "image",
+      "html-cdn"
+    ],
+    "mimeType": "image/webp",
+    "originalFileSize": 13746,
+    "originalWidth": 542,
+    "originalHeight": 314,
+    "hasTransparency": true,
+    "sha256": "7f13e12bd124e539dcc59c07e024f2627f3b8abf64cfd00cd5259ab78a1213b9",
+    "duplicateOf": null,
+    "masterPath": "assets-source/original/56d19e08_6af7097098628af79b8f882d_Blog_Three.webp",
+    "deliveryPath": "/assets/cdn/56d19e08_6af7097098628af79b8f882d_Blog_Three.webp",
+    "acquisitionStatus": "acquired"
+  },
+  {
+    "id": "asset-092",
+    "sourceUrl": "https://cdn.prod.website-files.com/6af6ea277677c1a2aa85315d/6af70930b96dbab9e878e6fc_Blog%20Two.webp",
+    "originalFilename": "6af70930b96dbab9e878e6fc_Blog Two.webp",
+    "localFilename": "b02582e6_6af70930b96dbab9e878e6fc_Blog_Two.webp",
+    "referenceRoutes": [
+      "blog-index",
+      "blog-05"
+    ],
+    "discoveryTypes": [
+      "image",
+      "html-cdn"
+    ],
+    "mimeType": "image/webp",
+    "originalFileSize": 7302,
+    "originalWidth": 542,
+    "originalHeight": 314,
+    "hasTransparency": true,
+    "sha256": "eb4fb5fc308ea8145792dc4ec80d53857a15d557d3bc6973c352d266b55e946b",
+    "duplicateOf": null,
+    "masterPath": "assets-source/original/b02582e6_6af70930b96dbab9e878e6fc_Blog_Two.webp",
+    "deliveryPath": "/assets/cdn/b02582e6_6af70930b96dbab9e878e6fc_Blog_Two.webp",
+    "acquisitionStatus": "acquired"
+  },
+  {
+    "id": "asset-093",
+    "sourceUrl": "https://cdn.prod.website-files.com/6af6ea277677c1a2aa85315d/6af707ed794f66222ebd2a1f_Blog%20One.webp",
+    "originalFilename": "6af707ed794f66222ebd2a1f_Blog One.webp",
+    "localFilename": "39d2fcfb_6af707ed794f66222ebd2a1f_Blog_One.webp",
+    "referenceRoutes": [
+      "blog-index",
+      "blog-06"
+    ],
+    "discoveryTypes": [
+      "image",
+      "html-cdn"
+    ],
+    "mimeType": "image/webp",
+    "originalFileSize": 17912,
+    "originalWidth": 542,
+    "originalHeight": 314,
+    "hasTransparency": true,
+    "sha256": "db67bfa39bc599cd513eefbf99125f518a7e6012f2c82c6ab342a4b360a1ad60",
+    "duplicateOf": null,
+    "masterPath": "assets-source/original/39d2fcfb_6af707ed794f66222ebd2a1f_Blog_One.webp",
+    "deliveryPath": "/assets/cdn/39d2fcfb_6af707ed794f66222ebd2a1f_Blog_One.webp",
+    "acquisitionStatus": "acquired"
+  },
+  {
+    "id": "asset-094",
+    "sourceUrl": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6af72ec8d85f9337c935638c_Contact%20Banner%20Image.webp",
+    "originalFilename": "6af72ec8d85f9337c935638c_Contact Banner Image.webp",
+    "localFilename": "423e9b8d_6af72ec8d85f9337c935638c_Contact_Banner_Image.webp",
+    "referenceRoutes": [
+      "contact"
+    ],
+    "discoveryTypes": [
+      "image",
+      "image-srcset",
+      "html-cdn"
+    ],
+    "mimeType": "image/webp",
+    "originalFileSize": 26604,
+    "originalWidth": 1336,
+    "originalHeight": 511,
+    "hasTransparency": false,
+    "sha256": "8fc846a19b1b1f4e536a2947d8afe5869be320d83e6ce3397005042ca82c4ab0",
+    "duplicateOf": null,
+    "masterPath": "assets-source/original/423e9b8d_6af72ec8d85f9337c935638c_Contact_Banner_Image.webp",
+    "deliveryPath": "/assets/cdn/423e9b8d_6af72ec8d85f9337c935638c_Contact_Banner_Image.webp",
+    "acquisitionStatus": "acquired"
+  },
+  {
+    "id": "asset-095",
+    "sourceUrl": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6af72ec8d85f9337c935638c_Contact%20Banner%20Image-p-500.webp",
+    "originalFilename": "6af72ec8d85f9337c935638c_Contact Banner Image-p-500.webp",
+    "localFilename": "cc552bfc_6af72ec8d85f9337c935638c_Contact_Banner_Image-p-500.webp",
+    "referenceRoutes": [
+      "contact"
+    ],
+    "discoveryTypes": [
+      "image-srcset",
+      "html-cdn"
+    ],
+    "mimeType": "image/webp",
+    "originalFileSize": 7536,
+    "originalWidth": 500,
+    "originalHeight": 191,
+    "hasTransparency": false,
+    "sha256": "057372bc94352858bf51f52efce1108c58c6995ed2fa37c0b48fd89a2246fac6",
+    "duplicateOf": null,
+    "masterPath": "assets-source/original/cc552bfc_6af72ec8d85f9337c935638c_Contact_Banner_Image-p-500.webp",
+    "deliveryPath": "/assets/cdn/cc552bfc_6af72ec8d85f9337c935638c_Contact_Banner_Image-p-500.webp",
+    "acquisitionStatus": "acquired"
+  },
+  {
+    "id": "asset-096",
+    "sourceUrl": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6af72ec8d85f9337c935638c_Contact%20Banner%20Image-p-800.webp",
+    "originalFilename": "6af72ec8d85f9337c935638c_Contact Banner Image-p-800.webp",
+    "localFilename": "017e17ef_6af72ec8d85f9337c935638c_Contact_Banner_Image-p-800.webp",
+    "referenceRoutes": [
+      "contact"
+    ],
+    "discoveryTypes": [
+      "image-srcset",
+      "html-cdn"
+    ],
+    "mimeType": "image/webp",
+    "originalFileSize": 14278,
+    "originalWidth": 800,
+    "originalHeight": 306,
+    "hasTransparency": false,
+    "sha256": "b9b88868a7f4cbc5698026236b1e34e7e6100e36c71f432a17f43faf43b94d29",
+    "duplicateOf": null,
+    "masterPath": "assets-source/original/017e17ef_6af72ec8d85f9337c935638c_Contact_Banner_Image-p-800.webp",
+    "deliveryPath": "/assets/cdn/017e17ef_6af72ec8d85f9337c935638c_Contact_Banner_Image-p-800.webp",
+    "acquisitionStatus": "acquired"
+  },
+  {
+    "id": "asset-097",
+    "sourceUrl": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6af72ec8d85f9337c935638c_Contact%20Banner%20Image-p-1080.webp",
+    "originalFilename": "6af72ec8d85f9337c935638c_Contact Banner Image-p-1080.webp",
+    "localFilename": "67207543_6af72ec8d85f9337c935638c_Contact_Banner_Image-p-1080.webp",
+    "referenceRoutes": [
+      "contact"
+    ],
+    "discoveryTypes": [
+      "image-srcset",
+      "html-cdn"
+    ],
+    "mimeType": "image/webp",
+    "originalFileSize": 21196,
+    "originalWidth": 1080,
+    "originalHeight": 413,
+    "hasTransparency": false,
+    "sha256": "a3d5047a08214c4edceb4889bce75d446684790c3ec0c2aba53170d35108a4c5",
+    "duplicateOf": null,
+    "masterPath": "assets-source/original/67207543_6af72ec8d85f9337c935638c_Contact_Banner_Image-p-1080.webp",
+    "deliveryPath": "/assets/cdn/67207543_6af72ec8d85f9337c935638c_Contact_Banner_Image-p-1080.webp",
+    "acquisitionStatus": "acquired"
+  },
+  {
+    "id": "asset-098",
+    "sourceUrl": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6af7eb23c7280f9ee2c794c7_Time%20Icon.png",
+    "originalFilename": "6af7eb23c7280f9ee2c794c7_Time Icon.png",
+    "localFilename": "585bbba6_6af7eb23c7280f9ee2c794c7_Time_Icon.png",
+    "referenceRoutes": [
+      "ep-01",
+      "ep-02",
+      "ep-03",
+      "ep-04",
+      "ep-05"
+    ],
+    "discoveryTypes": [
+      "image",
+      "html-cdn"
+    ],
+    "mimeType": "image/png",
+    "originalFileSize": 311,
+    "originalWidth": 16,
+    "originalHeight": 16,
+    "hasTransparency": true,
+    "sha256": "1a402c1652a9043fdefe33c3c0f2b52a94266f0859457bdc38633e5c1c95b6d2",
+    "duplicateOf": null,
+    "masterPath": "assets-source/original/585bbba6_6af7eb23c7280f9ee2c794c7_Time_Icon.png",
+    "deliveryPath": "/assets/cdn/585bbba6_6af7eb23c7280f9ee2c794c7_Time_Icon.png",
+    "acquisitionStatus": "acquired"
+  },
+  {
+    "id": "asset-099",
+    "sourceUrl": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6af7eb8561ae74f71bee12a7_White%20Icon%20Item.png",
+    "originalFilename": "6af7eb8561ae74f71bee12a7_White Icon Item.png",
+    "localFilename": "2529091e_6af7eb8561ae74f71bee12a7_White_Icon_Item.png",
+    "referenceRoutes": [
+      "ep-01",
+      "ep-02",
+      "ep-03",
+      "ep-04",
+      "ep-05"
+    ],
+    "discoveryTypes": [
+      "image",
+      "html-cdn"
+    ],
+    "mimeType": "image/png",
+    "originalFileSize": 397,
+    "originalWidth": 13,
+    "originalHeight": 18,
+    "hasTransparency": true,
+    "sha256": "8feb566242d5aeea511088be175d1d7fd21bc8dccc955b1df623679001605841",
+    "duplicateOf": null,
+    "masterPath": "assets-source/original/2529091e_6af7eb8561ae74f71bee12a7_White_Icon_Item.png",
+    "deliveryPath": "/assets/cdn/2529091e_6af7eb8561ae74f71bee12a7_White_Icon_Item.png",
+    "acquisitionStatus": "acquired"
+  },
+  {
+    "id": "asset-100",
+    "sourceUrl": "https://cdn.prod.website-files.com/6af6ea277677c1a2aa85315d/6af7ee3feae56f54a599d5cc_Epi%20One.webp",
+    "originalFilename": "6af7ee3feae56f54a599d5cc_Epi One.webp",
+    "localFilename": "6ea2bb9d_6af7ee3feae56f54a599d5cc_Epi_One.webp",
+    "referenceRoutes": [
+      "ep-01"
+    ],
+    "discoveryTypes": [
+      "image",
+      "image-srcset",
+      "html-cdn"
+    ],
+    "mimeType": "image/webp",
+    "originalFileSize": 59528,
+    "originalWidth": 1336,
+    "originalHeight": 511,
+    "hasTransparency": false,
+    "sha256": "6d680cab121519b8cd3924a279948e8b8ca85910ddd8e4ca38c97499dae818ca",
+    "duplicateOf": null,
+    "masterPath": "assets-source/original/6ea2bb9d_6af7ee3feae56f54a599d5cc_Epi_One.webp",
+    "deliveryPath": "/assets/cdn/6ea2bb9d_6af7ee3feae56f54a599d5cc_Epi_One.webp",
+    "acquisitionStatus": "acquired"
+  },
+  {
+    "id": "asset-101",
+    "sourceUrl": "https://cdn.prod.website-files.com/6af6ea277677c1a2aa85315d/6af7ee3feae56f54a599d5cc_Epi%20One-p-500.webp",
+    "originalFilename": "6af7ee3feae56f54a599d5cc_Epi One-p-500.webp",
+    "localFilename": "9e6ce415_6af7ee3feae56f54a599d5cc_Epi_One-p-500.webp",
+    "referenceRoutes": [
+      "ep-01"
+    ],
+    "discoveryTypes": [
+      "image-srcset",
+      "html-cdn"
+    ],
+    "mimeType": "image/webp",
+    "originalFileSize": 14408,
+    "originalWidth": 500,
+    "originalHeight": 191,
+    "hasTransparency": false,
+    "sha256": "12e07e184b099de02b5528dfe2ba1e49087c70906bf0bf60f69b72fc2cf7491c",
+    "duplicateOf": null,
+    "masterPath": "assets-source/original/9e6ce415_6af7ee3feae56f54a599d5cc_Epi_One-p-500.webp",
+    "deliveryPath": "/assets/cdn/9e6ce415_6af7ee3feae56f54a599d5cc_Epi_One-p-500.webp",
+    "acquisitionStatus": "acquired"
+  },
+  {
+    "id": "asset-102",
+    "sourceUrl": "https://cdn.prod.website-files.com/6af6ea277677c1a2aa85315d/6af7ee3feae56f54a599d5cc_Epi%20One-p-800.webp",
+    "originalFilename": "6af7ee3feae56f54a599d5cc_Epi One-p-800.webp",
+    "localFilename": "ba42a618_6af7ee3feae56f54a599d5cc_Epi_One-p-800.webp",
+    "referenceRoutes": [
+      "ep-01"
+    ],
+    "discoveryTypes": [
+      "image-srcset",
+      "html-cdn"
+    ],
+    "mimeType": "image/webp",
+    "originalFileSize": 28674,
+    "originalWidth": 800,
+    "originalHeight": 306,
+    "hasTransparency": false,
+    "sha256": "86e2a04ad14c097da605e7061a99c5b2dc604809c3a7e69a6f488da3871b0b4b",
+    "duplicateOf": null,
+    "masterPath": "assets-source/original/ba42a618_6af7ee3feae56f54a599d5cc_Epi_One-p-800.webp",
+    "deliveryPath": "/assets/cdn/ba42a618_6af7ee3feae56f54a599d5cc_Epi_One-p-800.webp",
+    "acquisitionStatus": "acquired"
+  },
+  {
+    "id": "asset-103",
+    "sourceUrl": "https://cdn.prod.website-files.com/6af6ea277677c1a2aa85315d/6af7ee3feae56f54a599d5cc_Epi%20One-p-1080.webp",
+    "originalFilename": "6af7ee3feae56f54a599d5cc_Epi One-p-1080.webp",
+    "localFilename": "e522b98d_6af7ee3feae56f54a599d5cc_Epi_One-p-1080.webp",
+    "referenceRoutes": [
+      "ep-01"
+    ],
+    "discoveryTypes": [
+      "image-srcset",
+      "html-cdn"
+    ],
+    "mimeType": "image/webp",
+    "originalFileSize": 43982,
+    "originalWidth": 1080,
+    "originalHeight": 413,
+    "hasTransparency": false,
+    "sha256": "2efe10d7f5a54a6f543ea698ca186fcb7b6bc97546d10a83f2f90b36d626c2ae",
+    "duplicateOf": null,
+    "masterPath": "assets-source/original/e522b98d_6af7ee3feae56f54a599d5cc_Epi_One-p-1080.webp",
+    "deliveryPath": "/assets/cdn/e522b98d_6af7ee3feae56f54a599d5cc_Epi_One-p-1080.webp",
+    "acquisitionStatus": "acquired"
+  },
+  {
+    "id": "asset-104",
+    "sourceUrl": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6add96a7fc1021a5c26eaecf_White%20Icon.svg",
+    "originalFilename": "6add96a7fc1021a5c26eaecf_White Icon.svg",
+    "localFilename": "f0aff131_6add96a7fc1021a5c26eaecf_White_Icon.svg",
+    "referenceRoutes": [
+      "ep-01",
+      "ep-02",
+      "ep-03",
+      "ep-04",
+      "ep-05",
+      "episodes-index",
+      "home"
+    ],
+    "discoveryTypes": [
+      "image",
+      "html-cdn"
+    ],
+    "mimeType": "image/svg+xml",
+    "originalFileSize": 7983,
+    "originalWidth": 23,
+    "originalHeight": 20,
+    "hasTransparency": null,
+    "sha256": "71445e5c402f8689c51ff2288bc35855a275d8ac7a394b6542d236bdf393024b",
+    "duplicateOf": null,
+    "masterPath": "assets-source/original/f0aff131_6add96a7fc1021a5c26eaecf_White_Icon.svg",
+    "deliveryPath": "/assets/cdn/f0aff131_6add96a7fc1021a5c26eaecf_White_Icon.svg",
+    "acquisitionStatus": "acquired"
+  },
+  {
+    "id": "asset-105",
+    "sourceUrl": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6add96e384aac2f5a36006fe_Arrow%20Icon.svg",
+    "originalFilename": "6add96e384aac2f5a36006fe_Arrow Icon.svg",
+    "localFilename": "0243d9b6_6add96e384aac2f5a36006fe_Arrow_Icon.svg",
+    "referenceRoutes": [
+      "ep-01",
+      "ep-02",
+      "ep-03",
+      "ep-04",
+      "ep-05",
+      "episodes-index",
+      "home"
+    ],
+    "discoveryTypes": [
+      "image",
+      "html-cdn"
+    ],
+    "mimeType": "image/svg+xml",
+    "originalFileSize": 499,
+    "originalWidth": 22,
+    "originalHeight": 14,
+    "hasTransparency": null,
+    "sha256": "9f94f2c9aa9049fb65f34ca3c804c476b6f2abf15a3f119ff3a67770a1a090e8",
+    "duplicateOf": null,
+    "masterPath": "assets-source/original/0243d9b6_6add96e384aac2f5a36006fe_Arrow_Icon.svg",
+    "deliveryPath": "/assets/cdn/0243d9b6_6add96e384aac2f5a36006fe_Arrow_Icon.svg",
+    "acquisitionStatus": "acquired"
+  },
+  {
+    "id": "asset-106",
+    "sourceUrl": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6add977657ea53ae58ee056d_Watch%20Icon.svg",
+    "originalFilename": "6add977657ea53ae58ee056d_Watch Icon.svg",
+    "localFilename": "fbdb3c13_6add977657ea53ae58ee056d_Watch_Icon.svg",
+    "referenceRoutes": [
+      "ep-01",
+      "ep-02",
+      "ep-03",
+      "ep-04",
+      "ep-05",
+      "episodes-index",
+      "home"
+    ],
+    "discoveryTypes": [
+      "image",
+      "html-cdn"
+    ],
+    "mimeType": "image/svg+xml",
+    "originalFileSize": 662,
+    "originalWidth": 16,
+    "originalHeight": 16,
+    "hasTransparency": null,
+    "sha256": "ccf6ebf925d91b9a371291dcf263724ab68e93a78a28a6f6b2c96c0b1b409e95",
+    "duplicateOf": null,
+    "masterPath": "assets-source/original/fbdb3c13_6add977657ea53ae58ee056d_Watch_Icon.svg",
+    "deliveryPath": "/assets/cdn/fbdb3c13_6add977657ea53ae58ee056d_Watch_Icon.svg",
+    "acquisitionStatus": "acquired"
+  },
+  {
+    "id": "asset-107",
+    "sourceUrl": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6add9b367cf0487f2049d917_Micophone.svg",
+    "originalFilename": "6add9b367cf0487f2049d917_Micophone.svg",
+    "localFilename": "6769ae07_6add9b367cf0487f2049d917_Micophone.svg",
+    "referenceRoutes": [
+      "ep-01",
+      "ep-02",
+      "ep-03",
+      "ep-04",
+      "ep-05",
+      "episodes-index",
+      "home"
+    ],
+    "discoveryTypes": [
+      "image",
+      "html-cdn"
+    ],
+    "mimeType": "image/svg+xml",
+    "originalFileSize": 974,
+    "originalWidth": 13,
+    "originalHeight": 18,
+    "hasTransparency": null,
+    "sha256": "f819e188b1ebc92d8f7fa327d4e22c747d4bc9d55160930c616b56b285a44453",
+    "duplicateOf": null,
+    "masterPath": "assets-source/original/6769ae07_6add9b367cf0487f2049d917_Micophone.svg",
+    "deliveryPath": "/assets/cdn/6769ae07_6add9b367cf0487f2049d917_Micophone.svg",
+    "acquisitionStatus": "acquired"
+  },
+  {
+    "id": "asset-108",
+    "sourceUrl": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae7ff2bd883432b311c18f0_Icon%20Two.svg",
+    "originalFilename": "6ae7ff2bd883432b311c18f0_Icon Two.svg",
+    "localFilename": "567990ef_6ae7ff2bd883432b311c18f0_Icon_Two.svg",
+    "referenceRoutes": [
+      "ep-01",
+      "ep-02",
+      "ep-03",
+      "ep-04",
+      "ep-05",
+      "episodes-index",
+      "home"
+    ],
+    "discoveryTypes": [
+      "image",
+      "html-cdn"
+    ],
+    "mimeType": "image/svg+xml",
+    "originalFileSize": 1399,
+    "originalWidth": 24,
+    "originalHeight": 24,
+    "hasTransparency": null,
+    "sha256": "9a292d3ef173b7378eb022815fcf1c32c06ff5b9d6e2bd26f095f54d49269b0e",
+    "duplicateOf": null,
+    "masterPath": "assets-source/original/567990ef_6ae7ff2bd883432b311c18f0_Icon_Two.svg",
+    "deliveryPath": "/assets/cdn/567990ef_6ae7ff2bd883432b311c18f0_Icon_Two.svg",
+    "acquisitionStatus": "acquired"
+  },
+  {
+    "id": "asset-109",
+    "sourceUrl": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae7ff2bf56a03d13d55280c_Icon%20Four.svg",
+    "originalFilename": "6ae7ff2bf56a03d13d55280c_Icon Four.svg",
+    "localFilename": "36f44227_6ae7ff2bf56a03d13d55280c_Icon_Four.svg",
+    "referenceRoutes": [
+      "ep-01",
+      "ep-02",
+      "ep-03",
+      "ep-04",
+      "ep-05",
+      "episodes-index",
+      "home"
+    ],
+    "discoveryTypes": [
+      "image",
+      "html-cdn"
+    ],
+    "mimeType": "image/svg+xml",
+    "originalFileSize": 1805,
+    "originalWidth": 24,
+    "originalHeight": 24,
+    "hasTransparency": null,
+    "sha256": "68f81c947b31ffbeb6fc416349de51422adc5932bf9867ebb1e678058caec92c",
+    "duplicateOf": null,
+    "masterPath": "assets-source/original/36f44227_6ae7ff2bf56a03d13d55280c_Icon_Four.svg",
+    "deliveryPath": "/assets/cdn/36f44227_6ae7ff2bf56a03d13d55280c_Icon_Four.svg",
+    "acquisitionStatus": "acquired"
+  },
+  {
+    "id": "asset-110",
+    "sourceUrl": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae7ff2b4c5f5b90312cd5e6_Icon%20Three.svg",
+    "originalFilename": "6ae7ff2b4c5f5b90312cd5e6_Icon Three.svg",
+    "localFilename": "b2225fac_6ae7ff2b4c5f5b90312cd5e6_Icon_Three.svg",
+    "referenceRoutes": [
+      "ep-01",
+      "ep-02",
+      "ep-03",
+      "ep-04",
+      "ep-05",
+      "episodes-index",
+      "home"
+    ],
+    "discoveryTypes": [
+      "image",
+      "html-cdn"
+    ],
+    "mimeType": "image/svg+xml",
+    "originalFileSize": 649,
+    "originalWidth": 24,
+    "originalHeight": 26,
+    "hasTransparency": null,
+    "sha256": "3c973e641dc6f3a97c9400b084528e0fa135d3b075d6e368945c51a0e0070e03",
+    "duplicateOf": null,
+    "masterPath": "assets-source/original/b2225fac_6ae7ff2b4c5f5b90312cd5e6_Icon_Three.svg",
+    "deliveryPath": "/assets/cdn/b2225fac_6ae7ff2b4c5f5b90312cd5e6_Icon_Three.svg",
+    "acquisitionStatus": "acquired"
+  },
+  {
+    "id": "asset-111",
+    "sourceUrl": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae7ff2bd5d7d3e0a45b5651_Icon%20one.svg",
+    "originalFilename": "6ae7ff2bd5d7d3e0a45b5651_Icon one.svg",
+    "localFilename": "b93a37ec_6ae7ff2bd5d7d3e0a45b5651_Icon_one.svg",
+    "referenceRoutes": [
+      "ep-01",
+      "ep-02",
+      "ep-03",
+      "ep-04",
+      "ep-05",
+      "episodes-index",
+      "home"
+    ],
+    "discoveryTypes": [
+      "image",
+      "html-cdn"
+    ],
+    "mimeType": "image/svg+xml",
+    "originalFileSize": 1382,
+    "originalWidth": 24,
+    "originalHeight": 25,
+    "hasTransparency": null,
+    "sha256": "91ea9b59e43ef452edb9533f7ece185c9eece1ffa9757adf388b096867f6eeeb",
+    "duplicateOf": null,
+    "masterPath": "assets-source/original/b93a37ec_6ae7ff2bd5d7d3e0a45b5651_Icon_one.svg",
+    "deliveryPath": "/assets/cdn/b93a37ec_6ae7ff2bd5d7d3e0a45b5651_Icon_one.svg",
+    "acquisitionStatus": "acquired"
+  },
+  {
+    "id": "asset-112",
+    "sourceUrl": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae7ff2be86c687666c2a9b5_Icon%20Five.svg",
+    "originalFilename": "6ae7ff2be86c687666c2a9b5_Icon Five.svg",
+    "localFilename": "91ca5145_6ae7ff2be86c687666c2a9b5_Icon_Five.svg",
+    "referenceRoutes": [
+      "ep-01",
+      "ep-02",
+      "ep-03",
+      "ep-04",
+      "ep-05",
+      "episodes-index",
+      "home"
+    ],
+    "discoveryTypes": [
+      "image",
+      "html-cdn"
+    ],
+    "mimeType": "image/svg+xml",
+    "originalFileSize": 753,
+    "originalWidth": 24,
+    "originalHeight": 24,
+    "hasTransparency": null,
+    "sha256": "542df344e51d703ce6f342ff346863563f746ba34b53c9c27d81dace459305c5",
+    "duplicateOf": null,
+    "masterPath": "assets-source/original/91ca5145_6ae7ff2be86c687666c2a9b5_Icon_Five.svg",
+    "deliveryPath": "/assets/cdn/91ca5145_6ae7ff2be86c687666c2a9b5_Icon_Five.svg",
+    "acquisitionStatus": "acquired"
+  },
+  {
+    "id": "asset-113",
+    "sourceUrl": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6add9bfe86ce994badcc7fc2_Micor%20Icon.svg",
+    "originalFilename": "6add9bfe86ce994badcc7fc2_Micor Icon.svg",
+    "localFilename": "7269b2df_6add9bfe86ce994badcc7fc2_Micor_Icon.svg",
+    "referenceRoutes": [
+      "ep-01",
+      "ep-02",
+      "ep-03",
+      "ep-04",
+      "ep-05",
+      "episodes-index",
+      "home"
+    ],
+    "discoveryTypes": [
+      "image",
+      "html-cdn"
+    ],
+    "mimeType": "image/svg+xml",
+    "originalFileSize": 1920,
+    "originalWidth": 176,
+    "originalHeight": 188,
+    "hasTransparency": null,
+    "sha256": "9092fceb22993a4450bef8cfa893e347f2a572355a2a783f4b50135bec31c9ce",
+    "duplicateOf": null,
+    "masterPath": "assets-source/original/7269b2df_6add9bfe86ce994badcc7fc2_Micor_Icon.svg",
+    "deliveryPath": "/assets/cdn/7269b2df_6add9bfe86ce994badcc7fc2_Micor_Icon.svg",
+    "acquisitionStatus": "acquired"
+  },
+  {
+    "id": "asset-114",
+    "sourceUrl": "https://cdn.prod.website-files.com/6af6ea277677c1a2aa85315d/6af6ec41e44fa3d6464faa1b_Image%20Two.webp",
+    "originalFilename": "6af6ec41e44fa3d6464faa1b_Image Two.webp",
+    "localFilename": "7a11dace_6af6ec41e44fa3d6464faa1b_Image_Two.webp",
+    "referenceRoutes": [
+      "ep-01",
+      "ep-03",
+      "ep-04",
+      "ep-05",
+      "episodes-index",
+      "home",
+      "ep-02"
+    ],
+    "discoveryTypes": [
+      "image",
+      "html-cdn"
+    ],
+    "mimeType": "image/webp",
+    "originalFileSize": 33584,
+    "originalWidth": 494,
+    "originalHeight": 511,
+    "hasTransparency": false,
+    "sha256": "7565f4cdbfd64bde007cd1ddf86c6afcd23a80613fa11423e255c8ac3916b987",
+    "duplicateOf": null,
+    "masterPath": "assets-source/original/7a11dace_6af6ec41e44fa3d6464faa1b_Image_Two.webp",
+    "deliveryPath": "/assets/cdn/7a11dace_6af6ec41e44fa3d6464faa1b_Image_Two.webp",
+    "acquisitionStatus": "acquired"
+  },
+  {
+    "id": "asset-115",
+    "sourceUrl": "https://cdn.prod.website-files.com/6af6ea277677c1a2aa85315d/6af6ec68793de0811192bb0a_Three.webp",
+    "originalFilename": "6af6ec68793de0811192bb0a_Three.webp",
+    "localFilename": "1ba87ac0_6af6ec68793de0811192bb0a_Three.webp",
+    "referenceRoutes": [
+      "ep-01",
+      "ep-02",
+      "episodes-index",
+      "home",
+      "ep-03"
+    ],
+    "discoveryTypes": [
+      "image",
+      "html-cdn"
+    ],
+    "mimeType": "image/webp",
+    "originalFileSize": 23842,
+    "originalWidth": 494,
+    "originalHeight": 511,
+    "hasTransparency": false,
+    "sha256": "a65e2e8d14190da636a74f7de1c5fb81fd1a9e21a4665bcf5e7008c562ad7c92",
+    "duplicateOf": null,
+    "masterPath": "assets-source/original/1ba87ac0_6af6ec68793de0811192bb0a_Three.webp",
+    "deliveryPath": "/assets/cdn/1ba87ac0_6af6ec68793de0811192bb0a_Three.webp",
+    "acquisitionStatus": "acquired"
+  },
+  {
+    "id": "asset-116",
+    "sourceUrl": "https://cdn.prod.website-files.com/6af6ea277677c1a2aa85315d/6af7ee1b1224a3892dac4783_Epi%20Two.webp",
+    "originalFilename": "6af7ee1b1224a3892dac4783_Epi Two.webp",
+    "localFilename": "dc13d0b8_6af7ee1b1224a3892dac4783_Epi_Two.webp",
+    "referenceRoutes": [
+      "ep-02"
+    ],
+    "discoveryTypes": [
+      "image",
+      "image-srcset",
+      "html-cdn"
+    ],
+    "mimeType": "image/webp",
+    "originalFileSize": 36772,
+    "originalWidth": 1336,
+    "originalHeight": 511,
+    "hasTransparency": false,
+    "sha256": "85c6d24b0811d3bff32fcba42f05ea5329a067fc8b6f7784d3d3cdb1a636bf1e",
+    "duplicateOf": null,
+    "masterPath": "assets-source/original/dc13d0b8_6af7ee1b1224a3892dac4783_Epi_Two.webp",
+    "deliveryPath": "/assets/cdn/dc13d0b8_6af7ee1b1224a3892dac4783_Epi_Two.webp",
+    "acquisitionStatus": "acquired"
+  },
+  {
+    "id": "asset-117",
+    "sourceUrl": "https://cdn.prod.website-files.com/6af6ea277677c1a2aa85315d/6af7ee1b1224a3892dac4783_Epi%20Two-p-500.webp",
+    "originalFilename": "6af7ee1b1224a3892dac4783_Epi Two-p-500.webp",
+    "localFilename": "a4f562d2_6af7ee1b1224a3892dac4783_Epi_Two-p-500.webp",
+    "referenceRoutes": [
+      "ep-02"
+    ],
+    "discoveryTypes": [
+      "image-srcset",
+      "html-cdn"
+    ],
+    "mimeType": "image/webp",
+    "originalFileSize": 12360,
+    "originalWidth": 500,
+    "originalHeight": 191,
+    "hasTransparency": false,
+    "sha256": "0008819874c5f07cbf75f8031ccf6d6486f6f3ec93be7dcfe42ec535a4db5153",
+    "duplicateOf": null,
+    "masterPath": "assets-source/original/a4f562d2_6af7ee1b1224a3892dac4783_Epi_Two-p-500.webp",
+    "deliveryPath": "/assets/cdn/a4f562d2_6af7ee1b1224a3892dac4783_Epi_Two-p-500.webp",
+    "acquisitionStatus": "acquired"
+  },
+  {
+    "id": "asset-118",
+    "sourceUrl": "https://cdn.prod.website-files.com/6af6ea277677c1a2aa85315d/6af7ee1b1224a3892dac4783_Epi%20Two-p-800.webp",
+    "originalFilename": "6af7ee1b1224a3892dac4783_Epi Two-p-800.webp",
+    "localFilename": "80f11892_6af7ee1b1224a3892dac4783_Epi_Two-p-800.webp",
+    "referenceRoutes": [
+      "ep-02"
+    ],
+    "discoveryTypes": [
+      "image-srcset",
+      "html-cdn"
+    ],
+    "mimeType": "image/webp",
+    "originalFileSize": 23094,
+    "originalWidth": 800,
+    "originalHeight": 306,
+    "hasTransparency": false,
+    "sha256": "749dd5ec83d942671f7a7c5cebe0d37afe34bd97f14eeed600474249f10621d7",
+    "duplicateOf": null,
+    "masterPath": "assets-source/original/80f11892_6af7ee1b1224a3892dac4783_Epi_Two-p-800.webp",
+    "deliveryPath": "/assets/cdn/80f11892_6af7ee1b1224a3892dac4783_Epi_Two-p-800.webp",
+    "acquisitionStatus": "acquired"
+  },
+  {
+    "id": "asset-119",
+    "sourceUrl": "https://cdn.prod.website-files.com/6af6ea277677c1a2aa85315d/6af7ee1b1224a3892dac4783_Epi%20Two-p-1080.webp",
+    "originalFilename": "6af7ee1b1224a3892dac4783_Epi Two-p-1080.webp",
+    "localFilename": "0eb7b38d_6af7ee1b1224a3892dac4783_Epi_Two-p-1080.webp",
+    "referenceRoutes": [
+      "ep-02"
+    ],
+    "discoveryTypes": [
+      "image-srcset",
+      "html-cdn"
+    ],
+    "mimeType": "image/webp",
+    "originalFileSize": 35570,
+    "originalWidth": 1080,
+    "originalHeight": 413,
+    "hasTransparency": false,
+    "sha256": "e5bd4a06c763cf84d8b9665667251364f8ef9b71eafa6535c7696268100088c7",
+    "duplicateOf": null,
+    "masterPath": "assets-source/original/0eb7b38d_6af7ee1b1224a3892dac4783_Epi_Two-p-1080.webp",
+    "deliveryPath": "/assets/cdn/0eb7b38d_6af7ee1b1224a3892dac4783_Epi_Two-p-1080.webp",
+    "acquisitionStatus": "acquired"
+  },
+  {
+    "id": "asset-120",
+    "sourceUrl": "https://cdn.prod.website-files.com/6af6ea277677c1a2aa85315d/6af6ebf01ff4560a0b5c22e5_One.webp",
+    "originalFilename": "6af6ebf01ff4560a0b5c22e5_One.webp",
+    "localFilename": "c7e45417_6af6ebf01ff4560a0b5c22e5_One.webp",
+    "referenceRoutes": [
+      "ep-02",
+      "ep-03",
+      "ep-04",
+      "ep-05",
+      "episodes-index",
+      "home",
+      "ep-01"
+    ],
+    "discoveryTypes": [
+      "image",
+      "html-cdn"
+    ],
+    "mimeType": "image/webp",
+    "originalFileSize": 26942,
+    "originalWidth": 494,
+    "originalHeight": 511,
+    "hasTransparency": false,
+    "sha256": "ac2ef65f1bd37ffbceb022c75ea41b06ec300e699e7e67098a7a9fcd5f434c1b",
+    "duplicateOf": null,
+    "masterPath": "assets-source/original/c7e45417_6af6ebf01ff4560a0b5c22e5_One.webp",
+    "deliveryPath": "/assets/cdn/c7e45417_6af6ebf01ff4560a0b5c22e5_One.webp",
+    "acquisitionStatus": "acquired"
+  },
+  {
+    "id": "asset-121",
+    "sourceUrl": "https://cdn.prod.website-files.com/6af6ea277677c1a2aa85315d/6af7ee0e78008228b62e4c83_Epid%20Three.webp",
+    "originalFilename": "6af7ee0e78008228b62e4c83_Epid Three.webp",
+    "localFilename": "c8835f7e_6af7ee0e78008228b62e4c83_Epid_Three.webp",
+    "referenceRoutes": [
+      "ep-03"
+    ],
+    "discoveryTypes": [
+      "image",
+      "image-srcset",
+      "html-cdn"
+    ],
+    "mimeType": "image/webp",
+    "originalFileSize": 23176,
+    "originalWidth": 1336,
+    "originalHeight": 511,
+    "hasTransparency": false,
+    "sha256": "55f5cf3f59f5585c1a18708d1266325036076462704522336da23469e202bf16",
+    "duplicateOf": null,
+    "masterPath": "assets-source/original/c8835f7e_6af7ee0e78008228b62e4c83_Epid_Three.webp",
+    "deliveryPath": "/assets/cdn/c8835f7e_6af7ee0e78008228b62e4c83_Epid_Three.webp",
+    "acquisitionStatus": "acquired"
+  },
+  {
+    "id": "asset-122",
+    "sourceUrl": "https://cdn.prod.website-files.com/6af6ea277677c1a2aa85315d/6af7ee0e78008228b62e4c83_Epid%20Three-p-500.webp",
+    "originalFilename": "6af7ee0e78008228b62e4c83_Epid Three-p-500.webp",
+    "localFilename": "42aaf03d_6af7ee0e78008228b62e4c83_Epid_Three-p-500.webp",
+    "referenceRoutes": [
+      "ep-03"
+    ],
+    "discoveryTypes": [
+      "image-srcset",
+      "html-cdn"
+    ],
+    "mimeType": "image/webp",
+    "originalFileSize": 6970,
+    "originalWidth": 500,
+    "originalHeight": 191,
+    "hasTransparency": false,
+    "sha256": "a07a838bc1120713e23403c841f09e67db21cbe208b8ccc8856ef6d785c6bcc5",
+    "duplicateOf": null,
+    "masterPath": "assets-source/original/42aaf03d_6af7ee0e78008228b62e4c83_Epid_Three-p-500.webp",
+    "deliveryPath": "/assets/cdn/42aaf03d_6af7ee0e78008228b62e4c83_Epid_Three-p-500.webp",
+    "acquisitionStatus": "acquired"
+  },
+  {
+    "id": "asset-123",
+    "sourceUrl": "https://cdn.prod.website-files.com/6af6ea277677c1a2aa85315d/6af7ee0e78008228b62e4c83_Epid%20Three-p-800.webp",
+    "originalFilename": "6af7ee0e78008228b62e4c83_Epid Three-p-800.webp",
+    "localFilename": "e8c00e38_6af7ee0e78008228b62e4c83_Epid_Three-p-800.webp",
+    "referenceRoutes": [
+      "ep-03"
+    ],
+    "discoveryTypes": [
+      "image-srcset",
+      "html-cdn"
+    ],
+    "mimeType": "image/webp",
+    "originalFileSize": 12832,
+    "originalWidth": 800,
+    "originalHeight": 306,
+    "hasTransparency": false,
+    "sha256": "52acdd1715cdd25cbbf75c21838c48c7b791feb5131b9837c9b98bd3451c3880",
+    "duplicateOf": null,
+    "masterPath": "assets-source/original/e8c00e38_6af7ee0e78008228b62e4c83_Epid_Three-p-800.webp",
+    "deliveryPath": "/assets/cdn/e8c00e38_6af7ee0e78008228b62e4c83_Epid_Three-p-800.webp",
+    "acquisitionStatus": "acquired"
+  },
+  {
+    "id": "asset-124",
+    "sourceUrl": "https://cdn.prod.website-files.com/6af6ea277677c1a2aa85315d/6af7ee0e78008228b62e4c83_Epid%20Three-p-1080.webp",
+    "originalFilename": "6af7ee0e78008228b62e4c83_Epid Three-p-1080.webp",
+    "localFilename": "d07ffe59_6af7ee0e78008228b62e4c83_Epid_Three-p-1080.webp",
+    "referenceRoutes": [
+      "ep-03"
+    ],
+    "discoveryTypes": [
+      "image-srcset",
+      "html-cdn"
+    ],
+    "mimeType": "image/webp",
+    "originalFileSize": 18118,
+    "originalWidth": 1080,
+    "originalHeight": 413,
+    "hasTransparency": false,
+    "sha256": "e0f4807eeb128b8bcae703259be195a09d31265857ddfa28c857bad53703035b",
+    "duplicateOf": null,
+    "masterPath": "assets-source/original/d07ffe59_6af7ee0e78008228b62e4c83_Epid_Three-p-1080.webp",
+    "deliveryPath": "/assets/cdn/d07ffe59_6af7ee0e78008228b62e4c83_Epid_Three-p-1080.webp",
+    "acquisitionStatus": "acquired"
+  },
+  {
+    "id": "asset-125",
+    "sourceUrl": "https://cdn.prod.website-files.com/6af6ea277677c1a2aa85315d/6af7edff56e6ddc7453141b8_Epi%20Four.webp",
+    "originalFilename": "6af7edff56e6ddc7453141b8_Epi Four.webp",
+    "localFilename": "a903da2b_6af7edff56e6ddc7453141b8_Epi_Four.webp",
+    "referenceRoutes": [
+      "ep-04"
+    ],
+    "discoveryTypes": [
+      "image",
+      "image-srcset",
+      "html-cdn"
+    ],
+    "mimeType": "image/webp",
+    "originalFileSize": 24106,
+    "originalWidth": 1336,
+    "originalHeight": 511,
+    "hasTransparency": false,
+    "sha256": "8f6f84e1e510edda1001728c7ee4f318d73d3965cae3725f7779fabc27401303",
+    "duplicateOf": null,
+    "masterPath": "assets-source/original/a903da2b_6af7edff56e6ddc7453141b8_Epi_Four.webp",
+    "deliveryPath": "/assets/cdn/a903da2b_6af7edff56e6ddc7453141b8_Epi_Four.webp",
+    "acquisitionStatus": "acquired"
+  },
+  {
+    "id": "asset-126",
+    "sourceUrl": "https://cdn.prod.website-files.com/6af6ea277677c1a2aa85315d/6af7edff56e6ddc7453141b8_Epi%20Four-p-500.webp",
+    "originalFilename": "6af7edff56e6ddc7453141b8_Epi Four-p-500.webp",
+    "localFilename": "08f955c1_6af7edff56e6ddc7453141b8_Epi_Four-p-500.webp",
+    "referenceRoutes": [
+      "ep-04"
+    ],
+    "discoveryTypes": [
+      "image-srcset",
+      "html-cdn"
+    ],
+    "mimeType": "image/webp",
+    "originalFileSize": 7826,
+    "originalWidth": 500,
+    "originalHeight": 191,
+    "hasTransparency": false,
+    "sha256": "bb4cac286c09474dc1fba836322bb72ba8c5234c6a1140d0c47857051bcb240b",
+    "duplicateOf": null,
+    "masterPath": "assets-source/original/08f955c1_6af7edff56e6ddc7453141b8_Epi_Four-p-500.webp",
+    "deliveryPath": "/assets/cdn/08f955c1_6af7edff56e6ddc7453141b8_Epi_Four-p-500.webp",
+    "acquisitionStatus": "acquired"
+  },
+  {
+    "id": "asset-127",
+    "sourceUrl": "https://cdn.prod.website-files.com/6af6ea277677c1a2aa85315d/6af7edff56e6ddc7453141b8_Epi%20Four-p-800.webp",
+    "originalFilename": "6af7edff56e6ddc7453141b8_Epi Four-p-800.webp",
+    "localFilename": "8e7b36ee_6af7edff56e6ddc7453141b8_Epi_Four-p-800.webp",
+    "referenceRoutes": [
+      "ep-04"
+    ],
+    "discoveryTypes": [
+      "image-srcset",
+      "html-cdn"
+    ],
+    "mimeType": "image/webp",
+    "originalFileSize": 14670,
+    "originalWidth": 800,
+    "originalHeight": 306,
+    "hasTransparency": false,
+    "sha256": "478824da6410bf23198e308e89b63de5b87eeb304ecf6efc1695fc5183a4407e",
+    "duplicateOf": null,
+    "masterPath": "assets-source/original/8e7b36ee_6af7edff56e6ddc7453141b8_Epi_Four-p-800.webp",
+    "deliveryPath": "/assets/cdn/8e7b36ee_6af7edff56e6ddc7453141b8_Epi_Four-p-800.webp",
+    "acquisitionStatus": "acquired"
+  },
+  {
+    "id": "asset-128",
+    "sourceUrl": "https://cdn.prod.website-files.com/6af6ea277677c1a2aa85315d/6af7edff56e6ddc7453141b8_Epi%20Four-p-1080.webp",
+    "originalFilename": "6af7edff56e6ddc7453141b8_Epi Four-p-1080.webp",
+    "localFilename": "7eef42fa_6af7edff56e6ddc7453141b8_Epi_Four-p-1080.webp",
+    "referenceRoutes": [
+      "ep-04"
+    ],
+    "discoveryTypes": [
+      "image-srcset",
+      "html-cdn"
+    ],
+    "mimeType": "image/webp",
+    "originalFileSize": 21272,
+    "originalWidth": 1080,
+    "originalHeight": 413,
+    "hasTransparency": false,
+    "sha256": "9cc6de9baa46fa06df7dbb373f3820e0c3d373ef2ff5632aa752115b869d52e1",
+    "duplicateOf": null,
+    "masterPath": "assets-source/original/7eef42fa_6af7edff56e6ddc7453141b8_Epi_Four-p-1080.webp",
+    "deliveryPath": "/assets/cdn/7eef42fa_6af7edff56e6ddc7453141b8_Epi_Four-p-1080.webp",
+    "acquisitionStatus": "acquired"
+  },
+  {
+    "id": "asset-129",
+    "sourceUrl": "https://cdn.prod.website-files.com/6af6ea277677c1a2aa85315d/6af7edd0c154f2a749e2fa7b_Epi%20Five.webp",
+    "originalFilename": "6af7edd0c154f2a749e2fa7b_Epi Five.webp",
+    "localFilename": "11513710_6af7edd0c154f2a749e2fa7b_Epi_Five.webp",
+    "referenceRoutes": [
+      "ep-05"
+    ],
+    "discoveryTypes": [
+      "image",
+      "image-srcset",
+      "html-cdn"
+    ],
+    "mimeType": "image/webp",
+    "originalFileSize": 25774,
+    "originalWidth": 1336,
+    "originalHeight": 511,
+    "hasTransparency": false,
+    "sha256": "e1b3e83d7501ed7e26f3848c3ff2f0c40f6e178543475489201fe35f16e0434b",
+    "duplicateOf": null,
+    "masterPath": "assets-source/original/11513710_6af7edd0c154f2a749e2fa7b_Epi_Five.webp",
+    "deliveryPath": "/assets/cdn/11513710_6af7edd0c154f2a749e2fa7b_Epi_Five.webp",
+    "acquisitionStatus": "acquired"
+  },
+  {
+    "id": "asset-130",
+    "sourceUrl": "https://cdn.prod.website-files.com/6af6ea277677c1a2aa85315d/6af7edd0c154f2a749e2fa7b_Epi%20Five-p-500.webp",
+    "originalFilename": "6af7edd0c154f2a749e2fa7b_Epi Five-p-500.webp",
+    "localFilename": "27d53fde_6af7edd0c154f2a749e2fa7b_Epi_Five-p-500.webp",
+    "referenceRoutes": [
+      "ep-05"
+    ],
+    "discoveryTypes": [
+      "image-srcset",
+      "html-cdn"
+    ],
+    "mimeType": "image/webp",
+    "originalFileSize": 8142,
+    "originalWidth": 500,
+    "originalHeight": 191,
+    "hasTransparency": false,
+    "sha256": "bc9a2f6961b225fd733851311aca717b91e42686e4f523057f6a6a5fcc6e9bde",
+    "duplicateOf": null,
+    "masterPath": "assets-source/original/27d53fde_6af7edd0c154f2a749e2fa7b_Epi_Five-p-500.webp",
+    "deliveryPath": "/assets/cdn/27d53fde_6af7edd0c154f2a749e2fa7b_Epi_Five-p-500.webp",
+    "acquisitionStatus": "acquired"
+  },
+  {
+    "id": "asset-131",
+    "sourceUrl": "https://cdn.prod.website-files.com/6af6ea277677c1a2aa85315d/6af7edd0c154f2a749e2fa7b_Epi%20Five-p-800.webp",
+    "originalFilename": "6af7edd0c154f2a749e2fa7b_Epi Five-p-800.webp",
+    "localFilename": "39b76782_6af7edd0c154f2a749e2fa7b_Epi_Five-p-800.webp",
+    "referenceRoutes": [
+      "ep-05"
+    ],
+    "discoveryTypes": [
+      "image-srcset",
+      "html-cdn"
+    ],
+    "mimeType": "image/webp",
+    "originalFileSize": 14926,
+    "originalWidth": 800,
+    "originalHeight": 306,
+    "hasTransparency": false,
+    "sha256": "c768da47ec960e35aa1290ae95b7d9b7253d9dd5387c1de4905298973c22a0ff",
+    "duplicateOf": null,
+    "masterPath": "assets-source/original/39b76782_6af7edd0c154f2a749e2fa7b_Epi_Five-p-800.webp",
+    "deliveryPath": "/assets/cdn/39b76782_6af7edd0c154f2a749e2fa7b_Epi_Five-p-800.webp",
+    "acquisitionStatus": "acquired"
+  },
+  {
+    "id": "asset-132",
+    "sourceUrl": "https://cdn.prod.website-files.com/6af6ea277677c1a2aa85315d/6af7edd0c154f2a749e2fa7b_Epi%20Five-p-1080.webp",
+    "originalFilename": "6af7edd0c154f2a749e2fa7b_Epi Five-p-1080.webp",
+    "localFilename": "d927a6b6_6af7edd0c154f2a749e2fa7b_Epi_Five-p-1080.webp",
+    "referenceRoutes": [
+      "ep-05"
+    ],
+    "discoveryTypes": [
+      "image-srcset",
+      "html-cdn"
+    ],
+    "mimeType": "image/webp",
+    "originalFileSize": 21814,
+    "originalWidth": 1080,
+    "originalHeight": 413,
+    "hasTransparency": false,
+    "sha256": "6621fab2644b260ee73123a4cb41019b1eab1a41fe93f70e5e7bcfa6a3ceffb2",
+    "duplicateOf": null,
+    "masterPath": "assets-source/original/d927a6b6_6af7edd0c154f2a749e2fa7b_Epi_Five-p-1080.webp",
+    "deliveryPath": "/assets/cdn/d927a6b6_6af7edd0c154f2a749e2fa7b_Epi_Five-p-1080.webp",
+    "acquisitionStatus": "acquired"
+  },
+  {
+    "id": "asset-133",
+    "sourceUrl": "https://cdn.prod.website-files.com/6af6ea277677c1a2aa85315d/6af6ec8c1ac74c6ac69de170_Four.webp",
+    "originalFilename": "6af6ec8c1ac74c6ac69de170_Four.webp",
+    "localFilename": "793cdfd3_6af6ec8c1ac74c6ac69de170_Four.webp",
+    "referenceRoutes": [
+      "episodes-index",
+      "home",
+      "ep-04"
+    ],
+    "discoveryTypes": [
+      "image",
+      "html-cdn"
+    ],
+    "mimeType": "image/webp",
+    "originalFileSize": 21852,
+    "originalWidth": 494,
+    "originalHeight": 511,
+    "hasTransparency": false,
+    "sha256": "348b4d840fda75e4674b55afa560d2349ef8488db47bbbe145147fd9339e2c01",
+    "duplicateOf": null,
+    "masterPath": "assets-source/original/793cdfd3_6af6ec8c1ac74c6ac69de170_Four.webp",
+    "deliveryPath": "/assets/cdn/793cdfd3_6af6ec8c1ac74c6ac69de170_Four.webp",
+    "acquisitionStatus": "acquired"
+  },
+  {
+    "id": "asset-134",
+    "sourceUrl": "https://cdn.prod.website-files.com/6af6ea277677c1a2aa85315d/6af6eca9855fd406311f6f78_Five.webp",
+    "originalFilename": "6af6eca9855fd406311f6f78_Five.webp",
+    "localFilename": "996812c2_6af6eca9855fd406311f6f78_Five.webp",
+    "referenceRoutes": [
+      "episodes-index",
+      "home",
+      "ep-05"
+    ],
+    "discoveryTypes": [
+      "image",
+      "html-cdn"
+    ],
+    "mimeType": "image/webp",
+    "originalFileSize": 27440,
+    "originalWidth": 494,
+    "originalHeight": 511,
+    "hasTransparency": false,
+    "sha256": "87c725935367245eedbd6fa2817957255f3348b38bbd105938d3d77fa153b34a",
+    "duplicateOf": null,
+    "masterPath": "assets-source/original/996812c2_6af6eca9855fd406311f6f78_Five.webp",
+    "deliveryPath": "/assets/cdn/996812c2_6af6eca9855fd406311f6f78_Five.webp",
+    "acquisitionStatus": "acquired"
+  },
+  {
+    "id": "asset-135",
+    "sourceUrl": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ad6cca4cd66b38f4a6bf686_Wave%20Icon.svg",
+    "originalFilename": "6ad6cca4cd66b38f4a6bf686_Wave Icon.svg",
+    "localFilename": "0ffce234_6ad6cca4cd66b38f4a6bf686_Wave_Icon.svg",
+    "referenceRoutes": [
+      "home"
+    ],
+    "discoveryTypes": [
+      "image",
+      "html-cdn"
+    ],
+    "mimeType": "image/svg+xml",
+    "originalFileSize": 1231,
+    "originalWidth": 1417,
+    "originalHeight": 182,
+    "hasTransparency": null,
+    "sha256": "11f0bf45fece2970c34f2c4006b176e5271f5ec0ac1d97dd8bc1747e8f0b4a96",
+    "duplicateOf": null,
+    "masterPath": "assets-source/original/0ffce234_6ad6cca4cd66b38f4a6bf686_Wave_Icon.svg",
+    "deliveryPath": "/assets/cdn/0ffce234_6ad6cca4cd66b38f4a6bf686_Wave_Icon.svg",
+    "acquisitionStatus": "acquired"
+  },
+  {
+    "id": "asset-136",
+    "sourceUrl": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ad6c9f8cd66b38f4a6b37dd_Icon.svg",
+    "originalFilename": "6ad6c9f8cd66b38f4a6b37dd_Icon.svg",
+    "localFilename": "1e71b8d4_6ad6c9f8cd66b38f4a6b37dd_Icon.svg",
+    "referenceRoutes": [
+      "home"
+    ],
+    "discoveryTypes": [
+      "image",
+      "html-cdn"
+    ],
+    "mimeType": "image/svg+xml",
+    "originalFileSize": 2998,
+    "originalWidth": 14,
+    "originalHeight": 14,
+    "hasTransparency": null,
+    "sha256": "7fd94b000cb4932ab95112652de0f757b29e69c16db15ed121b4018fda8ceb04",
+    "duplicateOf": null,
+    "masterPath": "assets-source/original/1e71b8d4_6ad6c9f8cd66b38f4a6b37dd_Icon.svg",
+    "deliveryPath": "/assets/cdn/1e71b8d4_6ad6c9f8cd66b38f4a6b37dd_Icon.svg",
+    "acquisitionStatus": "acquired"
+  },
+  {
+    "id": "asset-137",
+    "sourceUrl": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ad6cf0266a4025030c7863a_Round%20Box.webp",
+    "originalFilename": "6ad6cf0266a4025030c7863a_Round Box.webp",
+    "localFilename": "19d60d4b_6ad6cf0266a4025030c7863a_Round_Box.webp",
+    "referenceRoutes": [
+      "home"
+    ],
+    "discoveryTypes": [
+      "image",
+      "image-srcset",
+      "html-cdn"
+    ],
+    "mimeType": "image/webp",
+    "originalFileSize": 28628,
+    "originalWidth": 601,
+    "originalHeight": 601,
+    "hasTransparency": true,
+    "sha256": "97729e405bd26f91136aba95d446481b5a6560b215a3f028dd8d599010b74ab7",
+    "duplicateOf": null,
+    "masterPath": "assets-source/original/19d60d4b_6ad6cf0266a4025030c7863a_Round_Box.webp",
+    "deliveryPath": "/assets/cdn/19d60d4b_6ad6cf0266a4025030c7863a_Round_Box.webp",
+    "acquisitionStatus": "acquired"
+  },
+  {
+    "id": "asset-138",
+    "sourceUrl": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ad6cf0266a4025030c7863a_Round%20Box-p-500.png",
+    "originalFilename": "6ad6cf0266a4025030c7863a_Round Box-p-500.png",
+    "localFilename": "9d230fbf_6ad6cf0266a4025030c7863a_Round_Box-p-500.png",
+    "referenceRoutes": [
+      "home"
+    ],
+    "discoveryTypes": [
+      "image-srcset",
+      "html-cdn"
+    ],
+    "mimeType": "image/png",
+    "originalFileSize": 26134,
+    "originalWidth": 500,
+    "originalHeight": 500,
+    "hasTransparency": true,
+    "sha256": "afb56c799b4d4d6f4bc2b85c03b40964d9b39220965468761152b48ab6d55250",
+    "duplicateOf": null,
+    "masterPath": "assets-source/original/9d230fbf_6ad6cf0266a4025030c7863a_Round_Box-p-500.png",
+    "deliveryPath": "/assets/cdn/9d230fbf_6ad6cf0266a4025030c7863a_Round_Box-p-500.png",
+    "acquisitionStatus": "acquired"
+  },
+  {
+    "id": "asset-139",
+    "sourceUrl": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ad6cf6a13e26881c04f9d70_Micor.webp",
+    "originalFilename": "6ad6cf6a13e26881c04f9d70_Micor.webp",
+    "localFilename": "2262f91b_6ad6cf6a13e26881c04f9d70_Micor.webp",
+    "referenceRoutes": [
+      "home"
+    ],
+    "discoveryTypes": [
+      "image",
+      "image-srcset",
+      "html-cdn"
+    ],
+    "mimeType": "image/webp",
+    "originalFileSize": 51470,
+    "originalWidth": 918,
+    "originalHeight": 918,
+    "hasTransparency": true,
+    "sha256": "160cdc4a9ab65ead40fb9e9a7fce2c00fdae1e18b126719e47a44ac59a72b994",
+    "duplicateOf": null,
+    "masterPath": "assets-source/original/2262f91b_6ad6cf6a13e26881c04f9d70_Micor.webp",
+    "deliveryPath": "/assets/cdn/2262f91b_6ad6cf6a13e26881c04f9d70_Micor.webp",
+    "acquisitionStatus": "acquired"
+  },
+  {
+    "id": "asset-140",
+    "sourceUrl": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ad6cf6a13e26881c04f9d70_Micor-p-500.webp",
+    "originalFilename": "6ad6cf6a13e26881c04f9d70_Micor-p-500.webp",
+    "localFilename": "0e695ea6_6ad6cf6a13e26881c04f9d70_Micor-p-500.webp",
+    "referenceRoutes": [
+      "home"
+    ],
+    "discoveryTypes": [
+      "image-srcset",
+      "html-cdn"
+    ],
+    "mimeType": "image/webp",
+    "originalFileSize": 21656,
+    "originalWidth": 500,
+    "originalHeight": 500,
+    "hasTransparency": true,
+    "sha256": "2560ad87fa2c5dd675960bb1a646e9b3ff43471fb55740abf2ca31d7a98948a7",
+    "duplicateOf": null,
+    "masterPath": "assets-source/original/0e695ea6_6ad6cf6a13e26881c04f9d70_Micor-p-500.webp",
+    "deliveryPath": "/assets/cdn/0e695ea6_6ad6cf6a13e26881c04f9d70_Micor-p-500.webp",
+    "acquisitionStatus": "acquired"
+  },
+  {
+    "id": "asset-141",
+    "sourceUrl": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ad6cf6a13e26881c04f9d70_Micor-p-800.webp",
+    "originalFilename": "6ad6cf6a13e26881c04f9d70_Micor-p-800.webp",
+    "localFilename": "0c45b426_6ad6cf6a13e26881c04f9d70_Micor-p-800.webp",
+    "referenceRoutes": [
+      "home"
+    ],
+    "discoveryTypes": [
+      "image-srcset",
+      "html-cdn"
+    ],
+    "mimeType": "image/webp",
+    "originalFileSize": 42292,
+    "originalWidth": 800,
+    "originalHeight": 800,
+    "hasTransparency": true,
+    "sha256": "57e16f56254a6a06e4c810939da70c5127605f8e3b5aa262b55d0bba6350ad43",
+    "duplicateOf": null,
+    "masterPath": "assets-source/original/0c45b426_6ad6cf6a13e26881c04f9d70_Micor-p-800.webp",
+    "deliveryPath": "/assets/cdn/0c45b426_6ad6cf6a13e26881c04f9d70_Micor-p-800.webp",
+    "acquisitionStatus": "acquired"
+  },
+  {
+    "id": "asset-142",
+    "sourceUrl": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6adc349fa79153ce7b3a63ec_Banner%20Image.webp",
+    "originalFilename": "6adc349fa79153ce7b3a63ec_Banner Image.webp",
+    "localFilename": "d1ea210a_6adc349fa79153ce7b3a63ec_Banner_Image.webp",
+    "referenceRoutes": [
+      "home"
+    ],
+    "discoveryTypes": [
+      "image",
+      "image-srcset",
+      "html-cdn"
+    ],
+    "mimeType": "image/webp",
+    "originalFileSize": 42286,
+    "originalWidth": 1245,
+    "originalHeight": 588,
+    "hasTransparency": false,
+    "sha256": "6c015f95ecb554b80feb3b8a442fae897bcd162290477fadadb8871849e13546",
+    "duplicateOf": null,
+    "masterPath": "assets-source/original/d1ea210a_6adc349fa79153ce7b3a63ec_Banner_Image.webp",
+    "deliveryPath": "/assets/cdn/d1ea210a_6adc349fa79153ce7b3a63ec_Banner_Image.webp",
+    "acquisitionStatus": "acquired"
+  },
+  {
+    "id": "asset-143",
+    "sourceUrl": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6adc349fa79153ce7b3a63ec_Banner%20Image-p-500.webp",
+    "originalFilename": "6adc349fa79153ce7b3a63ec_Banner Image-p-500.webp",
+    "localFilename": "26f9aebb_6adc349fa79153ce7b3a63ec_Banner_Image-p-500.webp",
+    "referenceRoutes": [
+      "home"
+    ],
+    "discoveryTypes": [
+      "image-srcset",
+      "html-cdn"
+    ],
+    "mimeType": "image/webp",
+    "originalFileSize": 15210,
+    "originalWidth": 500,
+    "originalHeight": 236,
+    "hasTransparency": false,
+    "sha256": "8c5524409a6e69795e74a61f2c905c9f4fc37affc827d8a7c7e15f6789f6fd46",
+    "duplicateOf": null,
+    "masterPath": "assets-source/original/26f9aebb_6adc349fa79153ce7b3a63ec_Banner_Image-p-500.webp",
+    "deliveryPath": "/assets/cdn/26f9aebb_6adc349fa79153ce7b3a63ec_Banner_Image-p-500.webp",
+    "acquisitionStatus": "acquired"
+  },
+  {
+    "id": "asset-144",
+    "sourceUrl": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6adc349fa79153ce7b3a63ec_Banner%20Image-p-800.webp",
+    "originalFilename": "6adc349fa79153ce7b3a63ec_Banner Image-p-800.webp",
+    "localFilename": "d7867fad_6adc349fa79153ce7b3a63ec_Banner_Image-p-800.webp",
+    "referenceRoutes": [
+      "home"
+    ],
+    "discoveryTypes": [
+      "image-srcset",
+      "html-cdn"
+    ],
+    "mimeType": "image/webp",
+    "originalFileSize": 27706,
+    "originalWidth": 800,
+    "originalHeight": 378,
+    "hasTransparency": false,
+    "sha256": "be7c300df6a1dd8b37dd7ed9db39aa5162ad64705474088d2d4ed9d4ff1083fd",
+    "duplicateOf": null,
+    "masterPath": "assets-source/original/d7867fad_6adc349fa79153ce7b3a63ec_Banner_Image-p-800.webp",
+    "deliveryPath": "/assets/cdn/d7867fad_6adc349fa79153ce7b3a63ec_Banner_Image-p-800.webp",
+    "acquisitionStatus": "acquired"
+  },
+  {
+    "id": "asset-145",
+    "sourceUrl": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6adc3726399c5cc018e98ce4_Sound.svg",
+    "originalFilename": "6adc3726399c5cc018e98ce4_Sound.svg",
+    "localFilename": "38263c0b_6adc3726399c5cc018e98ce4_Sound.svg",
+    "referenceRoutes": [
+      "home"
+    ],
+    "discoveryTypes": [
+      "image",
+      "html-cdn"
+    ],
+    "mimeType": "image/svg+xml",
+    "originalFileSize": 7219,
+    "originalWidth": 94,
+    "originalHeight": 94,
+    "hasTransparency": null,
+    "sha256": "c1a7fd8636f246cb34d44ad0d0a2dfa5fcae9def101ef20a72830c21d7a5ea8a",
+    "duplicateOf": null,
+    "masterPath": "assets-source/original/38263c0b_6adc3726399c5cc018e98ce4_Sound.svg",
+    "deliveryPath": "/assets/cdn/38263c0b_6adc3726399c5cc018e98ce4_Sound.svg",
+    "acquisitionStatus": "acquired"
+  },
+  {
+    "id": "asset-146",
+    "sourceUrl": "https://cdn.prod.website-files.com/6022af993a6b2191db3ed10c/628299f8aa233b83918e24fd_Pause.svg",
+    "originalFilename": "628299f8aa233b83918e24fd_Pause.svg",
+    "localFilename": "b43e35a6_628299f8aa233b83918e24fd_Pause.svg",
+    "referenceRoutes": [
+      "home"
+    ],
+    "discoveryTypes": [
+      "image",
+      "html-cdn"
+    ],
+    "mimeType": "image/svg+xml",
+    "originalFileSize": 310,
+    "originalWidth": 44,
+    "originalHeight": 44,
+    "hasTransparency": null,
+    "sha256": "d3fb296b521350cd9bd1e46e79de6a19431efd594a552b0ca20408719c2c9d7a",
+    "duplicateOf": null,
+    "masterPath": "assets-source/original/b43e35a6_628299f8aa233b83918e24fd_Pause.svg",
+    "deliveryPath": "/assets/cdn/b43e35a6_628299f8aa233b83918e24fd_Pause.svg",
+    "acquisitionStatus": "acquired"
+  },
+  {
+    "id": "asset-147",
+    "sourceUrl": "https://cdn.prod.website-files.com/6022af993a6b2191db3ed10c/628298b20ae0236682d4b87f_Play-24.svg",
+    "originalFilename": "628298b20ae0236682d4b87f_Play-24.svg",
+    "localFilename": "edee6752_628298b20ae0236682d4b87f_Play-24.svg",
+    "referenceRoutes": [
+      "home"
+    ],
+    "discoveryTypes": [
+      "image",
+      "html-cdn"
+    ],
+    "mimeType": "image/svg+xml",
+    "originalFileSize": 423,
+    "originalWidth": 44,
+    "originalHeight": 44,
+    "hasTransparency": null,
+    "sha256": "c1d83be6cadf7347fb393cb028e41a404bcee0868fb9229043965228b0493f24",
+    "duplicateOf": null,
+    "masterPath": "assets-source/original/edee6752_628298b20ae0236682d4b87f_Play-24.svg",
+    "deliveryPath": "/assets/cdn/edee6752_628298b20ae0236682d4b87f_Play-24.svg",
+    "acquisitionStatus": "acquired"
+  },
+  {
+    "id": "asset-148",
+    "sourceUrl": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae80478c515c98bc5aac948_Oe.webp",
+    "originalFilename": "6ae80478c515c98bc5aac948_Oe.webp",
+    "localFilename": "38f155de_6ae80478c515c98bc5aac948_Oe.webp",
+    "referenceRoutes": [
+      "home"
+    ],
+    "discoveryTypes": [
+      "image",
+      "html-cdn"
+    ],
+    "mimeType": "image/webp",
+    "originalFileSize": 10222,
+    "originalWidth": 187,
+    "originalHeight": 187,
+    "hasTransparency": true,
+    "sha256": "d947fdf37ede46e1ce66ad5286bf284dd31e594f4eb36009f82f1cbeee78bc82",
+    "duplicateOf": null,
+    "masterPath": "assets-source/original/38f155de_6ae80478c515c98bc5aac948_Oe.webp",
+    "deliveryPath": "/assets/cdn/38f155de_6ae80478c515c98bc5aac948_Oe.webp",
+    "acquisitionStatus": "acquired"
+  },
+  {
+    "id": "asset-149",
+    "sourceUrl": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae80479c3d1d1d530727148_Two.webp",
+    "originalFilename": "6ae80479c3d1d1d530727148_Two.webp",
+    "localFilename": "4ecf0b74_6ae80479c3d1d1d530727148_Two.webp",
+    "referenceRoutes": [
+      "home"
+    ],
+    "discoveryTypes": [
+      "image",
+      "html-cdn"
+    ],
+    "mimeType": "image/webp",
+    "originalFileSize": 10180,
+    "originalWidth": 236,
+    "originalHeight": 236,
+    "hasTransparency": false,
+    "sha256": "1bff42e765cb0c6fe057eb905020de2e6072ebfcd35dc26310b53023638a7624",
+    "duplicateOf": null,
+    "masterPath": "assets-source/original/4ecf0b74_6ae80479c3d1d1d530727148_Two.webp",
+    "deliveryPath": "/assets/cdn/4ecf0b74_6ae80479c3d1d1d530727148_Two.webp",
+    "acquisitionStatus": "acquired"
+  },
+  {
+    "id": "asset-150",
+    "sourceUrl": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae804781fa90828201f6d93_Three.webp",
+    "originalFilename": "6ae804781fa90828201f6d93_Three.webp",
+    "localFilename": "a3f64483_6ae804781fa90828201f6d93_Three.webp",
+    "referenceRoutes": [
+      "home"
+    ],
+    "discoveryTypes": [
+      "image",
+      "html-cdn"
+    ],
+    "mimeType": "image/webp",
+    "originalFileSize": 13250,
+    "originalWidth": 236,
+    "originalHeight": 236,
+    "hasTransparency": false,
+    "sha256": "dd44010ba798e26dee112f27db671392248b047783b543a29e7b51114a6a8b7e",
+    "duplicateOf": null,
+    "masterPath": "assets-source/original/a3f64483_6ae804781fa90828201f6d93_Three.webp",
+    "deliveryPath": "/assets/cdn/a3f64483_6ae804781fa90828201f6d93_Three.webp",
+    "acquisitionStatus": "acquired"
+  },
+  {
+    "id": "asset-151",
+    "sourceUrl": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae80478a7cc752ad8228d76_Four.webp",
+    "originalFilename": "6ae80478a7cc752ad8228d76_Four.webp",
+    "localFilename": "166981a6_6ae80478a7cc752ad8228d76_Four.webp",
+    "referenceRoutes": [
+      "home"
+    ],
+    "discoveryTypes": [
+      "image",
+      "html-cdn"
+    ],
+    "mimeType": "image/webp",
+    "originalFileSize": 8126,
+    "originalWidth": 187,
+    "originalHeight": 187,
+    "hasTransparency": true,
+    "sha256": "cdc2f42518d57eb4444689c6eb3f651cfb8b0364cc97b7d2bcdf6d9c18078ec6",
+    "duplicateOf": null,
+    "masterPath": "assets-source/original/166981a6_6ae80478a7cc752ad8228d76_Four.webp",
+    "deliveryPath": "/assets/cdn/166981a6_6ae80478a7cc752ad8228d76_Four.webp",
+    "acquisitionStatus": "acquired"
+  },
+  {
+    "id": "asset-152",
+    "sourceUrl": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae81368e1b0ba8cd7cba223_Featured%20Image.webp",
+    "originalFilename": "6ae81368e1b0ba8cd7cba223_Featured Image.webp",
+    "localFilename": "8dfd6255_6ae81368e1b0ba8cd7cba223_Featured_Image.webp",
+    "referenceRoutes": [
+      "home"
+    ],
+    "discoveryTypes": [
+      "image",
+      "image-srcset",
+      "html-cdn"
+    ],
+    "mimeType": "image/webp",
+    "originalFileSize": 51372,
+    "originalWidth": 687,
+    "originalHeight": 669,
+    "hasTransparency": true,
+    "sha256": "23e6493b096cecaa079d02b55b6fd187397b2043f484789202e081d81ab36217",
+    "duplicateOf": null,
+    "masterPath": "assets-source/original/8dfd6255_6ae81368e1b0ba8cd7cba223_Featured_Image.webp",
+    "deliveryPath": "/assets/cdn/8dfd6255_6ae81368e1b0ba8cd7cba223_Featured_Image.webp",
+    "acquisitionStatus": "acquired"
+  },
+  {
+    "id": "asset-153",
+    "sourceUrl": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae81368e1b0ba8cd7cba223_Featured%20Image-p-500.webp",
+    "originalFilename": "6ae81368e1b0ba8cd7cba223_Featured Image-p-500.webp",
+    "localFilename": "14d417c2_6ae81368e1b0ba8cd7cba223_Featured_Image-p-500.webp",
+    "referenceRoutes": [
+      "home"
+    ],
+    "discoveryTypes": [
+      "image-srcset",
+      "html-cdn"
+    ],
+    "mimeType": "image/webp",
+    "originalFileSize": 36386,
+    "originalWidth": 500,
+    "originalHeight": 487,
+    "hasTransparency": true,
+    "sha256": "15083ed56cc0e5f8ffd9005c1e7ea2762c1e010149f4dbe0ffb756ece555b22a",
+    "duplicateOf": null,
+    "masterPath": "assets-source/original/14d417c2_6ae81368e1b0ba8cd7cba223_Featured_Image-p-500.webp",
+    "deliveryPath": "/assets/cdn/14d417c2_6ae81368e1b0ba8cd7cba223_Featured_Image-p-500.webp",
+    "acquisitionStatus": "acquired"
+  },
+  {
+    "id": "asset-154",
+    "sourceUrl": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6af00e26b184b2f5a68beb1c_Image%20Left%20Two.webp",
+    "originalFilename": "6af00e26b184b2f5a68beb1c_Image Left Two.webp",
+    "localFilename": "f856be14_6af00e26b184b2f5a68beb1c_Image_Left_Two.webp",
+    "referenceRoutes": [
+      "home"
+    ],
+    "discoveryTypes": [
+      "image",
+      "image-srcset",
+      "html-cdn"
+    ],
+    "mimeType": "image/webp",
+    "originalFileSize": 33912,
+    "originalWidth": 687,
+    "originalHeight": 669,
+    "hasTransparency": true,
+    "sha256": "56d86740bba5380fc6c68c2302742e9778493fd4bb34f26b7aca90957e2886e0",
+    "duplicateOf": null,
+    "masterPath": "assets-source/original/f856be14_6af00e26b184b2f5a68beb1c_Image_Left_Two.webp",
+    "deliveryPath": "/assets/cdn/f856be14_6af00e26b184b2f5a68beb1c_Image_Left_Two.webp",
+    "acquisitionStatus": "acquired"
+  },
+  {
+    "id": "asset-155",
+    "sourceUrl": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6af00e26b184b2f5a68beb1c_Image%20Left%20Two-p-500.webp",
+    "originalFilename": "6af00e26b184b2f5a68beb1c_Image Left Two-p-500.webp",
+    "localFilename": "78e7360c_6af00e26b184b2f5a68beb1c_Image_Left_Two-p-500.webp",
+    "referenceRoutes": [
+      "home"
+    ],
+    "discoveryTypes": [
+      "image-srcset",
+      "html-cdn"
+    ],
+    "mimeType": "image/webp",
+    "originalFileSize": 28634,
+    "originalWidth": 500,
+    "originalHeight": 487,
+    "hasTransparency": true,
+    "sha256": "af640f02e1f2145ed4421cf3200fbbdb8ebb76bc352a00a5ca74e21d1a428945",
+    "duplicateOf": null,
+    "masterPath": "assets-source/original/78e7360c_6af00e26b184b2f5a68beb1c_Image_Left_Two-p-500.webp",
+    "deliveryPath": "/assets/cdn/78e7360c_6af00e26b184b2f5a68beb1c_Image_Left_Two-p-500.webp",
+    "acquisitionStatus": "acquired"
+  },
+  {
+    "id": "asset-156",
+    "sourceUrl": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae81789f56a03d13d5a93e0_Feature%20Box%20Image.webp",
+    "originalFilename": "6ae81789f56a03d13d5a93e0_Feature Box Image.webp",
+    "localFilename": "f33a584e_6ae81789f56a03d13d5a93e0_Feature_Box_Image.webp",
+    "referenceRoutes": [
+      "home"
+    ],
+    "discoveryTypes": [
+      "image",
+      "html-cdn"
+    ],
+    "mimeType": "image/webp",
+    "originalFileSize": 9904,
+    "originalWidth": 260,
+    "originalHeight": 147,
+    "hasTransparency": true,
+    "sha256": "676ae397ae1363d1355bc6cafa5ee8c260e8f7fa4e860a640b218ff40b1a0778",
+    "duplicateOf": null,
+    "masterPath": "assets-source/original/f33a584e_6ae81789f56a03d13d5a93e0_Feature_Box_Image.webp",
+    "deliveryPath": "/assets/cdn/f33a584e_6ae81789f56a03d13d5a93e0_Feature_Box_Image.webp",
+    "acquisitionStatus": "acquired"
+  },
+  {
+    "id": "asset-157",
+    "sourceUrl": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6af00cc9afd1b8985f17d659_Image%20Two.webp",
+    "originalFilename": "6af00cc9afd1b8985f17d659_Image Two.webp",
+    "localFilename": "372787c7_6af00cc9afd1b8985f17d659_Image_Two.webp",
+    "referenceRoutes": [
+      "home"
+    ],
+    "discoveryTypes": [
+      "image",
+      "html-cdn"
+    ],
+    "mimeType": "image/webp",
+    "originalFileSize": 7230,
+    "originalWidth": 260,
+    "originalHeight": 147,
+    "hasTransparency": false,
+    "sha256": "3acc8ed1f0b02e164c6cf759845c98c478a84810652171af603b930f8cf30309",
+    "duplicateOf": null,
+    "masterPath": "assets-source/original/372787c7_6af00cc9afd1b8985f17d659_Image_Two.webp",
+    "deliveryPath": "/assets/cdn/372787c7_6af00cc9afd1b8985f17d659_Image_Two.webp",
+    "acquisitionStatus": "acquired"
+  },
+  {
+    "id": "asset-158",
+    "sourceUrl": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6af00cc95db187a49dfa2a13_Image%20Three.webp",
+    "originalFilename": "6af00cc95db187a49dfa2a13_Image Three.webp",
+    "localFilename": "f49d94a6_6af00cc95db187a49dfa2a13_Image_Three.webp",
+    "referenceRoutes": [
+      "home"
+    ],
+    "discoveryTypes": [
+      "image",
+      "html-cdn"
+    ],
+    "mimeType": "image/webp",
+    "originalFileSize": 9452,
+    "originalWidth": 260,
+    "originalHeight": 147,
+    "hasTransparency": false,
+    "sha256": "db94a82447381e7dfbd6f6b240e9b75400eb89fe7f0aff82572b5464d7ad4700",
+    "duplicateOf": null,
+    "masterPath": "assets-source/original/f49d94a6_6af00cc95db187a49dfa2a13_Image_Three.webp",
+    "deliveryPath": "/assets/cdn/f49d94a6_6af00cc95db187a49dfa2a13_Image_Three.webp",
+    "acquisitionStatus": "acquired"
+  },
+  {
+    "id": "asset-159",
+    "sourceUrl": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6aea94ca6c74c420ea427f05_7b11bcadcdf682c201fea190774855f3_Image%20One.webp",
+    "originalFilename": "6aea94ca6c74c420ea427f05_7b11bcadcdf682c201fea190774855f3_Image One.webp",
+    "localFilename": "18b2ccc9_6aea94ca6c74c420ea427f05_7b11bcadcdf682c201fea190774855f3_Image_One.webp",
+    "referenceRoutes": [
+      "home",
+      "host"
+    ],
+    "discoveryTypes": [
+      "image",
+      "html-cdn"
+    ],
+    "mimeType": "image/webp",
+    "originalFileSize": 12764,
+    "originalWidth": 350,
+    "originalHeight": 467,
+    "hasTransparency": true,
+    "sha256": "a038460a1f87d720cb53ad1f82f0787768b5a6d2bcc00c080b5e98746ff93b23",
+    "duplicateOf": null,
+    "masterPath": "assets-source/original/18b2ccc9_6aea94ca6c74c420ea427f05_7b11bcadcdf682c201fea190774855f3_Image_One.webp",
+    "deliveryPath": "/assets/cdn/18b2ccc9_6aea94ca6c74c420ea427f05_7b11bcadcdf682c201fea190774855f3_Image_One.webp",
+    "acquisitionStatus": "acquired"
+  },
+  {
+    "id": "asset-160",
+    "sourceUrl": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6aea94c7181bb038bdfda9e9_Image%20Two.webp",
+    "originalFilename": "6aea94c7181bb038bdfda9e9_Image Two.webp",
+    "localFilename": "7df08a10_6aea94c7181bb038bdfda9e9_Image_Two.webp",
+    "referenceRoutes": [
+      "home",
+      "host"
+    ],
+    "discoveryTypes": [
+      "image",
+      "html-cdn"
+    ],
+    "mimeType": "image/webp",
+    "originalFileSize": 13696,
+    "originalWidth": 350,
+    "originalHeight": 467,
+    "hasTransparency": true,
+    "sha256": "edcdc26e47a255a7d79ebbcc5ca6fc7a01db768487de76f4054b577b25ebe138",
+    "duplicateOf": null,
+    "masterPath": "assets-source/original/7df08a10_6aea94c7181bb038bdfda9e9_Image_Two.webp",
+    "deliveryPath": "/assets/cdn/7df08a10_6aea94c7181bb038bdfda9e9_Image_Two.webp",
+    "acquisitionStatus": "acquired"
+  },
+  {
+    "id": "asset-161",
+    "sourceUrl": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6aea94c3ff3e1acb140b8ed3_Image%20Three.webp",
+    "originalFilename": "6aea94c3ff3e1acb140b8ed3_Image Three.webp",
+    "localFilename": "65ccf89f_6aea94c3ff3e1acb140b8ed3_Image_Three.webp",
+    "referenceRoutes": [
+      "home",
+      "host"
+    ],
+    "discoveryTypes": [
+      "image",
+      "html-cdn"
+    ],
+    "mimeType": "image/webp",
+    "originalFileSize": 19632,
+    "originalWidth": 350,
+    "originalHeight": 467,
+    "hasTransparency": true,
+    "sha256": "6a0eb263be8edc9ea0673d78c30f687ebf9d69dae4cca0711f8439654f3bf14d",
+    "duplicateOf": null,
+    "masterPath": "assets-source/original/65ccf89f_6aea94c3ff3e1acb140b8ed3_Image_Three.webp",
+    "deliveryPath": "/assets/cdn/65ccf89f_6aea94c3ff3e1acb140b8ed3_Image_Three.webp",
+    "acquisitionStatus": "acquired"
+  },
+  {
+    "id": "asset-162",
+    "sourceUrl": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6aeacc1567ea436a85ae230e_Star%20ICon.svg",
+    "originalFilename": "6aeacc1567ea436a85ae230e_Star ICon.svg",
+    "localFilename": "1b9d0428_6aeacc1567ea436a85ae230e_Star_ICon.svg",
+    "referenceRoutes": [
+      "home",
+      "price"
+    ],
+    "discoveryTypes": [
+      "image",
+      "html-cdn"
+    ],
+    "mimeType": "image/svg+xml",
+    "originalFileSize": 2129,
+    "originalWidth": 38,
+    "originalHeight": 38,
+    "hasTransparency": null,
+    "sha256": "8d7f914fff0942f00bb7b2a0122bab27aae9d3b343bd0494a08d12122bdd4a50",
+    "duplicateOf": null,
+    "masterPath": "assets-source/original/1b9d0428_6aeacc1567ea436a85ae230e_Star_ICon.svg",
+    "deliveryPath": "/assets/cdn/1b9d0428_6aeacc1567ea436a85ae230e_Star_ICon.svg",
+    "acquisitionStatus": "acquired"
+  },
+  {
+    "id": "asset-163",
+    "sourceUrl": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6aeaca0c24a46ea58e5deffb_Icon%20White.svg",
+    "originalFilename": "6aeaca0c24a46ea58e5deffb_Icon White.svg",
+    "localFilename": "63e274be_6aeaca0c24a46ea58e5deffb_Icon_White.svg",
+    "referenceRoutes": [
+      "home",
+      "price"
+    ],
+    "discoveryTypes": [
+      "image",
+      "html-cdn"
+    ],
+    "mimeType": "image/svg+xml",
+    "originalFileSize": 1134,
+    "originalWidth": 14,
+    "originalHeight": 10,
+    "hasTransparency": null,
+    "sha256": "9abbdb205e68d40ddf76b8c1a17b641c61367110931b2adf4bb4b502f2a38746",
+    "duplicateOf": null,
+    "masterPath": "assets-source/original/63e274be_6aeaca0c24a46ea58e5deffb_Icon_White.svg",
+    "deliveryPath": "/assets/cdn/63e274be_6aeaca0c24a46ea58e5deffb_Icon_White.svg",
+    "acquisitionStatus": "acquired"
+  },
+  {
+    "id": "asset-164",
+    "sourceUrl": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6aeacd3dde1d57b95fea8395_Cross%20Icon.svg",
+    "originalFilename": "6aeacd3dde1d57b95fea8395_Cross Icon.svg",
+    "localFilename": "bcbc3c09_6aeacd3dde1d57b95fea8395_Cross_Icon.svg",
+    "referenceRoutes": [
+      "home",
+      "price"
+    ],
+    "discoveryTypes": [
+      "image",
+      "html-cdn"
+    ],
+    "mimeType": "image/svg+xml",
+    "originalFileSize": 231,
+    "originalWidth": 10,
+    "originalHeight": 10,
+    "hasTransparency": null,
+    "sha256": "471505df8e357589316c5a76c60de630cef9809c6f0a1477864befd6db96fd5f",
+    "duplicateOf": null,
+    "masterPath": "assets-source/original/bcbc3c09_6aeacd3dde1d57b95fea8395_Cross_Icon.svg",
+    "deliveryPath": "/assets/cdn/bcbc3c09_6aeacd3dde1d57b95fea8395_Cross_Icon.svg",
+    "acquisitionStatus": "acquired"
+  },
+  {
+    "id": "asset-165",
+    "sourceUrl": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6af860627ab7472980d10aa1_c7c2a0f4e6acacb2e67e8bff9ef4a2cb_Image%20One.webp",
+    "originalFilename": "6af860627ab7472980d10aa1_c7c2a0f4e6acacb2e67e8bff9ef4a2cb_Image One.webp",
+    "localFilename": "67353ed9_6af860627ab7472980d10aa1_c7c2a0f4e6acacb2e67e8bff9ef4a2cb_Image_One.webp",
+    "referenceRoutes": [
+      "home"
+    ],
+    "discoveryTypes": [
+      "image",
+      "image-srcset",
+      "html-cdn"
+    ],
+    "mimeType": "image/webp",
+    "originalFileSize": 11766,
+    "originalWidth": 506,
+    "originalHeight": 389,
+    "hasTransparency": true,
+    "sha256": "93f8fe837aa4d9180648a89826d6554a13b18c6b1daa01a3d6ade95e02560e79",
+    "duplicateOf": null,
+    "masterPath": "assets-source/original/67353ed9_6af860627ab7472980d10aa1_c7c2a0f4e6acacb2e67e8bff9ef4a2cb_Image_One.webp",
+    "deliveryPath": "/assets/cdn/67353ed9_6af860627ab7472980d10aa1_c7c2a0f4e6acacb2e67e8bff9ef4a2cb_Image_One.webp",
+    "acquisitionStatus": "acquired"
+  },
+  {
+    "id": "asset-166",
+    "sourceUrl": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6af860627ab7472980d10aa1_c7c2a0f4e6acacb2e67e8bff9ef4a2cb_Image%20One-p-500.webp",
+    "originalFilename": "6af860627ab7472980d10aa1_c7c2a0f4e6acacb2e67e8bff9ef4a2cb_Image One-p-500.webp",
+    "localFilename": "384ee4f8_6af860627ab7472980d10aa1_c7c2a0f4e6acacb2e67e8bff9ef4a2cb_Image_One-p-500.webp",
+    "referenceRoutes": [
+      "home"
+    ],
+    "discoveryTypes": [
+      "image-srcset",
+      "html-cdn"
+    ],
+    "mimeType": "image/webp",
+    "originalFileSize": 11022,
+    "originalWidth": 500,
+    "originalHeight": 384,
+    "hasTransparency": true,
+    "sha256": "33be0e4cb0f5c1baa63e4c8be40a4b741ca17ae1b143402773f0a1814419fdac",
+    "duplicateOf": null,
+    "masterPath": "assets-source/original/384ee4f8_6af860627ab7472980d10aa1_c7c2a0f4e6acacb2e67e8bff9ef4a2cb_Image_One-p-500.webp",
+    "deliveryPath": "/assets/cdn/384ee4f8_6af860627ab7472980d10aa1_c7c2a0f4e6acacb2e67e8bff9ef4a2cb_Image_One-p-500.webp",
+    "acquisitionStatus": "acquired"
+  },
+  {
+    "id": "asset-167",
+    "sourceUrl": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6aeb4bf54334fe9e041c9a1c_d478111d2a9a3c54f0e95a7d13732bda_Tes%20Image.webp",
+    "originalFilename": "6aeb4bf54334fe9e041c9a1c_d478111d2a9a3c54f0e95a7d13732bda_Tes Image.webp",
+    "localFilename": "1c90d063_6aeb4bf54334fe9e041c9a1c_d478111d2a9a3c54f0e95a7d13732bda_Tes_Image.webp",
+    "referenceRoutes": [
+      "home"
+    ],
+    "discoveryTypes": [
+      "image",
+      "image-srcset",
+      "html-cdn"
+    ],
+    "mimeType": "image/webp",
+    "originalFileSize": 12536,
+    "originalWidth": 506,
+    "originalHeight": 389,
+    "hasTransparency": true,
+    "sha256": "8ca322a9ceef66681267a30eddecf3d9af64e335fdce3d5b369720fe206e90af",
+    "duplicateOf": null,
+    "masterPath": "assets-source/original/1c90d063_6aeb4bf54334fe9e041c9a1c_d478111d2a9a3c54f0e95a7d13732bda_Tes_Image.webp",
+    "deliveryPath": "/assets/cdn/1c90d063_6aeb4bf54334fe9e041c9a1c_d478111d2a9a3c54f0e95a7d13732bda_Tes_Image.webp",
+    "acquisitionStatus": "acquired"
+  },
+  {
+    "id": "asset-168",
+    "sourceUrl": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6aeb4bf54334fe9e041c9a1c_d478111d2a9a3c54f0e95a7d13732bda_Tes%20Image-p-500.webp",
+    "originalFilename": "6aeb4bf54334fe9e041c9a1c_d478111d2a9a3c54f0e95a7d13732bda_Tes Image-p-500.webp",
+    "localFilename": "903a12bc_6aeb4bf54334fe9e041c9a1c_d478111d2a9a3c54f0e95a7d13732bda_Tes_Image-p-500.webp",
+    "referenceRoutes": [
+      "home"
+    ],
+    "discoveryTypes": [
+      "image-srcset",
+      "html-cdn"
+    ],
+    "mimeType": "image/webp",
+    "originalFileSize": 11802,
+    "originalWidth": 500,
+    "originalHeight": 384,
+    "hasTransparency": true,
+    "sha256": "bfaab11b19d0dce97529158e49280d4f0e6ad928c5ee32b34def67b5e82bf210",
+    "duplicateOf": null,
+    "masterPath": "assets-source/original/903a12bc_6aeb4bf54334fe9e041c9a1c_d478111d2a9a3c54f0e95a7d13732bda_Tes_Image-p-500.webp",
+    "deliveryPath": "/assets/cdn/903a12bc_6aeb4bf54334fe9e041c9a1c_d478111d2a9a3c54f0e95a7d13732bda_Tes_Image-p-500.webp",
+    "acquisitionStatus": "acquired"
+  },
+  {
+    "id": "asset-169",
+    "sourceUrl": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6af8606bfb2e13f8c6203007_e0086893ea240fd920ccd84b6a136224_Image%20Three.webp",
+    "originalFilename": "6af8606bfb2e13f8c6203007_e0086893ea240fd920ccd84b6a136224_Image Three.webp",
+    "localFilename": "dc819f1e_6af8606bfb2e13f8c6203007_e0086893ea240fd920ccd84b6a136224_Image_Three.webp",
+    "referenceRoutes": [
+      "home"
+    ],
+    "discoveryTypes": [
+      "image",
+      "image-srcset",
+      "html-cdn"
+    ],
+    "mimeType": "image/webp",
+    "originalFileSize": 11284,
+    "originalWidth": 506,
+    "originalHeight": 389,
+    "hasTransparency": true,
+    "sha256": "c9a941331cb7d76543b75f8058873b57510de8a49f45cad5e9c15b89e7c79da2",
+    "duplicateOf": null,
+    "masterPath": "assets-source/original/dc819f1e_6af8606bfb2e13f8c6203007_e0086893ea240fd920ccd84b6a136224_Image_Three.webp",
+    "deliveryPath": "/assets/cdn/dc819f1e_6af8606bfb2e13f8c6203007_e0086893ea240fd920ccd84b6a136224_Image_Three.webp",
+    "acquisitionStatus": "acquired"
+  },
+  {
+    "id": "asset-170",
+    "sourceUrl": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6af8606bfb2e13f8c6203007_e0086893ea240fd920ccd84b6a136224_Image%20Three-p-500.webp",
+    "originalFilename": "6af8606bfb2e13f8c6203007_e0086893ea240fd920ccd84b6a136224_Image Three-p-500.webp",
+    "localFilename": "c32162d3_6af8606bfb2e13f8c6203007_e0086893ea240fd920ccd84b6a136224_Image_Three-p-500.webp",
+    "referenceRoutes": [
+      "home"
+    ],
+    "discoveryTypes": [
+      "image-srcset",
+      "html-cdn"
+    ],
+    "mimeType": "image/webp",
+    "originalFileSize": 10978,
+    "originalWidth": 500,
+    "originalHeight": 384,
+    "hasTransparency": true,
+    "sha256": "5bb99f2f10c3908c44e11bfbf6ecb70771f42f655f6f4d8a3fedfecb1c87b349",
+    "duplicateOf": null,
+    "masterPath": "assets-source/original/c32162d3_6af8606bfb2e13f8c6203007_e0086893ea240fd920ccd84b6a136224_Image_Three-p-500.webp",
+    "deliveryPath": "/assets/cdn/c32162d3_6af8606bfb2e13f8c6203007_e0086893ea240fd920ccd84b6a136224_Image_Three-p-500.webp",
+    "acquisitionStatus": "acquired"
+  },
+  {
+    "id": "asset-171",
+    "sourceUrl": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6af86067e60d5ea5c447ee2d_6a5a25414e3b41fcec1bbd5ceef7b6d3_Image%20Two.webp",
+    "originalFilename": "6af86067e60d5ea5c447ee2d_6a5a25414e3b41fcec1bbd5ceef7b6d3_Image Two.webp",
+    "localFilename": "7826b439_6af86067e60d5ea5c447ee2d_6a5a25414e3b41fcec1bbd5ceef7b6d3_Image_Two.webp",
+    "referenceRoutes": [
+      "home"
+    ],
+    "discoveryTypes": [
+      "image",
+      "image-srcset",
+      "html-cdn"
+    ],
+    "mimeType": "image/webp",
+    "originalFileSize": 14760,
+    "originalWidth": 506,
+    "originalHeight": 389,
+    "hasTransparency": true,
+    "sha256": "6e6b5810273319c3fb98d0cba7dd588411cb27e887b4e86f6a8058a3a303736d",
+    "duplicateOf": null,
+    "masterPath": "assets-source/original/7826b439_6af86067e60d5ea5c447ee2d_6a5a25414e3b41fcec1bbd5ceef7b6d3_Image_Two.webp",
+    "deliveryPath": "/assets/cdn/7826b439_6af86067e60d5ea5c447ee2d_6a5a25414e3b41fcec1bbd5ceef7b6d3_Image_Two.webp",
+    "acquisitionStatus": "acquired"
+  },
+  {
+    "id": "asset-172",
+    "sourceUrl": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6af86067e60d5ea5c447ee2d_6a5a25414e3b41fcec1bbd5ceef7b6d3_Image%20Two-p-500.webp",
+    "originalFilename": "6af86067e60d5ea5c447ee2d_6a5a25414e3b41fcec1bbd5ceef7b6d3_Image Two-p-500.webp",
+    "localFilename": "ddbf55b9_6af86067e60d5ea5c447ee2d_6a5a25414e3b41fcec1bbd5ceef7b6d3_Image_Two-p-500.webp",
+    "referenceRoutes": [
+      "home"
+    ],
+    "discoveryTypes": [
+      "image-srcset",
+      "html-cdn"
+    ],
+    "mimeType": "image/webp",
+    "originalFileSize": 11420,
+    "originalWidth": 500,
+    "originalHeight": 384,
+    "hasTransparency": true,
+    "sha256": "5a7a5cddc2ed750d38975b52c28451d526af9c5351bef44231199e6c47ac57f9",
+    "duplicateOf": null,
+    "masterPath": "assets-source/original/ddbf55b9_6af86067e60d5ea5c447ee2d_6a5a25414e3b41fcec1bbd5ceef7b6d3_Image_Two-p-500.webp",
+    "deliveryPath": "/assets/cdn/ddbf55b9_6af86067e60d5ea5c447ee2d_6a5a25414e3b41fcec1bbd5ceef7b6d3_Image_Two-p-500.webp",
+    "acquisitionStatus": "acquired"
+  },
+  {
+    "id": "asset-173",
+    "sourceUrl": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53%2F6af83a7972f986bd38711688_Podcust_mp4.mp4",
+    "originalFilename": "6acdb92c4ca443dbda08af53/6af83a7972f986bd38711688_Podcust_mp4.mp4",
+    "localFilename": "414bb279_6acdb92c4ca443dbda08af53_6af83a7972f986bd38711688_Podcust_mp4.mp4",
+    "referenceRoutes": [
+      "home"
+    ],
+    "discoveryTypes": [
+      "video",
+      "html-cdn"
+    ],
+    "mimeType": "video/mp4",
+    "originalFileSize": 1271085,
+    "originalWidth": null,
+    "originalHeight": null,
+    "hasTransparency": null,
+    "sha256": "188bb5ab7ac704a10ef0dd43249c1fe898021a4384c70c61fa567923cfe46ca1",
+    "duplicateOf": null,
+    "masterPath": "assets-source/original/414bb279_6acdb92c4ca443dbda08af53_6af83a7972f986bd38711688_Podcust_mp4.mp4",
+    "deliveryPath": "/assets/cdn/414bb279_6acdb92c4ca443dbda08af53_6af83a7972f986bd38711688_Podcust_mp4.mp4",
+    "acquisitionStatus": "acquired"
+  },
+  {
+    "id": "asset-174",
+    "sourceUrl": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53%2F6af83a7972f986bd38711688_Podcust_poster.0000000.jpg",
+    "originalFilename": "6acdb92c4ca443dbda08af53/6af83a7972f986bd38711688_Podcust_poster.0000000.jpg",
+    "localFilename": "0623c63b_6acdb92c4ca443dbda08af53_6af83a7972f986bd38711688_Podcust_poster.0000000.jpg",
+    "referenceRoutes": [
+      "home"
+    ],
+    "discoveryTypes": [
+      "poster",
+      "html-cdn"
+    ],
+    "mimeType": "image/jpeg",
+    "originalFileSize": 55985,
+    "originalWidth": 1280,
+    "originalHeight": 676,
+    "hasTransparency": false,
+    "sha256": "ffaad757addf5c71b0d9a0ff2003e3c397a86cfa15a7bcb23927f533d8426350",
+    "duplicateOf": null,
+    "masterPath": "assets-source/original/0623c63b_6acdb92c4ca443dbda08af53_6af83a7972f986bd38711688_Podcust_poster.0000000.jpg",
+    "deliveryPath": "/assets/cdn/0623c63b_6acdb92c4ca443dbda08af53_6af83a7972f986bd38711688_Podcust_poster.0000000.jpg",
+    "acquisitionStatus": "acquired"
+  },
+  {
+    "id": "asset-175",
+    "sourceUrl": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53%2F6af83a7972f986bd38711688_Podcust_webm.webm",
+    "originalFilename": "6acdb92c4ca443dbda08af53/6af83a7972f986bd38711688_Podcust_webm.webm",
+    "localFilename": "f60ee2dc_6acdb92c4ca443dbda08af53_6af83a7972f986bd38711688_Podcust_webm.webm",
+    "referenceRoutes": [
+      "home"
+    ],
+    "discoveryTypes": [
+      "video",
+      "html-cdn"
+    ],
+    "mimeType": "video/webm",
+    "originalFileSize": 2996454,
+    "originalWidth": null,
+    "originalHeight": null,
+    "hasTransparency": null,
+    "sha256": "cefbb9abc56983b837144038b7467c6f2bbf0337ebfc548f8abad0e369f22dbb",
+    "duplicateOf": null,
+    "masterPath": "assets-source/original/f60ee2dc_6acdb92c4ca443dbda08af53_6af83a7972f986bd38711688_Podcust_webm.webm",
+    "deliveryPath": "/assets/cdn/f60ee2dc_6acdb92c4ca443dbda08af53_6af83a7972f986bd38711688_Podcust_webm.webm",
+    "acquisitionStatus": "acquired"
+  },
+  {
+    "id": "asset-176",
+    "sourceUrl": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6aea94bfeb0b756185b50d50_Image%20Four.webp",
+    "originalFilename": "6aea94bfeb0b756185b50d50_Image Four.webp",
+    "localFilename": "9859e1ca_6aea94bfeb0b756185b50d50_Image_Four.webp",
+    "referenceRoutes": [
+      "host"
+    ],
+    "discoveryTypes": [
+      "image",
+      "html-cdn"
+    ],
+    "mimeType": "image/webp",
+    "originalFileSize": 12536,
+    "originalWidth": 350,
+    "originalHeight": 467,
+    "hasTransparency": true,
+    "sha256": "13c1e7134f348699b75a972c99de35be6360cd40386946a19005c8ad8092a788",
+    "duplicateOf": null,
+    "masterPath": "assets-source/original/9859e1ca_6aea94bfeb0b756185b50d50_Image_Four.webp",
+    "deliveryPath": "/assets/cdn/9859e1ca_6aea94bfeb0b756185b50d50_Image_Four.webp",
+    "acquisitionStatus": "acquired"
+  },
+  {
+    "id": "asset-177",
+    "sourceUrl": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6afd94d4974cf9bcd47268b0_Jhon.png",
+    "originalFilename": "6afd94d4974cf9bcd47268b0_Jhon.png",
+    "localFilename": "c7c13b4e_6afd94d4974cf9bcd47268b0_Jhon.png",
+    "referenceRoutes": [
+      "host"
+    ],
+    "discoveryTypes": [
+      "image",
+      "html-cdn"
+    ],
+    "mimeType": "image/png",
+    "originalFileSize": 108160,
+    "originalWidth": 350,
+    "originalHeight": 467,
+    "hasTransparency": true,
+    "sha256": "ff3e604e5b52f78b547be013ff9a1efbdf0930b7ecfb24a92c03eb400d17b25c",
+    "duplicateOf": null,
+    "masterPath": "assets-source/original/c7c13b4e_6afd94d4974cf9bcd47268b0_Jhon.png",
+    "deliveryPath": "/assets/cdn/c7c13b4e_6afd94d4974cf9bcd47268b0_Jhon.png",
+    "acquisitionStatus": "acquired"
+  },
+  {
+    "id": "asset-178",
+    "sourceUrl": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6afaa0de8c7f75cb7d1128e2_Lou%20Image.png",
+    "originalFilename": "6afaa0de8c7f75cb7d1128e2_Lou Image.png",
+    "localFilename": "a37d09f7_6afaa0de8c7f75cb7d1128e2_Lou_Image.png",
+    "referenceRoutes": [
+      "host"
+    ],
+    "discoveryTypes": [
+      "image",
+      "html-cdn"
+    ],
+    "mimeType": "image/png",
+    "originalFileSize": 112365,
+    "originalWidth": 350,
+    "originalHeight": 467,
+    "hasTransparency": true,
+    "sha256": "9084c1f0ba01130ca10429a35836c22471b4ecadb87e98116ab3b3dfb4e5eb1f",
+    "duplicateOf": null,
+    "masterPath": "assets-source/original/a37d09f7_6afaa0de8c7f75cb7d1128e2_Lou_Image.png",
+    "deliveryPath": "/assets/cdn/a37d09f7_6afaa0de8c7f75cb7d1128e2_Lou_Image.png",
+    "acquisitionStatus": "acquired"
+  },
+  {
+    "id": "asset-179",
+    "sourceUrl": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6af7dc4fb85b58bb9a78a94f_Podlux.webp",
+    "originalFilename": "6af7dc4fb85b58bb9a78a94f_Podlux.webp",
+    "localFilename": "b894f124_6af7dc4fb85b58bb9a78a94f_Podlux.webp",
+    "referenceRoutes": [
+      "style-guide"
+    ],
+    "discoveryTypes": [
+      "image",
+      "html-cdn"
+    ],
+    "mimeType": "image/webp",
+    "originalFileSize": 574,
+    "originalWidth": 125,
+    "originalHeight": 28,
+    "hasTransparency": true,
+    "sha256": "8cd4e76c208f4e54bc471c4e1318094eaf8add7bb326ab9c69d1d41024fe7504",
+    "duplicateOf": null,
+    "masterPath": "assets-source/original/b894f124_6af7dc4fb85b58bb9a78a94f_Podlux.webp",
+    "deliveryPath": "/assets/cdn/b894f124_6af7dc4fb85b58bb9a78a94f_Podlux.webp",
+    "acquisitionStatus": "acquired"
+  },
+  {
+    "id": "asset-180",
+    "sourceUrl": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6af7f5f157696f1d08c33308_Graph%20Image.png",
+    "originalFilename": "6af7f5f157696f1d08c33308_Graph Image.png",
+    "localFilename": "ac768bf7_6af7f5f157696f1d08c33308_Graph_Image.png",
+    "referenceRoutes": [
+      "401",
+      "404",
+      "about",
+      "blog-index",
+      "changelog",
+      "contact",
+      "episodes-index",
+      "home",
+      "host",
+      "instructions",
+      "licenses",
+      "price",
+      "style-guide"
+    ],
+    "discoveryTypes": [
+      "html-cdn"
+    ],
+    "mimeType": "image/png",
+    "originalFileSize": 558366,
+    "originalWidth": 1200,
+    "originalHeight": 630,
+    "hasTransparency": true,
+    "sha256": "2527ebbc92d77a9c04ed738b31088f87cac5638375efb52e1e446dd8cb0c7960",
+    "duplicateOf": null,
+    "masterPath": "assets-source/original/ac768bf7_6af7f5f157696f1d08c33308_Graph_Image.png",
+    "deliveryPath": "/assets/cdn/ac768bf7_6af7f5f157696f1d08c33308_Graph_Image.png",
+    "acquisitionStatus": "acquired"
+  },
+  {
+    "id": "asset-181",
+    "sourceUrl": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6af87c9d0930741d6ab363f6_Favicon.png",
+    "originalFilename": "6af87c9d0930741d6ab363f6_Favicon.png",
+    "localFilename": "daaede8a_6af87c9d0930741d6ab363f6_Favicon.png",
+    "referenceRoutes": [
+      "401",
+      "404",
+      "about",
+      "blog-01",
+      "blog-02",
+      "blog-03",
+      "blog-04",
+      "blog-05",
+      "blog-06",
+      "blog-index",
+      "changelog",
+      "contact",
+      "ep-01",
+      "ep-02",
+      "ep-03",
+      "ep-04",
+      "ep-05",
+      "episodes-index",
+      "home",
+      "host",
+      "instructions",
+      "licenses",
+      "price",
+      "style-guide"
+    ],
+    "discoveryTypes": [
+      "html-cdn"
+    ],
+    "mimeType": "image/png",
+    "originalFileSize": 774,
+    "originalWidth": 32,
+    "originalHeight": 32,
+    "hasTransparency": true,
+    "sha256": "d7fe1b2e6514e876b74f9787e3ec620e10b2cab86d8be14a7c4e87cdc1d57d3c",
+    "duplicateOf": null,
+    "masterPath": "assets-source/original/daaede8a_6af87c9d0930741d6ab363f6_Favicon.png",
+    "deliveryPath": "/assets/cdn/daaede8a_6af87c9d0930741d6ab363f6_Favicon.png",
+    "acquisitionStatus": "acquired"
+  },
+  {
+    "id": "asset-182",
+    "sourceUrl": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6af87c9dd0ef7f127465d300_Favicon.png",
+    "originalFilename": "6af87c9dd0ef7f127465d300_Favicon.png",
+    "localFilename": "f23692f1_6af87c9dd0ef7f127465d300_Favicon.png",
+    "referenceRoutes": [
+      "401",
+      "404",
+      "about",
+      "blog-01",
+      "blog-02",
+      "blog-03",
+      "blog-04",
+      "blog-05",
+      "blog-06",
+      "blog-index",
+      "changelog",
+      "contact",
+      "ep-01",
+      "ep-02",
+      "ep-03",
+      "ep-04",
+      "ep-05",
+      "episodes-index",
+      "home",
+      "host",
+      "instructions",
+      "licenses",
+      "price",
+      "style-guide"
+    ],
+    "discoveryTypes": [
+      "html-cdn"
+    ],
+    "mimeType": "image/png",
+    "originalFileSize": 1156,
+    "originalWidth": 48,
+    "originalHeight": 48,
+    "hasTransparency": true,
+    "sha256": "6a2d9160bf8b978de2fc6f6d9addf52cd6710a78c5e1d8c801c1309dda9531aa",
+    "duplicateOf": null,
+    "masterPath": "assets-source/original/f23692f1_6af87c9dd0ef7f127465d300_Favicon.png",
+    "deliveryPath": "/assets/cdn/f23692f1_6af87c9dd0ef7f127465d300_Favicon.png",
+    "acquisitionStatus": "acquired"
+  },
+  {
+    "id": "asset-183",
+    "sourceUrl": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6af87c9dac2d46b0846b2a19_Favicon.png",
+    "originalFilename": "6af87c9dac2d46b0846b2a19_Favicon.png",
+    "localFilename": "d5c84231_6af87c9dac2d46b0846b2a19_Favicon.png",
+    "referenceRoutes": [
+      "401",
+      "404",
+      "about",
+      "blog-01",
+      "blog-02",
+      "blog-03",
+      "blog-04",
+      "blog-05",
+      "blog-06",
+      "blog-index",
+      "changelog",
+      "contact",
+      "ep-01",
+      "ep-02",
+      "ep-03",
+      "ep-04",
+      "ep-05",
+      "episodes-index",
+      "home",
+      "host",
+      "instructions",
+      "licenses",
+      "price",
+      "style-guide"
+    ],
+    "discoveryTypes": [
+      "html-cdn"
+    ],
+    "mimeType": "image/png",
+    "originalFileSize": 2977,
+    "originalWidth": 180,
+    "originalHeight": 180,
+    "hasTransparency": true,
+    "sha256": "504fa996d41e6d0d1f0990c4f13b29749d9fd5a17a1cfb8a7bad42159051636d",
+    "duplicateOf": null,
+    "masterPath": "assets-source/original/d5c84231_6af87c9dac2d46b0846b2a19_Favicon.png",
+    "deliveryPath": "/assets/cdn/d5c84231_6af87c9dac2d46b0846b2a19_Favicon.png",
+    "acquisitionStatus": "acquired"
+  },
+  {
+    "id": "asset-184",
+    "sourceUrl": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6af87c9d0930741d6ab363e4_Favicon.png",
+    "originalFilename": "6af87c9d0930741d6ab363e4_Favicon.png",
+    "localFilename": "3b57f17c_6af87c9d0930741d6ab363e4_Favicon.png",
+    "referenceRoutes": [
+      "401",
+      "404",
+      "about",
+      "blog-01",
+      "blog-02",
+      "blog-03",
+      "blog-04",
+      "blog-05",
+      "blog-06",
+      "blog-index",
+      "changelog",
+      "contact",
+      "ep-01",
+      "ep-02",
+      "ep-03",
+      "ep-04",
+      "ep-05",
+      "episodes-index",
+      "home",
+      "host",
+      "instructions",
+      "licenses",
+      "price",
+      "style-guide"
+    ],
+    "discoveryTypes": [
+      "html-cdn"
+    ],
+    "mimeType": "image/png",
+    "originalFileSize": 5062,
+    "originalWidth": 192,
+    "originalHeight": 192,
+    "hasTransparency": true,
+    "sha256": "795491a6893e4c869ccd452d2fbb62f83d95906bcaf1124844f460d1a823c269",
+    "duplicateOf": null,
+    "masterPath": "assets-source/original/3b57f17c_6af87c9d0930741d6ab363e4_Favicon.png",
+    "deliveryPath": "/assets/cdn/3b57f17c_6af87c9d0930741d6ab363e4_Favicon.png",
+    "acquisitionStatus": "acquired"
+  },
+  {
+    "id": "asset-185",
+    "sourceUrl": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6af87c9d466a83de416efd3d_Favicon.png",
+    "originalFilename": "6af87c9d466a83de416efd3d_Favicon.png",
+    "localFilename": "a4dfaaed_6af87c9d466a83de416efd3d_Favicon.png",
+    "referenceRoutes": [
+      "401",
+      "404",
+      "about",
+      "blog-01",
+      "blog-02",
+      "blog-03",
+      "blog-04",
+      "blog-05",
+      "blog-06",
+      "blog-index",
+      "changelog",
+      "contact",
+      "ep-01",
+      "ep-02",
+      "ep-03",
+      "ep-04",
+      "ep-05",
+      "episodes-index",
+      "home",
+      "host",
+      "instructions",
+      "licenses",
+      "price",
+      "style-guide"
+    ],
+    "discoveryTypes": [
+      "html-cdn"
+    ],
+    "mimeType": "image/png",
+    "originalFileSize": 24829,
+    "originalWidth": 512,
+    "originalHeight": 512,
+    "hasTransparency": true,
+    "sha256": "df5a71fbb5ac141b94f1fe9af91caf55e5b3a4d8641af1839a84fe33ad5ef917",
+    "duplicateOf": null,
+    "masterPath": "assets-source/original/a4dfaaed_6af87c9d466a83de416efd3d_Favicon.png",
+    "deliveryPath": "/assets/cdn/a4dfaaed_6af87c9d466a83de416efd3d_Favicon.png",
+    "acquisitionStatus": "acquired"
+  },
+  {
+    "id": "asset-186",
+    "sourceUrl": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53%2F6af83a7972f986bd38711688_Podcust_mp4.mp4,https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53%2F6af83a7972f986bd38711688_Podcust_webm.webm",
+    "originalFilename": "6acdb92c4ca443dbda08af53/6af83a7972f986bd38711688_Podcust_webm.webm",
+    "localFilename": "f319adec_6acdb92c4ca443dbda08af53_6af83a7972f986bd38711688_Podcust_webm.webm",
+    "referenceRoutes": [
+      "home"
+    ],
+    "discoveryTypes": [
+      "html-cdn"
+    ],
+    "mimeType": "",
+    "originalFileSize": 0,
+    "originalWidth": null,
+    "originalHeight": null,
+    "hasTransparency": null,
+    "sha256": "",
+    "duplicateOf": null,
+    "masterPath": "assets-source/original/f319adec_6acdb92c4ca443dbda08af53_6af83a7972f986bd38711688_Podcust_webm.webm",
+    "deliveryPath": "",
+    "acquisitionStatus": "http-403"
+  }
+]

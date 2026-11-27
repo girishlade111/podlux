@@ -1,0 +1,201 @@
+{
+  "title": "Host - Podlux - Webflow HTML website template",
+  "sections": [
+    {
+      "index": 0,
+      "className": "page-wrapper",
+      "textLen": 2290,
+      "textPreview": "About usPodcastsHostPricingBlogBook a CallAbout usPodcastsHostPricingBlogBook a CallOur HostMeet the teamsession topic:Business & Entrepreneurship.01Alex MorganHost & Founder session topic:Technology "
+    },
+    {
+      "index": 1,
+      "className": "",
+      "textLen": 0,
+      "textPreview": ""
+    }
+  ],
+  "episodes": [],
+  "hosts": [
+    {
+      "label": "session topic:Business & Entrepreneurship",
+      "number": ".01",
+      "name": "Alex Morgan",
+      "role": "Host & Founder",
+      "portraitSrc": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6aea94ca6c74c420ea427f05_7b11bcadcdf682c201fea190774855f3_Image%20One.webp",
+      "socials": [
+        {
+          "href": "https://x.com/",
+          "svg": "<div class=\"w-embed\"><svg width=\"13\" height=\"13\" viewBox=\"0 0 13 13\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M1.23853 1.56982L4.95105 6.87547L1.43371 10.9875H2.8153L5.56929 7.7594L7.82766 10.9875H11.4431L7.55993 5.42847L10.8514 1.56982H9.49129L6.94373 4.54556L4.86521 1.56982H1.23853ZM3.24756 2.61624H4.31952L9.43509 9.94113H8.37233L3.24756 2.61624Z\" fill=\"currentcolor\"></path>\n</svg>\n</div>"
+        },
+        {
+          "href": "https://desktop.telegram.org/",
+          "svg": "<div class=\"w-embed\"><svg width=\"13\" height=\"13\" viewBox=\"0 0 13 13\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<g clip-path=\"url(#clip0_6_5104)\">\n<path d=\"M6.54043 8.37102L4.70921 10.2022L3.66279 6.8014L0.785156 5.75499L11.7725 1.56934L9.67967 10.9871L5.75562 7.32461L7.84845 5.75499\" stroke-width=\"1.02025\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentcolor\"></path>\n</g>\n<defs>\n<clipPath id=\"clip0_6_5104\">\n<rect width=\"12.557\" height=\"12.557\" fill=\"currentcolor\"></rect>\n</clipPath>\n</defs>\n</svg>\n</div>"
+        },
+        {
+          "href": "https://www.instagram.com/",
+          "svg": "<div class=\"w-embed\"><svg width=\"13\" height=\"13\" viewBox=\"0 0 13 13\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M4.01776 0.784668C2.24441 0.784668 0.787109 2.24002 0.787109 4.01532V8.54136C0.787109 10.3147 2.24246 11.772 4.01776 11.772H8.5438C10.3171 11.772 11.7745 10.3167 11.7745 8.54136V4.01532C11.7745 2.24197 10.3191 0.784668 8.5438 0.784668H4.01776ZM4.01776 1.78352H8.5438C9.7787 1.78352 10.7756 2.78042 10.7756 4.01532V8.54136C10.7756 9.77626 9.7787 10.7732 8.5438 10.7732H4.01776C2.78286 10.7732 1.78596 9.77626 1.78596 8.54136V4.01532C1.78596 2.78042 2.78286 1.78352 4.01776 1.78352ZM9.23051 2.87601C8.97884 2.87601 8.7779 3.07695 8.7779 3.32861C8.7779 3.58028 8.97884 3.78122 9.23051 3.78122C9.48217 3.78122 9.68311 3.58028 9.68311 3.32861C9.68311 3.07695 9.48217 2.87601 9.23051 2.87601ZM6.28078 3.28179C4.63229 3.28179 3.28423 4.62985 3.28423 6.27834C3.28423 7.92683 4.63229 9.27489 6.28078 9.27489C7.92927 9.27489 9.27733 7.92683 9.27733 6.27834C9.27733 4.62985 7.92927 3.28179 6.28078 3.28179ZM6.28078 4.28064C7.39083 4.28064 8.27848 5.16829 8.27848 6.27834C8.27848 7.38839 7.39083 8.27604 6.28078 8.27604C5.17073 8.27604 4.28308 7.38839 4.28308 6.27834C4.28308 5.16829 5.17073 4.28064 6.28078 4.28064Z\" fill=\"currentcolor\"></path>\n</svg>\n</div>"
+        }
+      ]
+    },
+    {
+      "label": "session topic:Technology & Innovation",
+      "number": ".02",
+      "name": "Oliver Wright",
+      "role": "Podcast Host",
+      "portraitSrc": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6aea94c7181bb038bdfda9e9_Image%20Two.webp",
+      "socials": [
+        {
+          "href": "https://x.com/",
+          "svg": "<div class=\"w-embed\"><svg width=\"13\" height=\"13\" viewBox=\"0 0 13 13\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M1.23853 1.56982L4.95105 6.87547L1.43371 10.9875H2.8153L5.56929 7.7594L7.82766 10.9875H11.4431L7.55993 5.42847L10.8514 1.56982H9.49129L6.94373 4.54556L4.86521 1.56982H1.23853ZM3.24756 2.61624H4.31952L9.43509 9.94113H8.37233L3.24756 2.61624Z\" fill=\"currentcolor\"></path>\n</svg>\n</div>"
+        },
+        {
+          "href": "https://desktop.telegram.org/",
+          "svg": "<div class=\"w-embed\"><svg width=\"13\" height=\"13\" viewBox=\"0 0 13 13\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<g clip-path=\"url(#clip0_6_5104)\">\n<path d=\"M6.54043 8.37102L4.70921 10.2022L3.66279 6.8014L0.785156 5.75499L11.7725 1.56934L9.67967 10.9871L5.75562 7.32461L7.84845 5.75499\" stroke-width=\"1.02025\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentcolor\"></path>\n</g>\n<defs>\n<clipPath id=\"clip0_6_5104\">\n<rect width=\"12.557\" height=\"12.557\" fill=\"currentcolor\"></rect>\n</clipPath>\n</defs>\n</svg>\n</div>"
+        },
+        {
+          "href": "https://www.instagram.com/",
+          "svg": "<div class=\"w-embed\"><svg width=\"13\" height=\"13\" viewBox=\"0 0 13 13\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M4.01776 0.784668C2.24441 0.784668 0.787109 2.24002 0.787109 4.01532V8.54136C0.787109 10.3147 2.24246 11.772 4.01776 11.772H8.5438C10.3171 11.772 11.7745 10.3167 11.7745 8.54136V4.01532C11.7745 2.24197 10.3191 0.784668 8.5438 0.784668H4.01776ZM4.01776 1.78352H8.5438C9.7787 1.78352 10.7756 2.78042 10.7756 4.01532V8.54136C10.7756 9.77626 9.7787 10.7732 8.5438 10.7732H4.01776C2.78286 10.7732 1.78596 9.77626 1.78596 8.54136V4.01532C1.78596 2.78042 2.78286 1.78352 4.01776 1.78352ZM9.23051 2.87601C8.97884 2.87601 8.7779 3.07695 8.7779 3.32861C8.7779 3.58028 8.97884 3.78122 9.23051 3.78122C9.48217 3.78122 9.68311 3.58028 9.68311 3.32861C9.68311 3.07695 9.48217 2.87601 9.23051 2.87601ZM6.28078 3.28179C4.63229 3.28179 3.28423 4.62985 3.28423 6.27834C3.28423 7.92683 4.63229 9.27489 6.28078 9.27489C7.92927 9.27489 9.27733 7.92683 9.27733 6.27834C9.27733 4.62985 7.92927 3.28179 6.28078 3.28179ZM6.28078 4.28064C7.39083 4.28064 8.27848 5.16829 8.27848 6.27834C8.27848 7.38839 7.39083 8.27604 6.28078 8.27604C5.17073 8.27604 4.28308 7.38839 4.28308 6.27834C4.28308 5.16829 5.17073 4.28064 6.28078 4.28064Z\" fill=\"currentcolor\"></path>\n</svg>\n</div>"
+        }
+      ]
+    },
+    {
+      "label": "session topic:Creativity & Design",
+      "number": ".03",
+      "name": "Lucian Jackson",
+      "role": "Creator & Host",
+      "portraitSrc": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6aea94c3ff3e1acb140b8ed3_Image%20Three.webp",
+      "socials": [
+        {
+          "href": "https://x.com/",
+          "svg": "<div class=\"w-embed\"><svg width=\"13\" height=\"13\" viewBox=\"0 0 13 13\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M1.23853 1.56982L4.95105 6.87547L1.43371 10.9875H2.8153L5.56929 7.7594L7.82766 10.9875H11.4431L7.55993 5.42847L10.8514 1.56982H9.49129L6.94373 4.54556L4.86521 1.56982H1.23853ZM3.24756 2.61624H4.31952L9.43509 9.94113H8.37233L3.24756 2.61624Z\" fill=\"currentcolor\"></path>\n</svg>\n</div>"
+        },
+        {
+          "href": "https://desktop.telegram.org/",
+          "svg": "<div class=\"w-embed\"><svg width=\"13\" height=\"13\" viewBox=\"0 0 13 13\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<g clip-path=\"url(#clip0_6_5104)\">\n<path d=\"M6.54043 8.37102L4.70921 10.2022L3.66279 6.8014L0.785156 5.75499L11.7725 1.56934L9.67967 10.9871L5.75562 7.32461L7.84845 5.75499\" stroke-width=\"1.02025\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentcolor\"></path>\n</g>\n<defs>\n<clipPath id=\"clip0_6_5104\">\n<rect width=\"12.557\" height=\"12.557\" fill=\"currentcolor\"></rect>\n</clipPath>\n</defs>\n</svg>\n</div>"
+        },
+        {
+          "href": "https://instagram.com",
+          "svg": "<div class=\"w-embed\"><svg width=\"13\" height=\"13\" viewBox=\"0 0 13 13\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M4.01776 0.784668C2.24441 0.784668 0.787109 2.24002 0.787109 4.01532V8.54136C0.787109 10.3147 2.24246 11.772 4.01776 11.772H8.5438C10.3171 11.772 11.7745 10.3167 11.7745 8.54136V4.01532C11.7745 2.24197 10.3191 0.784668 8.5438 0.784668H4.01776ZM4.01776 1.78352H8.5438C9.7787 1.78352 10.7756 2.78042 10.7756 4.01532V8.54136C10.7756 9.77626 9.7787 10.7732 8.5438 10.7732H4.01776C2.78286 10.7732 1.78596 9.77626 1.78596 8.54136V4.01532C1.78596 2.78042 2.78286 1.78352 4.01776 1.78352ZM9.23051 2.87601C8.97884 2.87601 8.7779 3.07695 8.7779 3.32861C8.7779 3.58028 8.97884 3.78122 9.23051 3.78122C9.48217 3.78122 9.68311 3.58028 9.68311 3.32861C9.68311 3.07695 9.48217 2.87601 9.23051 2.87601ZM6.28078 3.28179C4.63229 3.28179 3.28423 4.62985 3.28423 6.27834C3.28423 7.92683 4.63229 9.27489 6.28078 9.27489C7.92927 9.27489 9.27733 7.92683 9.27733 6.27834C9.27733 4.62985 7.92927 3.28179 6.28078 3.28179ZM6.28078 4.28064C7.39083 4.28064 8.27848 5.16829 8.27848 6.27834C8.27848 7.38839 7.39083 8.27604 6.28078 8.27604C5.17073 8.27604 4.28308 7.38839 4.28308 6.27834C4.28308 5.16829 5.17073 4.28064 6.28078 4.28064Z\" fill=\"currentcolor\"></path>\n</svg>\n</div>"
+        }
+      ]
+    },
+    {
+      "label": "session topic:Mastering the art of influence.",
+      "number": ".04",
+      "name": "Ashton Sawyer",
+      "role": "Lead Host",
+      "portraitSrc": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6aea94bfeb0b756185b50d50_Image%20Four.webp",
+      "socials": [
+        {
+          "href": "https://x.com/",
+          "svg": "<div class=\"w-embed\"><svg width=\"13\" height=\"13\" viewBox=\"0 0 13 13\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M1.23853 1.56982L4.95105 6.87547L1.43371 10.9875H2.8153L5.56929 7.7594L7.82766 10.9875H11.4431L7.55993 5.42847L10.8514 1.56982H9.49129L6.94373 4.54556L4.86521 1.56982H1.23853ZM3.24756 2.61624H4.31952L9.43509 9.94113H8.37233L3.24756 2.61624Z\" fill=\"currentcolor\"></path>\n</svg>\n</div>"
+        },
+        {
+          "href": "https://desktop.telegram.org/",
+          "svg": "<div class=\"w-embed\"><svg width=\"13\" height=\"13\" viewBox=\"0 0 13 13\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<g clip-path=\"url(#clip0_6_5104)\">\n<path d=\"M6.54043 8.37102L4.70921 10.2022L3.66279 6.8014L0.785156 5.75499L11.7725 1.56934L9.67967 10.9871L5.75562 7.32461L7.84845 5.75499\" stroke-width=\"1.02025\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentcolor\"></path>\n</g>\n<defs>\n<clipPath id=\"clip0_6_5104\">\n<rect width=\"12.557\" height=\"12.557\" fill=\"currentcolor\"></rect>\n</clipPath>\n</defs>\n</svg>\n</div>"
+        },
+        {
+          "href": "https://www.instagram.com/",
+          "svg": "<div class=\"w-embed\"><svg width=\"13\" height=\"13\" viewBox=\"0 0 13 13\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M4.01776 0.784668C2.24441 0.784668 0.787109 2.24002 0.787109 4.01532V8.54136C0.787109 10.3147 2.24246 11.772 4.01776 11.772H8.5438C10.3171 11.772 11.7745 10.3167 11.7745 8.54136V4.01532C11.7745 2.24197 10.3191 0.784668 8.5438 0.784668H4.01776ZM4.01776 1.78352H8.5438C9.7787 1.78352 10.7756 2.78042 10.7756 4.01532V8.54136C10.7756 9.77626 9.7787 10.7732 8.5438 10.7732H4.01776C2.78286 10.7732 1.78596 9.77626 1.78596 8.54136V4.01532C1.78596 2.78042 2.78286 1.78352 4.01776 1.78352ZM9.23051 2.87601C8.97884 2.87601 8.7779 3.07695 8.7779 3.32861C8.7779 3.58028 8.97884 3.78122 9.23051 3.78122C9.48217 3.78122 9.68311 3.58028 9.68311 3.32861C9.68311 3.07695 9.48217 2.87601 9.23051 2.87601ZM6.28078 3.28179C4.63229 3.28179 3.28423 4.62985 3.28423 6.27834C3.28423 7.92683 4.63229 9.27489 6.28078 9.27489C7.92927 9.27489 9.27733 7.92683 9.27733 6.27834C9.27733 4.62985 7.92927 3.28179 6.28078 3.28179ZM6.28078 4.28064C7.39083 4.28064 8.27848 5.16829 8.27848 6.27834C8.27848 7.38839 7.39083 8.27604 6.28078 8.27604C5.17073 8.27604 4.28308 7.38839 4.28308 6.27834C4.28308 5.16829 5.17073 4.28064 6.28078 4.28064Z\" fill=\"currentcolor\"></path>\n</svg>\n</div>"
+        }
+      ]
+    },
+    {
+      "label": "session topic:AI & Future Trends",
+      "number": ".04",
+      "name": "Myah Keith",
+      "role": "Host & Storyteller",
+      "portraitSrc": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6afd94d4974cf9bcd47268b0_Jhon.png",
+      "socials": [
+        {
+          "href": "https://x.com/",
+          "svg": "<div class=\"w-embed\"><svg width=\"13\" height=\"13\" viewBox=\"0 0 13 13\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M1.23853 1.56982L4.95105 6.87547L1.43371 10.9875H2.8153L5.56929 7.7594L7.82766 10.9875H11.4431L7.55993 5.42847L10.8514 1.56982H9.49129L6.94373 4.54556L4.86521 1.56982H1.23853ZM3.24756 2.61624H4.31952L9.43509 9.94113H8.37233L3.24756 2.61624Z\" fill=\"currentcolor\"></path>\n</svg>\n</div>"
+        },
+        {
+          "href": "https://desktop.telegram.org/",
+          "svg": "<div class=\"w-embed\"><svg width=\"13\" height=\"13\" viewBox=\"0 0 13 13\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<g clip-path=\"url(#clip0_6_5104)\">\n<path d=\"M6.54043 8.37102L4.70921 10.2022L3.66279 6.8014L0.785156 5.75499L11.7725 1.56934L9.67967 10.9871L5.75562 7.32461L7.84845 5.75499\" stroke-width=\"1.02025\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentcolor\"></path>\n</g>\n<defs>\n<clipPath id=\"clip0_6_5104\">\n<rect width=\"12.557\" height=\"12.557\" fill=\"currentcolor\"></rect>\n</clipPath>\n</defs>\n</svg>\n</div>"
+        },
+        {
+          "href": "https://www.instagram.com/",
+          "svg": "<div class=\"w-embed\"><svg width=\"13\" height=\"13\" viewBox=\"0 0 13 13\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M4.01776 0.784668C2.24441 0.784668 0.787109 2.24002 0.787109 4.01532V8.54136C0.787109 10.3147 2.24246 11.772 4.01776 11.772H8.5438C10.3171 11.772 11.7745 10.3167 11.7745 8.54136V4.01532C11.7745 2.24197 10.3191 0.784668 8.5438 0.784668H4.01776ZM4.01776 1.78352H8.5438C9.7787 1.78352 10.7756 2.78042 10.7756 4.01532V8.54136C10.7756 9.77626 9.7787 10.7732 8.5438 10.7732H4.01776C2.78286 10.7732 1.78596 9.77626 1.78596 8.54136V4.01532C1.78596 2.78042 2.78286 1.78352 4.01776 1.78352ZM9.23051 2.87601C8.97884 2.87601 8.7779 3.07695 8.7779 3.32861C8.7779 3.58028 8.97884 3.78122 9.23051 3.78122C9.48217 3.78122 9.68311 3.58028 9.68311 3.32861C9.68311 3.07695 9.48217 2.87601 9.23051 2.87601ZM6.28078 3.28179C4.63229 3.28179 3.28423 4.62985 3.28423 6.27834C3.28423 7.92683 4.63229 9.27489 6.28078 9.27489C7.92927 9.27489 9.27733 7.92683 9.27733 6.27834C9.27733 4.62985 7.92927 3.28179 6.28078 3.28179ZM6.28078 4.28064C7.39083 4.28064 8.27848 5.16829 8.27848 6.27834C8.27848 7.38839 7.39083 8.27604 6.28078 8.27604C5.17073 8.27604 4.28308 7.38839 4.28308 6.27834C4.28308 5.16829 5.17073 4.28064 6.28078 4.28064Z\" fill=\"currentcolor\"></path>\n</svg>\n</div>"
+        }
+      ]
+    },
+    {
+      "label": "session topic:Marketing & Branding",
+      "number": ".04",
+      "name": "Fatima Simon",
+      "role": "Founder & Host",
+      "portraitSrc": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6afaa0de8c7f75cb7d1128e2_Lou%20Image.png",
+      "socials": [
+        {
+          "href": "https://x.com/",
+          "svg": "<div class=\"w-embed\"><svg width=\"13\" height=\"13\" viewBox=\"0 0 13 13\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M1.23853 1.56982L4.95105 6.87547L1.43371 10.9875H2.8153L5.56929 7.7594L7.82766 10.9875H11.4431L7.55993 5.42847L10.8514 1.56982H9.49129L6.94373 4.54556L4.86521 1.56982H1.23853ZM3.24756 2.61624H4.31952L9.43509 9.94113H8.37233L3.24756 2.61624Z\" fill=\"currentcolor\"></path>\n</svg>\n</div>"
+        },
+        {
+          "href": "https://desktop.telegram.org/",
+          "svg": "<div class=\"w-embed\"><svg width=\"13\" height=\"13\" viewBox=\"0 0 13 13\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<g clip-path=\"url(#clip0_6_5104)\">\n<path d=\"M6.54043 8.37102L4.70921 10.2022L3.66279 6.8014L0.785156 5.75499L11.7725 1.56934L9.67967 10.9871L5.75562 7.32461L7.84845 5.75499\" stroke-width=\"1.02025\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentcolor\"></path>\n</g>\n<defs>\n<clipPath id=\"clip0_6_5104\">\n<rect width=\"12.557\" height=\"12.557\" fill=\"currentcolor\"></rect>\n</clipPath>\n</defs>\n</svg>\n</div>"
+        },
+        {
+          "href": "https://www.instagram.com/",
+          "svg": "<div class=\"w-embed\"><svg width=\"13\" height=\"13\" viewBox=\"0 0 13 13\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M4.01776 0.784668C2.24441 0.784668 0.787109 2.24002 0.787109 4.01532V8.54136C0.787109 10.3147 2.24246 11.772 4.01776 11.772H8.5438C10.3171 11.772 11.7745 10.3167 11.7745 8.54136V4.01532C11.7745 2.24197 10.3191 0.784668 8.5438 0.784668H4.01776ZM4.01776 1.78352H8.5438C9.7787 1.78352 10.7756 2.78042 10.7756 4.01532V8.54136C10.7756 9.77626 9.7787 10.7732 8.5438 10.7732H4.01776C2.78286 10.7732 1.78596 9.77626 1.78596 8.54136V4.01532C1.78596 2.78042 2.78286 1.78352 4.01776 1.78352ZM9.23051 2.87601C8.97884 2.87601 8.7779 3.07695 8.7779 3.32861C8.7779 3.58028 8.97884 3.78122 9.23051 3.78122C9.48217 3.78122 9.68311 3.58028 9.68311 3.32861C9.68311 3.07695 9.48217 2.87601 9.23051 2.87601ZM6.28078 3.28179C4.63229 3.28179 3.28423 4.62985 3.28423 6.27834C3.28423 7.92683 4.63229 9.27489 6.28078 9.27489C7.92927 9.27489 9.27733 7.92683 9.27733 6.27834C9.27733 4.62985 7.92927 3.28179 6.28078 3.28179ZM6.28078 4.28064C7.39083 4.28064 8.27848 5.16829 8.27848 6.27834C8.27848 7.38839 7.39083 8.27604 6.28078 8.27604C5.17073 8.27604 4.28308 7.38839 4.28308 6.27834C4.28308 5.16829 5.17073 4.28064 6.28078 4.28064Z\" fill=\"currentcolor\"></path>\n</svg>\n</div>"
+        }
+      ]
+    }
+  ],
+  "pricing": [],
+  "faqs": [
+    {
+      "question": "How can I listen to your podcast episodes?",
+      "answer": "You can stream every episode directly from the Podlux website, or find us on Spotify, Apple Podcasts, Google Podcasts, SoundCloud, and Pocket Casts new episodes drop regularly.",
+      "iconSrc": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6aed23fe643e646ea6ddd578_Arrwo%20Icon%20FAQ.svg"
+    },
+    {
+      "question": "Can I suggest a topic or guest for the show?",
+      "answer": "Absolutely — we love hearing from our listeners. Send your topic or guest suggestions through our contact page or email us directly, and our team will review every submission.",
+      "iconSrc": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6aed23fe643e646ea6ddd578_Arrwo%20Icon%20FAQ.svg"
+    },
+    {
+      "question": "Do you accept sponsorships or brand collaborations?",
+      "answer": "Yes, Podlux partners with brands and businesses for sponsored episodes and collaborations. Reach out via our contact form with your proposal, and our team will get back to you.",
+      "iconSrc": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6aed23fe643e646ea6ddd578_Arrwo%20Icon%20FAQ.svg"
+    },
+    {
+      "question": "How can I become a guest on the podcast?",
+      "answer": "If you have a story, expertise, or insight worth sharing, fill out our guest application form on the Host page. Our team reviews applications and reaches out to schedule a recording.",
+      "iconSrc": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6aed23fe643e646ea6ddd578_Arrwo%20Icon%20FAQ.svg"
+    },
+    {
+      "question": "Where can I access new episode notifications?",
+      "answer": "Subscribe to our newsletter or follow us on YouTube, Instagram, Facebook, TikTok, and X to get notified the moment a new episode goes live.",
+      "iconSrc": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6aed23fe643e646ea6ddd578_Arrwo%20Icon%20FAQ.svg"
+    },
+    {
+      "question": "How can I contact Podlux for more information?",
+      "answer": "You can reach us anytime at info@podlux.com or through the contact form on our website — we typically respond within 1–2 business days.",
+      "iconSrc": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6aed23fe643e646ea6ddd578_Arrwo%20Icon%20FAQ.svg"
+    }
+  ],
+  "blogs": [],
+  "testimonials": [],
+  "featured": [],
+  "richHtml": {
+    "episodeDetail": null,
+    "blogDetail": null,
+    "instructions": null,
+    "licenses": null,
+    "changelog": null,
+    "styleGuide": null,
+    "aboutHero": null,
+    "aboutInfo": null,
+    "aboutFeather": null,
+    "aboutJourney": null,
+    "contact": null,
+    "homeHero": null,
+    "homeAbout": null,
+    "homeMarquee": null,
+    "homeGallery": null,
+    "homeNewsletter": "<div class=\"container\"><div class=\"cta-layout\" style=\"translate: none; rotate: none; scale: none; transform: translate3d(0px, 0%, 0px); opacity: 1;\"><div class=\"cta-box-wrap\"><img width=\"49\" height=\"87\" alt=\"Purple musical eighth note icon.\" src=\"https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6aed295d16ce867181b8fb6e_Music%20Icon.svg\" loading=\"eager\" class=\"left-icon\"><img width=\"92\" height=\"66\" alt=\"Orange musical note icon with two connected eighth notes.\" src=\"https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6aed295a04aa34248fa31580_Music%20Icon%20Two.svg\" loading=\"eager\" class=\"right-icon\"><div class=\"cta-info-form-wrap\"><div class=\"cta-title-text-wrap\"><h2 class=\"section-title cta\">Subscribe Today</h2><p class=\"cta-text\">Join thousands of curious minds who never miss an episode. Get fresh conversations, stories, and insights delivered straight to your inbox.</p></div><div class=\"cta-form w-form w-form-loading\"><form id=\"wf-form-CTA-Form\" name=\"wf-form-CTA-Form\" data-name=\"CTA Form\" method=\"get\" class=\"cta-box\" data-wf-page-id=\"6aef15f56e11fc678c4746d3\" data-wf-element-id=\"9d52ee79-a2cd-c838-a5de-cd6825bf1c8d\" data-turnstile-sitekey=\"0x4AAAAAAAQTptj2So4dx43e\" aria-label=\"CTA Form\"><input class=\"cta-input-box w-input\" maxlength=\"256\" name=\"Subscribe-Email\" data-name=\"Subscribe Email\" aria-label=\"Email\" placeholder=\"Enter your email\" type=\"email\" id=\"Subscribe-Email\" required=\"\"><input type=\"submit\" data-wait=\"Please wait...\" class=\"cta-button w-button w-form-loading\" value=\"Subscribe\" disabled=\"\" style=\"background-color: rgb(141, 83, 255);\"><div><div><div></div><input type=\"hidden\" name=\"cf-turnstile-response\" id=\"cf-chl-widget-5bd9a_response\"></div></div></form><div class=\"success-message w-form-done\" tabindex=\"-1\" role=\"region\" aria-label=\"CTA Form success\"><div class=\"sucess-text\">Thank you for contacting us. We’ll get back to you shortly.</div></div><div class=\"error-message w-form-fail\" tabindex=\"-1\" role=\"region\" aria-label=\"CTA Form failure\"><div class=\"error-text\">Your submission couldn't be completed. Please try again.</div></div></div></div></div></div></div>",
+    "footer": "<div class=\"container\"><div class=\"footer-layout\" style=\"translate: none; rotate: none; scale: none; transform: translate3d(0px, 0%, 0px); opacity: 1;\"><div class=\"footer-menu-item-list\"><div class=\"footer-menu-item one\"><div class=\"footer-menu-box\"><div class=\"footer-menu-title\">Main Pages</div><div class=\"footer-menu-list\"><a href=\"/\" class=\"menu-item w-inline-block\"><div class=\"menu-link two\">Home</div><div class=\"menu-line two\" style=\"width: 0%;\"></div></a><a href=\"/about\" class=\"menu-item w-inline-block\"><div class=\"menu-link two\">About us</div><div class=\"menu-line two\" style=\"width: 0%;\"></div></a><a href=\"/episodes\" class=\"menu-item w-inline-block\"><div class=\"menu-link two\">Podcasts</div><div class=\"menu-line two\" style=\"width: 0%;\"></div></a><a href=\"/host\" aria-current=\"page\" class=\"menu-item w-inline-block w--current\"><div class=\"menu-link two\">Host</div><div class=\"menu-line two\" style=\"width: 0%;\"></div></a><a href=\"/instructions\" class=\"menu-item w-inline-block\"><div class=\"menu-link two\">Instructions</div><div class=\"menu-line two\" style=\"width: 0%;\"></div></a></div></div></div><div class=\"footer-menu-item two\"><div class=\"footer-menu-box\"><div class=\"footer-menu-title\">Other Pages</div><div class=\"footer-menu-list\"><a href=\"/style-guide\" class=\"menu-item w-inline-block\"><div class=\"menu-link two\">Style Guide</div><div class=\"menu-line two\" style=\"width: 0%;\"></div></a><a href=\"/licenses\" class=\"menu-item w-inline-block\"><div class=\"menu-link two\">License</div><div class=\"menu-line two\" style=\"width: 0%;\"></div></a><a href=\"/changelog\" class=\"menu-item w-inline-block\"><div class=\"menu-link two\">Changelog</div><div class=\"menu-line two\" style=\"width: 0%;\"></div></a><a href=\"/401\" class=\"menu-item w-inline-block\"><div class=\"menu-link two\">Password Protection</div><div class=\"menu-line two\" style=\"width: 0%;\"></div></a><a href=\"/404\" class=\"menu-item w-inline-block\"><div class=\"menu-link two\">404</div><div class=\"menu-line two\" style=\"width: 0%;\"></div></a></div></div></div><div class=\"footer-menu-item three\"><div class=\"footer-menu-box\"><div class=\"footer-menu-title\">Information</div><div class=\"footer-menu-list\"><div class=\"menu-link-info\">Email: <a href=\"mailto:info@podlux.com\" class=\"menu-link-item\">info@podlux.com</a></div><div class=\"menu-link-info\">Phone: <a href=\"tel:(121)5685368\" class=\"menu-link-item\">(121) 568 5368</a></div></div></div></div></div><div class=\"footer-bottom\"><img width=\"1179\" height=\"221\" alt=\"Podlux logo\" src=\"https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6aed2e7b90bb60cd6d90a15b_1f06417d50215286899c9f1f76efd97f_Footer%20Logo%20Icon.svg\" loading=\"eager\" class=\"footer-logo\"></div><div class=\"footer-bottom info\"><div class=\"footer-bottom-text\">© Visioned and Crafted by&nbsp;&nbsp;<a href=\"https://flowgenstudio.framer.ai/\" target=\"_blank\" class=\"webflow-link\">Flowgen Studio</a>, Powered By&nbsp;&nbsp;<a href=\"https://webflow.com\" class=\"webflow-link\">Webflow</a><span>&nbsp;· Images designed by&nbsp;</span><a href=\"https://www.freepik.com\" class=\"webflow-link\">Freepik</a></div></div></div></div>"
+  }
+}

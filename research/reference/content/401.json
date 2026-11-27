@@ -1,0 +1,55 @@
+{
+  "title": "401 - Podlux - Webflow HTML website template",
+  "sections": [
+    {
+      "index": 0,
+      "className": "section navbar",
+      "textLen": 84,
+      "textPreview": "About usPodcastsHostPricingBlogBook a CallAbout usPodcastsHostPricingBlogBook a Call"
+    },
+    {
+      "index": 1,
+      "className": "utility-page-wrap",
+      "textLen": 347,
+      "textPreview": "Password ProtectedThis page is private. Enter the password shared by the host to keep listening.Don’t have access? Contact the hostIncorrect password. Please try again.(function _handlePasswordPageOnl"
+    },
+    {
+      "index": 2,
+      "className": "section footer",
+      "textLen": 249,
+      "textPreview": "Main PagesHomeAbout usPodcastsHostInstructionsOther PagesStyle GuideLicenseChangelogPassword Protection404InformationEmail: info@podlux.comPhone: (121) 568 5368© Visioned and Crafted by Flowgen Studio"
+    },
+    {
+      "index": 3,
+      "className": "",
+      "textLen": 0,
+      "textPreview": ""
+    }
+  ],
+  "episodes": [],
+  "hosts": [],
+  "pricing": [],
+  "faqs": [],
+  "blogs": [],
+  "testimonials": [],
+  "featured": [],
+  "richHtml": {
+    "episodeDetail": null,
+    "blogDetail": null,
+    "instructions": null,
+    "licenses": null,
+    "changelog": null,
+    "styleGuide": null,
+    "aboutHero": null,
+    "aboutInfo": null,
+    "aboutFeather": null,
+    "aboutJourney": null,
+    "contact": null,
+    "homeHero": null,
+    "homeAbout": null,
+    "homeMarquee": null,
+    "homeGallery": null,
+    "homeNewsletter": null,
+    "footer": "<div class=\"container\"><div class=\"footer-layout\" style=\"translate: none; rotate: none; scale: none; transform: translate3d(0px, 0%, 0px); opacity: 1;\"><div class=\"footer-menu-item-list\"><div class=\"footer-menu-item one\"><div class=\"footer-menu-box\"><div class=\"footer-menu-title\">Main Pages</div><div class=\"footer-menu-list\"><a href=\"/\" class=\"menu-item w-inline-block\"><div class=\"menu-link two\">Home</div><div class=\"menu-line two\" style=\"width: 0%;\"></div></a><a href=\"/about\" class=\"menu-item w-inline-block\"><div class=\"menu-link two\">About us</div><div class=\"menu-line two\" style=\"width: 0%;\"></div></a><a href=\"/episodes\" class=\"menu-item w-inline-block\"><div class=\"menu-link two\">Podcasts</div><div class=\"menu-line two\" style=\"width: 0%;\"></div></a><a href=\"/host\" class=\"menu-item w-inline-block\"><div class=\"menu-link two\">Host</div><div class=\"menu-line two\" style=\"width: 0%;\"></div></a><a href=\"/instructions\" class=\"menu-item w-inline-block\"><div class=\"menu-link two\">Instructions</div><div class=\"menu-line two\" style=\"width: 0%;\"></div></a></div></div></div><div class=\"footer-menu-item two\"><div class=\"footer-menu-box\"><div class=\"footer-menu-title\">Other Pages</div><div class=\"footer-menu-list\"><a href=\"/style-guide\" class=\"menu-item w-inline-block\"><div class=\"menu-link two\">Style Guide</div><div class=\"menu-line two\" style=\"width: 0%;\"></div></a><a href=\"/licenses\" class=\"menu-item w-inline-block\"><div class=\"menu-link two\">License</div><div class=\"menu-line two\" style=\"width: 0%;\"></div></a><a href=\"/changelog\" class=\"menu-item w-inline-block\"><div class=\"menu-link two\">Changelog</div><div class=\"menu-line two\" style=\"width: 0%;\"></div></a><a href=\"/401\" aria-current=\"page\" class=\"menu-item w-inline-block w--current\"><div class=\"menu-link two\">Password Protection</div><div class=\"menu-line two\" style=\"width: 0%;\"></div></a><a href=\"/404\" class=\"menu-item w-inline-block\"><div class=\"menu-link two\">404</div><div class=\"menu-line two\" style=\"width: 0%;\"></div></a></div></div></div><div class=\"footer-menu-item three\"><div class=\"footer-menu-box\"><div class=\"footer-menu-title\">Information</div><div class=\"footer-menu-list\"><div class=\"menu-link-info\">Email: <a href=\"mailto:info@podlux.com\" class=\"menu-link-item\">info@podlux.com</a></div><div class=\"menu-link-info\">Phone: <a href=\"tel:(121)5685368\" class=\"menu-link-item\">(121) 568 5368</a></div></div></div></div></div><div class=\"footer-bottom\"><img width=\"1179\" height=\"221\" alt=\"Podlux logo\" src=\"https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6aed2e7b90bb60cd6d90a15b_1f06417d50215286899c9f1f76efd97f_Footer%20Logo%20Icon.svg\" loading=\"eager\" class=\"footer-logo\"></div><div class=\"footer-bottom info\"><div class=\"footer-bottom-text\">© Visioned and Crafted by&nbsp;&nbsp;<a href=\"https://flowgenstudio.framer.ai/\" target=\"_blank\" class=\"webflow-link\">Flowgen Studio</a>, Powered By&nbsp;&nbsp;<a href=\"https://webflow.com\" class=\"webflow-link\">Webflow</a><span>&nbsp;· Images designed by&nbsp;</span><a href=\"https://www.freepik.com\" class=\"webflow-link\">Freepik</a></div></div></div></div>"
+  }
+}

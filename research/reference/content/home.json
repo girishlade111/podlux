@@ -1,0 +1,1142 @@
+{
+  "title": "Podlux - Webflow HTML website template",
+  "sections": [
+    {
+      "index": 0,
+      "className": "page-wrapper",
+      "textLen": 7065,
+      "textPreview": "About usPodcastsHostPricingBlogBook a CallAbout usPodcastsHostPricingBlogBook a CallPODCastYour Everyday Podcast BroadcastGet in touchFollow UsYouTube Facebook Instagram TikTok Twitter Listening HubVo"
+    },
+    {
+      "index": 1,
+      "className": "",
+      "textLen": 0,
+      "textPreview": ""
+    }
+  ],
+  "episodes": [
+    {
+      "badge": "Episode 1",
+      "duration": "4hr 12min",
+      "title": "The Future of Creativity in a Digital World",
+      "ctaHref": "/episode/the-future-of-creativity-in-a-digital-world",
+      "ctaText": "Play Episode",
+      "speaker": "Edward Clarke",
+      "coverSrc": "https://cdn.prod.website-files.com/6af6ea277677c1a2aa85315d/6af6ebf01ff4560a0b5c22e5_One.webp",
+      "listenIcons": [
+        "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae7ff2bd883432b311c18f0_Icon%20Two.svg",
+        "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae7ff2bf56a03d13d55280c_Icon%20Four.svg",
+        "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae7ff2b4c5f5b90312cd5e6_Icon%20Three.svg",
+        "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae7ff2bd5d7d3e0a45b5651_Icon%20one.svg",
+        "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae7ff2be86c687666c2a9b5_Icon%20Five.svg"
+      ],
+      "otherIcons": [
+        {
+          "src": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6add96a7fc1021a5c26eaecf_White%20Icon.svg",
+          "className": "episod-sound-icon"
+        },
+        {
+          "src": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6add96e384aac2f5a36006fe_Arrow%20Icon.svg",
+          "className": ""
+        },
+        {
+          "src": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6add977657ea53ae58ee056d_Watch%20Icon.svg",
+          "className": "watch-icon"
+        },
+        {
+          "src": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6add9b367cf0487f2049d917_Micophone.svg",
+          "className": ""
+        },
+        {
+          "src": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae7ff2bd883432b311c18f0_Icon%20Two.svg",
+          "className": "icon-image"
+        },
+        {
+          "src": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae7ff2bf56a03d13d55280c_Icon%20Four.svg",
+          "className": "icon-image"
+        },
+        {
+          "src": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae7ff2b4c5f5b90312cd5e6_Icon%20Three.svg",
+          "className": "icon-image"
+        },
+        {
+          "src": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae7ff2bd5d7d3e0a45b5651_Icon%20one.svg",
+          "className": "icon-image"
+        },
+        {
+          "src": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae7ff2be86c687666c2a9b5_Icon%20Five.svg",
+          "className": "icon-image"
+        },
+        {
+          "src": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6add9bfe86ce994badcc7fc2_Micor%20Icon.svg",
+          "className": "micro-top-icon"
+        }
+      ]
+    },
+    {
+      "badge": "Episode 2",
+      "duration": "3hr 12min",
+      "title": "Building Ideas Into Successful Businesses",
+      "ctaHref": "/episode/building-ideas-into-successful-businesses",
+      "ctaText": "Play Episode",
+      "speaker": "Daniel Thomas",
+      "coverSrc": "https://cdn.prod.website-files.com/6af6ea277677c1a2aa85315d/6af6ec41e44fa3d6464faa1b_Image%20Two.webp",
+      "listenIcons": [
+        "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae7ff2bd883432b311c18f0_Icon%20Two.svg",
+        "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae7ff2bf56a03d13d55280c_Icon%20Four.svg",
+        "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae7ff2b4c5f5b90312cd5e6_Icon%20Three.svg",
+        "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae7ff2bd5d7d3e0a45b5651_Icon%20one.svg",
+        "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae7ff2be86c687666c2a9b5_Icon%20Five.svg"
+      ],
+      "otherIcons": [
+        {
+          "src": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6add96a7fc1021a5c26eaecf_White%20Icon.svg",
+          "className": "episod-sound-icon"
+        },
+        {
+          "src": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6add96e384aac2f5a36006fe_Arrow%20Icon.svg",
+          "className": ""
+        },
+        {
+          "src": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6add977657ea53ae58ee056d_Watch%20Icon.svg",
+          "className": "watch-icon"
+        },
+        {
+          "src": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6add9b367cf0487f2049d917_Micophone.svg",
+          "className": ""
+        },
+        {
+          "src": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae7ff2bd883432b311c18f0_Icon%20Two.svg",
+          "className": "icon-image"
+        },
+        {
+          "src": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae7ff2bf56a03d13d55280c_Icon%20Four.svg",
+          "className": "icon-image"
+        },
+        {
+          "src": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae7ff2b4c5f5b90312cd5e6_Icon%20Three.svg",
+          "className": "icon-image"
+        },
+        {
+          "src": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae7ff2bd5d7d3e0a45b5651_Icon%20one.svg",
+          "className": "icon-image"
+        },
+        {
+          "src": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae7ff2be86c687666c2a9b5_Icon%20Five.svg",
+          "className": "icon-image"
+        },
+        {
+          "src": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6add9bfe86ce994badcc7fc2_Micor%20Icon.svg",
+          "className": "micro-top-icon"
+        }
+      ]
+    },
+    {
+      "badge": "Episode 3",
+      "duration": "2hr 22min",
+      "title": "Lessons From Failure, Growth, and Success",
+      "ctaHref": "/episode/lessons-from-failure-growth-and-success",
+      "ctaText": "Play Episode",
+      "speaker": "Lucas Martin",
+      "coverSrc": "https://cdn.prod.website-files.com/6af6ea277677c1a2aa85315d/6af6ec68793de0811192bb0a_Three.webp",
+      "listenIcons": [
+        "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae7ff2bd883432b311c18f0_Icon%20Two.svg",
+        "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae7ff2bf56a03d13d55280c_Icon%20Four.svg",
+        "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae7ff2b4c5f5b90312cd5e6_Icon%20Three.svg",
+        "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae7ff2bd5d7d3e0a45b5651_Icon%20one.svg",
+        "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae7ff2be86c687666c2a9b5_Icon%20Five.svg"
+      ],
+      "otherIcons": [
+        {
+          "src": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6add96a7fc1021a5c26eaecf_White%20Icon.svg",
+          "className": "episod-sound-icon"
+        },
+        {
+          "src": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6add96e384aac2f5a36006fe_Arrow%20Icon.svg",
+          "className": ""
+        },
+        {
+          "src": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6add977657ea53ae58ee056d_Watch%20Icon.svg",
+          "className": "watch-icon"
+        },
+        {
+          "src": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6add9b367cf0487f2049d917_Micophone.svg",
+          "className": ""
+        },
+        {
+          "src": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae7ff2bd883432b311c18f0_Icon%20Two.svg",
+          "className": "icon-image"
+        },
+        {
+          "src": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae7ff2bf56a03d13d55280c_Icon%20Four.svg",
+          "className": "icon-image"
+        },
+        {
+          "src": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae7ff2b4c5f5b90312cd5e6_Icon%20Three.svg",
+          "className": "icon-image"
+        },
+        {
+          "src": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae7ff2bd5d7d3e0a45b5651_Icon%20one.svg",
+          "className": "icon-image"
+        },
+        {
+          "src": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae7ff2be86c687666c2a9b5_Icon%20Five.svg",
+          "className": "icon-image"
+        },
+        {
+          "src": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6add9bfe86ce994badcc7fc2_Micor%20Icon.svg",
+          "className": "micro-top-icon"
+        }
+      ]
+    },
+    {
+      "badge": "Episode 4",
+      "duration": "3hr 22min",
+      "title": "Finding Purpose Through Creativity and Passion",
+      "ctaHref": "/episode/finding-purpose-through-creativity-and-passion",
+      "ctaText": "Play Episode",
+      "speaker": "William Henry",
+      "coverSrc": "https://cdn.prod.website-files.com/6af6ea277677c1a2aa85315d/6af6ec8c1ac74c6ac69de170_Four.webp",
+      "listenIcons": [
+        "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae7ff2bd883432b311c18f0_Icon%20Two.svg",
+        "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae7ff2bf56a03d13d55280c_Icon%20Four.svg",
+        "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae7ff2b4c5f5b90312cd5e6_Icon%20Three.svg",
+        "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae7ff2bd5d7d3e0a45b5651_Icon%20one.svg",
+        "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae7ff2be86c687666c2a9b5_Icon%20Five.svg"
+      ],
+      "otherIcons": [
+        {
+          "src": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6add96a7fc1021a5c26eaecf_White%20Icon.svg",
+          "className": "episod-sound-icon"
+        },
+        {
+          "src": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6add96e384aac2f5a36006fe_Arrow%20Icon.svg",
+          "className": ""
+        },
+        {
+          "src": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6add977657ea53ae58ee056d_Watch%20Icon.svg",
+          "className": "watch-icon"
+        },
+        {
+          "src": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6add9b367cf0487f2049d917_Micophone.svg",
+          "className": ""
+        },
+        {
+          "src": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae7ff2bd883432b311c18f0_Icon%20Two.svg",
+          "className": "icon-image"
+        },
+        {
+          "src": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae7ff2bf56a03d13d55280c_Icon%20Four.svg",
+          "className": "icon-image"
+        },
+        {
+          "src": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae7ff2b4c5f5b90312cd5e6_Icon%20Three.svg",
+          "className": "icon-image"
+        },
+        {
+          "src": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae7ff2bd5d7d3e0a45b5651_Icon%20one.svg",
+          "className": "icon-image"
+        },
+        {
+          "src": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae7ff2be86c687666c2a9b5_Icon%20Five.svg",
+          "className": "icon-image"
+        },
+        {
+          "src": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6add9bfe86ce994badcc7fc2_Micor%20Icon.svg",
+          "className": "micro-top-icon"
+        }
+      ]
+    },
+    {
+      "badge": "Episode 5",
+      "duration": "1hr 22min",
+      "title": "The Mindset Behind Meaningful Achievements",
+      "ctaHref": "/episode/the-mindset-behind-meaningful-achievements",
+      "ctaText": "Play Episode",
+      "speaker": "Amelia Rose",
+      "coverSrc": "https://cdn.prod.website-files.com/6af6ea277677c1a2aa85315d/6af6eca9855fd406311f6f78_Five.webp",
+      "listenIcons": [
+        "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae7ff2bd883432b311c18f0_Icon%20Two.svg",
+        "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae7ff2bf56a03d13d55280c_Icon%20Four.svg",
+        "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae7ff2b4c5f5b90312cd5e6_Icon%20Three.svg",
+        "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae7ff2bd5d7d3e0a45b5651_Icon%20one.svg",
+        "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae7ff2be86c687666c2a9b5_Icon%20Five.svg"
+      ],
+      "otherIcons": [
+        {
+          "src": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6add96a7fc1021a5c26eaecf_White%20Icon.svg",
+          "className": "episod-sound-icon"
+        },
+        {
+          "src": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6add96e384aac2f5a36006fe_Arrow%20Icon.svg",
+          "className": ""
+        },
+        {
+          "src": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6add977657ea53ae58ee056d_Watch%20Icon.svg",
+          "className": "watch-icon"
+        },
+        {
+          "src": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6add9b367cf0487f2049d917_Micophone.svg",
+          "className": ""
+        },
+        {
+          "src": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae7ff2bd883432b311c18f0_Icon%20Two.svg",
+          "className": "icon-image"
+        },
+        {
+          "src": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae7ff2bf56a03d13d55280c_Icon%20Four.svg",
+          "className": "icon-image"
+        },
+        {
+          "src": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae7ff2b4c5f5b90312cd5e6_Icon%20Three.svg",
+          "className": "icon-image"
+        },
+        {
+          "src": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae7ff2bd5d7d3e0a45b5651_Icon%20one.svg",
+          "className": "icon-image"
+        },
+        {
+          "src": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae7ff2be86c687666c2a9b5_Icon%20Five.svg",
+          "className": "icon-image"
+        },
+        {
+          "src": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6add9bfe86ce994badcc7fc2_Micor%20Icon.svg",
+          "className": "micro-top-icon"
+        }
+      ]
+    },
+    {
+      "badge": "Episode 1",
+      "duration": "4hr 12min",
+      "title": "The Future of Creativity in a Digital World",
+      "ctaHref": "/episode/the-future-of-creativity-in-a-digital-world",
+      "ctaText": "Play Episode",
+      "speaker": "Edward Clarke",
+      "coverSrc": "https://cdn.prod.website-files.com/6af6ea277677c1a2aa85315d/6af6ebf01ff4560a0b5c22e5_One.webp",
+      "listenIcons": [
+        "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae7ff2bd883432b311c18f0_Icon%20Two.svg",
+        "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae7ff2bf56a03d13d55280c_Icon%20Four.svg",
+        "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae7ff2b4c5f5b90312cd5e6_Icon%20Three.svg",
+        "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae7ff2bd5d7d3e0a45b5651_Icon%20one.svg",
+        "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae7ff2be86c687666c2a9b5_Icon%20Five.svg"
+      ],
+      "otherIcons": [
+        {
+          "src": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6add96a7fc1021a5c26eaecf_White%20Icon.svg",
+          "className": "episod-sound-icon"
+        },
+        {
+          "src": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6add96e384aac2f5a36006fe_Arrow%20Icon.svg",
+          "className": ""
+        },
+        {
+          "src": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6add977657ea53ae58ee056d_Watch%20Icon.svg",
+          "className": "watch-icon"
+        },
+        {
+          "src": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6add9b367cf0487f2049d917_Micophone.svg",
+          "className": ""
+        },
+        {
+          "src": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae7ff2bd883432b311c18f0_Icon%20Two.svg",
+          "className": "icon-image"
+        },
+        {
+          "src": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae7ff2bf56a03d13d55280c_Icon%20Four.svg",
+          "className": "icon-image"
+        },
+        {
+          "src": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae7ff2b4c5f5b90312cd5e6_Icon%20Three.svg",
+          "className": "icon-image"
+        },
+        {
+          "src": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae7ff2bd5d7d3e0a45b5651_Icon%20one.svg",
+          "className": "icon-image"
+        },
+        {
+          "src": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae7ff2be86c687666c2a9b5_Icon%20Five.svg",
+          "className": "icon-image"
+        },
+        {
+          "src": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6add9bfe86ce994badcc7fc2_Micor%20Icon.svg",
+          "className": "micro-top-icon"
+        }
+      ]
+    },
+    {
+      "badge": "Episode 2",
+      "duration": "3hr 12min",
+      "title": "Building Ideas Into Successful Businesses",
+      "ctaHref": "/episode/building-ideas-into-successful-businesses",
+      "ctaText": "Play Episode",
+      "speaker": "Daniel Thomas",
+      "coverSrc": "https://cdn.prod.website-files.com/6af6ea277677c1a2aa85315d/6af6ec41e44fa3d6464faa1b_Image%20Two.webp",
+      "listenIcons": [
+        "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae7ff2bd883432b311c18f0_Icon%20Two.svg",
+        "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae7ff2bf56a03d13d55280c_Icon%20Four.svg",
+        "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae7ff2b4c5f5b90312cd5e6_Icon%20Three.svg",
+        "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae7ff2bd5d7d3e0a45b5651_Icon%20one.svg",
+        "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae7ff2be86c687666c2a9b5_Icon%20Five.svg"
+      ],
+      "otherIcons": [
+        {
+          "src": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6add96a7fc1021a5c26eaecf_White%20Icon.svg",
+          "className": "episod-sound-icon"
+        },
+        {
+          "src": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6add96e384aac2f5a36006fe_Arrow%20Icon.svg",
+          "className": ""
+        },
+        {
+          "src": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6add977657ea53ae58ee056d_Watch%20Icon.svg",
+          "className": "watch-icon"
+        },
+        {
+          "src": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6add9b367cf0487f2049d917_Micophone.svg",
+          "className": ""
+        },
+        {
+          "src": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae7ff2bd883432b311c18f0_Icon%20Two.svg",
+          "className": "icon-image"
+        },
+        {
+          "src": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae7ff2bf56a03d13d55280c_Icon%20Four.svg",
+          "className": "icon-image"
+        },
+        {
+          "src": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae7ff2b4c5f5b90312cd5e6_Icon%20Three.svg",
+          "className": "icon-image"
+        },
+        {
+          "src": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae7ff2bd5d7d3e0a45b5651_Icon%20one.svg",
+          "className": "icon-image"
+        },
+        {
+          "src": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae7ff2be86c687666c2a9b5_Icon%20Five.svg",
+          "className": "icon-image"
+        },
+        {
+          "src": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6add9bfe86ce994badcc7fc2_Micor%20Icon.svg",
+          "className": "micro-top-icon"
+        }
+      ]
+    },
+    {
+      "badge": "Episode 3",
+      "duration": "2hr 22min",
+      "title": "Lessons From Failure, Growth, and Success",
+      "ctaHref": "/episode/lessons-from-failure-growth-and-success",
+      "ctaText": "Play Episode",
+      "speaker": "Lucas Martin",
+      "coverSrc": "https://cdn.prod.website-files.com/6af6ea277677c1a2aa85315d/6af6ec68793de0811192bb0a_Three.webp",
+      "listenIcons": [
+        "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae7ff2bd883432b311c18f0_Icon%20Two.svg",
+        "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae7ff2bf56a03d13d55280c_Icon%20Four.svg",
+        "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae7ff2b4c5f5b90312cd5e6_Icon%20Three.svg",
+        "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae7ff2bd5d7d3e0a45b5651_Icon%20one.svg",
+        "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae7ff2be86c687666c2a9b5_Icon%20Five.svg"
+      ],
+      "otherIcons": [
+        {
+          "src": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6add96a7fc1021a5c26eaecf_White%20Icon.svg",
+          "className": "episod-sound-icon"
+        },
+        {
+          "src": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6add96e384aac2f5a36006fe_Arrow%20Icon.svg",
+          "className": ""
+        },
+        {
+          "src": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6add977657ea53ae58ee056d_Watch%20Icon.svg",
+          "className": "watch-icon"
+        },
+        {
+          "src": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6add9b367cf0487f2049d917_Micophone.svg",
+          "className": ""
+        },
+        {
+          "src": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae7ff2bd883432b311c18f0_Icon%20Two.svg",
+          "className": "icon-image"
+        },
+        {
+          "src": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae7ff2bf56a03d13d55280c_Icon%20Four.svg",
+          "className": "icon-image"
+        },
+        {
+          "src": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae7ff2b4c5f5b90312cd5e6_Icon%20Three.svg",
+          "className": "icon-image"
+        },
+        {
+          "src": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae7ff2bd5d7d3e0a45b5651_Icon%20one.svg",
+          "className": "icon-image"
+        },
+        {
+          "src": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae7ff2be86c687666c2a9b5_Icon%20Five.svg",
+          "className": "icon-image"
+        },
+        {
+          "src": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6add9bfe86ce994badcc7fc2_Micor%20Icon.svg",
+          "className": "micro-top-icon"
+        }
+      ]
+    },
+    {
+      "badge": "Episode 4",
+      "duration": "3hr 22min",
+      "title": "Finding Purpose Through Creativity and Passion",
+      "ctaHref": "/episode/finding-purpose-through-creativity-and-passion",
+      "ctaText": "Play Episode",
+      "speaker": "William Henry",
+      "coverSrc": "https://cdn.prod.website-files.com/6af6ea277677c1a2aa85315d/6af6ec8c1ac74c6ac69de170_Four.webp",
+      "listenIcons": [
+        "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae7ff2bd883432b311c18f0_Icon%20Two.svg",
+        "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae7ff2bf56a03d13d55280c_Icon%20Four.svg",
+        "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae7ff2b4c5f5b90312cd5e6_Icon%20Three.svg",
+        "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae7ff2bd5d7d3e0a45b5651_Icon%20one.svg",
+        "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae7ff2be86c687666c2a9b5_Icon%20Five.svg"
+      ],
+      "otherIcons": [
+        {
+          "src": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6add96a7fc1021a5c26eaecf_White%20Icon.svg",
+          "className": "episod-sound-icon"
+        },
+        {
+          "src": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6add96e384aac2f5a36006fe_Arrow%20Icon.svg",
+          "className": ""
+        },
+        {
+          "src": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6add977657ea53ae58ee056d_Watch%20Icon.svg",
+          "className": "watch-icon"
+        },
+        {
+          "src": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6add9b367cf0487f2049d917_Micophone.svg",
+          "className": ""
+        },
+        {
+          "src": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae7ff2bd883432b311c18f0_Icon%20Two.svg",
+          "className": "icon-image"
+        },
+        {
+          "src": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae7ff2bf56a03d13d55280c_Icon%20Four.svg",
+          "className": "icon-image"
+        },
+        {
+          "src": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae7ff2b4c5f5b90312cd5e6_Icon%20Three.svg",
+          "className": "icon-image"
+        },
+        {
+          "src": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae7ff2bd5d7d3e0a45b5651_Icon%20one.svg",
+          "className": "icon-image"
+        },
+        {
+          "src": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae7ff2be86c687666c2a9b5_Icon%20Five.svg",
+          "className": "icon-image"
+        },
+        {
+          "src": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6add9bfe86ce994badcc7fc2_Micor%20Icon.svg",
+          "className": "micro-top-icon"
+        }
+      ]
+    },
+    {
+      "badge": "Episode 5",
+      "duration": "1hr 22min",
+      "title": "The Mindset Behind Meaningful Achievements",
+      "ctaHref": "/episode/the-mindset-behind-meaningful-achievements",
+      "ctaText": "Play Episode",
+      "speaker": "Amelia Rose",
+      "coverSrc": "https://cdn.prod.website-files.com/6af6ea277677c1a2aa85315d/6af6eca9855fd406311f6f78_Five.webp",
+      "listenIcons": [
+        "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae7ff2bd883432b311c18f0_Icon%20Two.svg",
+        "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae7ff2bf56a03d13d55280c_Icon%20Four.svg",
+        "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae7ff2b4c5f5b90312cd5e6_Icon%20Three.svg",
+        "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae7ff2bd5d7d3e0a45b5651_Icon%20one.svg",
+        "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae7ff2be86c687666c2a9b5_Icon%20Five.svg"
+      ],
+      "otherIcons": [
+        {
+          "src": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6add96a7fc1021a5c26eaecf_White%20Icon.svg",
+          "className": "episod-sound-icon"
+        },
+        {
+          "src": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6add96e384aac2f5a36006fe_Arrow%20Icon.svg",
+          "className": ""
+        },
+        {
+          "src": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6add977657ea53ae58ee056d_Watch%20Icon.svg",
+          "className": "watch-icon"
+        },
+        {
+          "src": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6add9b367cf0487f2049d917_Micophone.svg",
+          "className": ""
+        },
+        {
+          "src": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae7ff2bd883432b311c18f0_Icon%20Two.svg",
+          "className": "icon-image"
+        },
+        {
+          "src": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae7ff2bf56a03d13d55280c_Icon%20Four.svg",
+          "className": "icon-image"
+        },
+        {
+          "src": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae7ff2b4c5f5b90312cd5e6_Icon%20Three.svg",
+          "className": "icon-image"
+        },
+        {
+          "src": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae7ff2bd5d7d3e0a45b5651_Icon%20one.svg",
+          "className": "icon-image"
+        },
+        {
+          "src": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae7ff2be86c687666c2a9b5_Icon%20Five.svg",
+          "className": "icon-image"
+        },
+        {
+          "src": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6add9bfe86ce994badcc7fc2_Micor%20Icon.svg",
+          "className": "micro-top-icon"
+        }
+      ]
+    },
+    {
+      "badge": "Episode 1",
+      "duration": "4hr 12min",
+      "title": "The Future of Creativity in a Digital World",
+      "ctaHref": "/episode/the-future-of-creativity-in-a-digital-world",
+      "ctaText": "Play Episode",
+      "speaker": "Edward Clarke",
+      "coverSrc": "https://cdn.prod.website-files.com/6af6ea277677c1a2aa85315d/6af6ebf01ff4560a0b5c22e5_One.webp",
+      "listenIcons": [
+        "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae7ff2bd883432b311c18f0_Icon%20Two.svg",
+        "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae7ff2bf56a03d13d55280c_Icon%20Four.svg",
+        "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae7ff2b4c5f5b90312cd5e6_Icon%20Three.svg",
+        "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae7ff2bd5d7d3e0a45b5651_Icon%20one.svg",
+        "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae7ff2be86c687666c2a9b5_Icon%20Five.svg"
+      ],
+      "otherIcons": [
+        {
+          "src": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6add96a7fc1021a5c26eaecf_White%20Icon.svg",
+          "className": "episod-sound-icon"
+        },
+        {
+          "src": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6add96e384aac2f5a36006fe_Arrow%20Icon.svg",
+          "className": ""
+        },
+        {
+          "src": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6add977657ea53ae58ee056d_Watch%20Icon.svg",
+          "className": "watch-icon"
+        },
+        {
+          "src": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6add9b367cf0487f2049d917_Micophone.svg",
+          "className": ""
+        },
+        {
+          "src": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae7ff2bd883432b311c18f0_Icon%20Two.svg",
+          "className": "icon-image"
+        },
+        {
+          "src": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae7ff2bf56a03d13d55280c_Icon%20Four.svg",
+          "className": "icon-image"
+        },
+        {
+          "src": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae7ff2b4c5f5b90312cd5e6_Icon%20Three.svg",
+          "className": "icon-image"
+        },
+        {
+          "src": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae7ff2bd5d7d3e0a45b5651_Icon%20one.svg",
+          "className": "icon-image"
+        },
+        {
+          "src": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae7ff2be86c687666c2a9b5_Icon%20Five.svg",
+          "className": "icon-image"
+        },
+        {
+          "src": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6add9bfe86ce994badcc7fc2_Micor%20Icon.svg",
+          "className": "micro-top-icon"
+        }
+      ]
+    },
+    {
+      "badge": "Episode 2",
+      "duration": "3hr 12min",
+      "title": "Building Ideas Into Successful Businesses",
+      "ctaHref": "/episode/building-ideas-into-successful-businesses",
+      "ctaText": "Play Episode",
+      "speaker": "Daniel Thomas",
+      "coverSrc": "https://cdn.prod.website-files.com/6af6ea277677c1a2aa85315d/6af6ec41e44fa3d6464faa1b_Image%20Two.webp",
+      "listenIcons": [
+        "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae7ff2bd883432b311c18f0_Icon%20Two.svg",
+        "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae7ff2bf56a03d13d55280c_Icon%20Four.svg",
+        "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae7ff2b4c5f5b90312cd5e6_Icon%20Three.svg",
+        "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae7ff2bd5d7d3e0a45b5651_Icon%20one.svg",
+        "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae7ff2be86c687666c2a9b5_Icon%20Five.svg"
+      ],
+      "otherIcons": [
+        {
+          "src": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6add96a7fc1021a5c26eaecf_White%20Icon.svg",
+          "className": "episod-sound-icon"
+        },
+        {
+          "src": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6add96e384aac2f5a36006fe_Arrow%20Icon.svg",
+          "className": ""
+        },
+        {
+          "src": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6add977657ea53ae58ee056d_Watch%20Icon.svg",
+          "className": "watch-icon"
+        },
+        {
+          "src": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6add9b367cf0487f2049d917_Micophone.svg",
+          "className": ""
+        },
+        {
+          "src": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae7ff2bd883432b311c18f0_Icon%20Two.svg",
+          "className": "icon-image"
+        },
+        {
+          "src": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae7ff2bf56a03d13d55280c_Icon%20Four.svg",
+          "className": "icon-image"
+        },
+        {
+          "src": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae7ff2b4c5f5b90312cd5e6_Icon%20Three.svg",
+          "className": "icon-image"
+        },
+        {
+          "src": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae7ff2bd5d7d3e0a45b5651_Icon%20one.svg",
+          "className": "icon-image"
+        },
+        {
+          "src": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae7ff2be86c687666c2a9b5_Icon%20Five.svg",
+          "className": "icon-image"
+        },
+        {
+          "src": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6add9bfe86ce994badcc7fc2_Micor%20Icon.svg",
+          "className": "micro-top-icon"
+        }
+      ]
+    },
+    {
+      "badge": "Episode 3",
+      "duration": "2hr 22min",
+      "title": "Lessons From Failure, Growth, and Success",
+      "ctaHref": "/episode/lessons-from-failure-growth-and-success",
+      "ctaText": "Play Episode",
+      "speaker": "Lucas Martin",
+      "coverSrc": "https://cdn.prod.website-files.com/6af6ea277677c1a2aa85315d/6af6ec68793de0811192bb0a_Three.webp",
+      "listenIcons": [
+        "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae7ff2bd883432b311c18f0_Icon%20Two.svg",
+        "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae7ff2bf56a03d13d55280c_Icon%20Four.svg",
+        "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae7ff2b4c5f5b90312cd5e6_Icon%20Three.svg",
+        "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae7ff2bd5d7d3e0a45b5651_Icon%20one.svg",
+        "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae7ff2be86c687666c2a9b5_Icon%20Five.svg"
+      ],
+      "otherIcons": [
+        {
+          "src": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6add96a7fc1021a5c26eaecf_White%20Icon.svg",
+          "className": "episod-sound-icon"
+        },
+        {
+          "src": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6add96e384aac2f5a36006fe_Arrow%20Icon.svg",
+          "className": ""
+        },
+        {
+          "src": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6add977657ea53ae58ee056d_Watch%20Icon.svg",
+          "className": "watch-icon"
+        },
+        {
+          "src": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6add9b367cf0487f2049d917_Micophone.svg",
+          "className": ""
+        },
+        {
+          "src": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae7ff2bd883432b311c18f0_Icon%20Two.svg",
+          "className": "icon-image"
+        },
+        {
+          "src": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae7ff2bf56a03d13d55280c_Icon%20Four.svg",
+          "className": "icon-image"
+        },
+        {
+          "src": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae7ff2b4c5f5b90312cd5e6_Icon%20Three.svg",
+          "className": "icon-image"
+        },
+        {
+          "src": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae7ff2bd5d7d3e0a45b5651_Icon%20one.svg",
+          "className": "icon-image"
+        },
+        {
+          "src": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae7ff2be86c687666c2a9b5_Icon%20Five.svg",
+          "className": "icon-image"
+        },
+        {
+          "src": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6add9bfe86ce994badcc7fc2_Micor%20Icon.svg",
+          "className": "micro-top-icon"
+        }
+      ]
+    },
+    {
+      "badge": "Episode 4",
+      "duration": "3hr 22min",
+      "title": "Finding Purpose Through Creativity and Passion",
+      "ctaHref": "/episode/finding-purpose-through-creativity-and-passion",
+      "ctaText": "Play Episode",
+      "speaker": "William Henry",
+      "coverSrc": "https://cdn.prod.website-files.com/6af6ea277677c1a2aa85315d/6af6ec8c1ac74c6ac69de170_Four.webp",
+      "listenIcons": [
+        "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae7ff2bd883432b311c18f0_Icon%20Two.svg",
+        "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae7ff2bf56a03d13d55280c_Icon%20Four.svg",
+        "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae7ff2b4c5f5b90312cd5e6_Icon%20Three.svg",
+        "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae7ff2bd5d7d3e0a45b5651_Icon%20one.svg",
+        "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae7ff2be86c687666c2a9b5_Icon%20Five.svg"
+      ],
+      "otherIcons": [
+        {
+          "src": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6add96a7fc1021a5c26eaecf_White%20Icon.svg",
+          "className": "episod-sound-icon"
+        },
+        {
+          "src": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6add96e384aac2f5a36006fe_Arrow%20Icon.svg",
+          "className": ""
+        },
+        {
+          "src": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6add977657ea53ae58ee056d_Watch%20Icon.svg",
+          "className": "watch-icon"
+        },
+        {
+          "src": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6add9b367cf0487f2049d917_Micophone.svg",
+          "className": ""
+        },
+        {
+          "src": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae7ff2bd883432b311c18f0_Icon%20Two.svg",
+          "className": "icon-image"
+        },
+        {
+          "src": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae7ff2bf56a03d13d55280c_Icon%20Four.svg",
+          "className": "icon-image"
+        },
+        {
+          "src": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae7ff2b4c5f5b90312cd5e6_Icon%20Three.svg",
+          "className": "icon-image"
+        },
+        {
+          "src": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae7ff2bd5d7d3e0a45b5651_Icon%20one.svg",
+          "className": "icon-image"
+        },
+        {
+          "src": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae7ff2be86c687666c2a9b5_Icon%20Five.svg",
+          "className": "icon-image"
+        },
+        {
+          "src": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6add9bfe86ce994badcc7fc2_Micor%20Icon.svg",
+          "className": "micro-top-icon"
+        }
+      ]
+    },
+    {
+      "badge": "Episode 5",
+      "duration": "1hr 22min",
+      "title": "The Mindset Behind Meaningful Achievements",
+      "ctaHref": "/episode/the-mindset-behind-meaningful-achievements",
+      "ctaText": "Play Episode",
+      "speaker": "Amelia Rose",
+      "coverSrc": "https://cdn.prod.website-files.com/6af6ea277677c1a2aa85315d/6af6eca9855fd406311f6f78_Five.webp",
+      "listenIcons": [
+        "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae7ff2bd883432b311c18f0_Icon%20Two.svg",
+        "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae7ff2bf56a03d13d55280c_Icon%20Four.svg",
+        "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae7ff2b4c5f5b90312cd5e6_Icon%20Three.svg",
+        "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae7ff2bd5d7d3e0a45b5651_Icon%20one.svg",
+        "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae7ff2be86c687666c2a9b5_Icon%20Five.svg"
+      ],
+      "otherIcons": [
+        {
+          "src": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6add96a7fc1021a5c26eaecf_White%20Icon.svg",
+          "className": "episod-sound-icon"
+        },
+        {
+          "src": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6add96e384aac2f5a36006fe_Arrow%20Icon.svg",
+          "className": ""
+        },
+        {
+          "src": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6add977657ea53ae58ee056d_Watch%20Icon.svg",
+          "className": "watch-icon"
+        },
+        {
+          "src": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6add9b367cf0487f2049d917_Micophone.svg",
+          "className": ""
+        },
+        {
+          "src": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae7ff2bd883432b311c18f0_Icon%20Two.svg",
+          "className": "icon-image"
+        },
+        {
+          "src": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae7ff2bf56a03d13d55280c_Icon%20Four.svg",
+          "className": "icon-image"
+        },
+        {
+          "src": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae7ff2b4c5f5b90312cd5e6_Icon%20Three.svg",
+          "className": "icon-image"
+        },
+        {
+          "src": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae7ff2bd5d7d3e0a45b5651_Icon%20one.svg",
+          "className": "icon-image"
+        },
+        {
+          "src": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae7ff2be86c687666c2a9b5_Icon%20Five.svg",
+          "className": "icon-image"
+        },
+        {
+          "src": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6add9bfe86ce994badcc7fc2_Micor%20Icon.svg",
+          "className": "micro-top-icon"
+        }
+      ]
+    }
+  ],
+  "hosts": [
+    {
+      "label": "session topic:Business & Entrepreneurship",
+      "number": ".01",
+      "name": "Alex Morgan",
+      "role": "Host & Founder",
+      "portraitSrc": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6aea94ca6c74c420ea427f05_7b11bcadcdf682c201fea190774855f3_Image%20One.webp",
+      "socials": [
+        {
+          "href": "https://x.com",
+          "svg": "<div class=\"icon-social w-embed\"><svg width=\"13\" height=\"13\" viewBox=\"0 0 13 13\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M1.23853 1.56982L4.95105 6.87547L1.43371 10.9875H2.8153L5.56929 7.7594L7.82766 10.9875H11.4431L7.55993 5.42847L10.8514 1.56982H9.49129L6.94373 4.54556L4.86521 1.56982H1.23853ZM3.24756 2.61624H4.31952L9.43509 9.94113H8.37233L3.24756 2.61624Z\" fill=\"currentcolor\"></path>\n</svg>\n</div>"
+        },
+        {
+          "href": "https://desktop.telegram.org/",
+          "svg": "<div class=\"icon-social w-embed\"><svg width=\"13\" height=\"13\" viewBox=\"0 0 13 13\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<g clip-path=\"url(#clip0_6_5104)\">\n<path d=\"M6.54043 8.37102L4.70921 10.2022L3.66279 6.8014L0.785156 5.75499L11.7725 1.56934L9.67967 10.9871L5.75562 7.32461L7.84845 5.75499\" stroke-width=\"1.02025\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentcolor\"></path>\n</g>\n<defs>\n<clipPath id=\"clip0_6_5104\">\n<rect width=\"12.557\" height=\"12.557\" fill=\"currentcolor\"></rect>\n</clipPath>\n</defs>\n</svg>\n</div>"
+        },
+        {
+          "href": "https://www.instagram.com/",
+          "svg": "<div class=\"icon-social w-embed\"><svg width=\"13\" height=\"13\" viewBox=\"0 0 13 13\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M4.01776 0.784668C2.24441 0.784668 0.787109 2.24002 0.787109 4.01532V8.54136C0.787109 10.3147 2.24246 11.772 4.01776 11.772H8.5438C10.3171 11.772 11.7745 10.3167 11.7745 8.54136V4.01532C11.7745 2.24197 10.3191 0.784668 8.5438 0.784668H4.01776ZM4.01776 1.78352H8.5438C9.7787 1.78352 10.7756 2.78042 10.7756 4.01532V8.54136C10.7756 9.77626 9.7787 10.7732 8.5438 10.7732H4.01776C2.78286 10.7732 1.78596 9.77626 1.78596 8.54136V4.01532C1.78596 2.78042 2.78286 1.78352 4.01776 1.78352ZM9.23051 2.87601C8.97884 2.87601 8.7779 3.07695 8.7779 3.32861C8.7779 3.58028 8.97884 3.78122 9.23051 3.78122C9.48217 3.78122 9.68311 3.58028 9.68311 3.32861C9.68311 3.07695 9.48217 2.87601 9.23051 2.87601ZM6.28078 3.28179C4.63229 3.28179 3.28423 4.62985 3.28423 6.27834C3.28423 7.92683 4.63229 9.27489 6.28078 9.27489C7.92927 9.27489 9.27733 7.92683 9.27733 6.27834C9.27733 4.62985 7.92927 3.28179 6.28078 3.28179ZM6.28078 4.28064C7.39083 4.28064 8.27848 5.16829 8.27848 6.27834C8.27848 7.38839 7.39083 8.27604 6.28078 8.27604C5.17073 8.27604 4.28308 7.38839 4.28308 6.27834C4.28308 5.16829 5.17073 4.28064 6.28078 4.28064Z\" fill=\"currentcolor\"></path>\n</svg>\n</div>"
+        }
+      ]
+    },
+    {
+      "label": "session topic:Technology & Innovation",
+      "number": ".02",
+      "name": "Oliver Wright",
+      "role": "Podcast Host",
+      "portraitSrc": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6aea94c7181bb038bdfda9e9_Image%20Two.webp",
+      "socials": [
+        {
+          "href": "https://x.com",
+          "svg": "<div class=\"icon-social w-embed\"><svg width=\"13\" height=\"13\" viewBox=\"0 0 13 13\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M1.23853 1.56982L4.95105 6.87547L1.43371 10.9875H2.8153L5.56929 7.7594L7.82766 10.9875H11.4431L7.55993 5.42847L10.8514 1.56982H9.49129L6.94373 4.54556L4.86521 1.56982H1.23853ZM3.24756 2.61624H4.31952L9.43509 9.94113H8.37233L3.24756 2.61624Z\" fill=\"currentcolor\"></path>\n</svg>\n</div>"
+        },
+        {
+          "href": "https://desktop.telegram.org/",
+          "svg": "<div class=\"icon-social w-embed\"><svg width=\"13\" height=\"13\" viewBox=\"0 0 13 13\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<g clip-path=\"url(#clip0_6_5104)\">\n<path d=\"M6.54043 8.37102L4.70921 10.2022L3.66279 6.8014L0.785156 5.75499L11.7725 1.56934L9.67967 10.9871L5.75562 7.32461L7.84845 5.75499\" stroke-width=\"1.02025\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentcolor\"></path>\n</g>\n<defs>\n<clipPath id=\"clip0_6_5104\">\n<rect width=\"12.557\" height=\"12.557\" fill=\"currentcolor\"></rect>\n</clipPath>\n</defs>\n</svg>\n</div>"
+        },
+        {
+          "href": "https://www.instagram.com/",
+          "svg": "<div class=\"icon-social w-embed\"><svg width=\"13\" height=\"13\" viewBox=\"0 0 13 13\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M4.01776 0.784668C2.24441 0.784668 0.787109 2.24002 0.787109 4.01532V8.54136C0.787109 10.3147 2.24246 11.772 4.01776 11.772H8.5438C10.3171 11.772 11.7745 10.3167 11.7745 8.54136V4.01532C11.7745 2.24197 10.3191 0.784668 8.5438 0.784668H4.01776ZM4.01776 1.78352H8.5438C9.7787 1.78352 10.7756 2.78042 10.7756 4.01532V8.54136C10.7756 9.77626 9.7787 10.7732 8.5438 10.7732H4.01776C2.78286 10.7732 1.78596 9.77626 1.78596 8.54136V4.01532C1.78596 2.78042 2.78286 1.78352 4.01776 1.78352ZM9.23051 2.87601C8.97884 2.87601 8.7779 3.07695 8.7779 3.32861C8.7779 3.58028 8.97884 3.78122 9.23051 3.78122C9.48217 3.78122 9.68311 3.58028 9.68311 3.32861C9.68311 3.07695 9.48217 2.87601 9.23051 2.87601ZM6.28078 3.28179C4.63229 3.28179 3.28423 4.62985 3.28423 6.27834C3.28423 7.92683 4.63229 9.27489 6.28078 9.27489C7.92927 9.27489 9.27733 7.92683 9.27733 6.27834C9.27733 4.62985 7.92927 3.28179 6.28078 3.28179ZM6.28078 4.28064C7.39083 4.28064 8.27848 5.16829 8.27848 6.27834C8.27848 7.38839 7.39083 8.27604 6.28078 8.27604C5.17073 8.27604 4.28308 7.38839 4.28308 6.27834C4.28308 5.16829 5.17073 4.28064 6.28078 4.28064Z\" fill=\"currentcolor\"></path>\n</svg>\n</div>"
+        }
+      ]
+    },
+    {
+      "label": "session topic:Creativity & Design",
+      "number": ".03",
+      "name": "Lucian Jackson",
+      "role": "Creator & Host",
+      "portraitSrc": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6aea94c3ff3e1acb140b8ed3_Image%20Three.webp",
+      "socials": [
+        {
+          "href": "https://x.com",
+          "svg": "<div class=\"icon-social w-embed\"><svg width=\"13\" height=\"13\" viewBox=\"0 0 13 13\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M1.23853 1.56982L4.95105 6.87547L1.43371 10.9875H2.8153L5.56929 7.7594L7.82766 10.9875H11.4431L7.55993 5.42847L10.8514 1.56982H9.49129L6.94373 4.54556L4.86521 1.56982H1.23853ZM3.24756 2.61624H4.31952L9.43509 9.94113H8.37233L3.24756 2.61624Z\" fill=\"currentcolor\"></path>\n</svg>\n</div>"
+        },
+        {
+          "href": "https://desktop.telegram.org/",
+          "svg": "<div class=\"icon-social w-embed\"><svg width=\"13\" height=\"13\" viewBox=\"0 0 13 13\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<g clip-path=\"url(#clip0_6_5104)\">\n<path d=\"M6.54043 8.37102L4.70921 10.2022L3.66279 6.8014L0.785156 5.75499L11.7725 1.56934L9.67967 10.9871L5.75562 7.32461L7.84845 5.75499\" stroke-width=\"1.02025\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentcolor\"></path>\n</g>\n<defs>\n<clipPath id=\"clip0_6_5104\">\n<rect width=\"12.557\" height=\"12.557\" fill=\"currentcolor\"></rect>\n</clipPath>\n</defs>\n</svg>\n</div>"
+        },
+        {
+          "href": "https://instagram.com",
+          "svg": "<div class=\"icon-social w-embed\"><svg width=\"13\" height=\"13\" viewBox=\"0 0 13 13\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M4.01776 0.784668C2.24441 0.784668 0.787109 2.24002 0.787109 4.01532V8.54136C0.787109 10.3147 2.24246 11.772 4.01776 11.772H8.5438C10.3171 11.772 11.7745 10.3167 11.7745 8.54136V4.01532C11.7745 2.24197 10.3191 0.784668 8.5438 0.784668H4.01776ZM4.01776 1.78352H8.5438C9.7787 1.78352 10.7756 2.78042 10.7756 4.01532V8.54136C10.7756 9.77626 9.7787 10.7732 8.5438 10.7732H4.01776C2.78286 10.7732 1.78596 9.77626 1.78596 8.54136V4.01532C1.78596 2.78042 2.78286 1.78352 4.01776 1.78352ZM9.23051 2.87601C8.97884 2.87601 8.7779 3.07695 8.7779 3.32861C8.7779 3.58028 8.97884 3.78122 9.23051 3.78122C9.48217 3.78122 9.68311 3.58028 9.68311 3.32861C9.68311 3.07695 9.48217 2.87601 9.23051 2.87601ZM6.28078 3.28179C4.63229 3.28179 3.28423 4.62985 3.28423 6.27834C3.28423 7.92683 4.63229 9.27489 6.28078 9.27489C7.92927 9.27489 9.27733 7.92683 9.27733 6.27834C9.27733 4.62985 7.92927 3.28179 6.28078 3.28179ZM6.28078 4.28064C7.39083 4.28064 8.27848 5.16829 8.27848 6.27834C8.27848 7.38839 7.39083 8.27604 6.28078 8.27604C5.17073 8.27604 4.28308 7.38839 4.28308 6.27834C4.28308 5.16829 5.17073 4.28064 6.28078 4.28064Z\" fill=\"currentcolor\"></path>\n</svg>\n</div>"
+        }
+      ]
+    }
+  ],
+  "pricing": [
+    {
+      "name": "Premium",
+      "description": "Perfect for loyal listeners",
+      "price": "$9.00",
+      "period": "/ per Month",
+      "iconSrc": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6aeacc1567ea436a85ae230e_Star%20ICon.svg",
+      "features": [
+        {
+          "label": "Ad-free episodes",
+          "iconSrc": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6aeaca0c24a46ea58e5deffb_Icon%20White.svg"
+        },
+        {
+          "label": "Early access to new episodes",
+          "iconSrc": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6aeaca0c24a46ea58e5deffb_Icon%20White.svg"
+        },
+        {
+          "label": "Exclusive bonus episodes",
+          "iconSrc": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6aeaca0c24a46ea58e5deffb_Icon%20White.svg"
+        },
+        {
+          "label": "Monthly members-only Q&A",
+          "iconSrc": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6aeaca0c24a46ea58e5deffb_Icon%20White.svg"
+        },
+        {
+          "label": "Downloadable episode notes",
+          "iconSrc": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6aeaca0c24a46ea58e5deffb_Icon%20White.svg"
+        },
+        {
+          "label": "Host-read sponsor shoutouts",
+          "iconSrc": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6aeacd3dde1d57b95fea8395_Cross%20Icon.svg"
+        },
+        {
+          "label": "Dedicated sponsored segment",
+          "iconSrc": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6aeacd3dde1d57b95fea8395_Cross%20Icon.svg"
+        }
+      ],
+      "ctaText": "Get Started",
+      "ctaHref": "/contact"
+    },
+    {
+      "name": "Enterprise",
+      "description": "Tailored for brands and sponsors",
+      "price": "$320.00",
+      "period": "/ per Month",
+      "iconSrc": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6aeacc1567ea436a85ae230e_Star%20ICon.svg",
+      "features": [
+        {
+          "label": "Host-read ad in every episode",
+          "iconSrc": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6aeaca0c24a46ea58e5deffb_Icon%20White.svg"
+        },
+        {
+          "label": "Logo placement in show notes",
+          "iconSrc": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6aeaca0c24a46ea58e5deffb_Icon%20White.svg"
+        },
+        {
+          "label": "One dedicated sponsored segment",
+          "iconSrc": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6aeaca0c24a46ea58e5deffb_Icon%20White.svg"
+        },
+        {
+          "label": "Social media shoutouts",
+          "iconSrc": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6aeaca0c24a46ea58e5deffb_Icon%20White.svg"
+        },
+        {
+          "label": "Newsletter feature placement",
+          "iconSrc": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6aeaca0c24a46ea58e5deffb_Icon%20White.svg"
+        },
+        {
+          "label": "Monthly listener performance report",
+          "iconSrc": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6aeaca0c24a46ea58e5deffb_Icon%20White.svg"
+        },
+        {
+          "label": "Priority guest collaboration",
+          "iconSrc": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6aeaca0c24a46ea58e5deffb_Icon%20White.svg"
+        }
+      ],
+      "ctaText": "Get Started",
+      "ctaHref": "/contact"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How can I listen to your podcast episodes?",
+      "answer": "You can stream every episode directly from the Podlux website, or find us on Spotify, Apple Podcasts, Google Podcasts, SoundCloud, and Pocket Casts new episodes drop regularly.",
+      "iconSrc": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6aed23fe643e646ea6ddd578_Arrwo%20Icon%20FAQ.svg"
+    },
+    {
+      "question": "Can I suggest a topic or guest for the show?",
+      "answer": "Absolutely — we love hearing from our listeners. Send your topic or guest suggestions through our contact page or email us directly, and our team will review every submission.",
+      "iconSrc": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6aed23fe643e646ea6ddd578_Arrwo%20Icon%20FAQ.svg"
+    },
+    {
+      "question": "Do you accept sponsorships or brand collaborations?",
+      "answer": "Yes, Podlux partners with brands and businesses for sponsored episodes and collaborations. Reach out via our contact form with your proposal, and our team will get back to you.",
+      "iconSrc": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6aed23fe643e646ea6ddd578_Arrwo%20Icon%20FAQ.svg"
+    },
+    {
+      "question": "How can I become a guest on the podcast?",
+      "answer": "If you have a story, expertise, or insight worth sharing, fill out our guest application form on the Host page. Our team reviews applications and reaches out to schedule a recording.",
+      "iconSrc": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6aed23fe643e646ea6ddd578_Arrwo%20Icon%20FAQ.svg"
+    },
+    {
+      "question": "Where can I access new episode notifications?",
+      "answer": "Subscribe to our newsletter or follow us on YouTube, Instagram, Facebook, TikTok, and X to get notified the moment a new episode goes live.",
+      "iconSrc": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6aed23fe643e646ea6ddd578_Arrwo%20Icon%20FAQ.svg"
+    },
+    {
+      "question": "How can I contact Podlux for more information?",
+      "answer": "You can reach us anytime at info@podlux.com or through the contact form on our website — we typically respond within 1–2 business days.",
+      "iconSrc": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6aed23fe643e646ea6ddd578_Arrwo%20Icon%20FAQ.svg"
+    }
+  ],
+  "blogs": [],
+  "testimonials": [
+    {
+      "portraitSrc": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6af860627ab7472980d10aa1_c7c2a0f4e6acacb2e67e8bff9ef4a2cb_Image%20One.webp",
+      "text": "\"I discovered Podlux during a quiet commute and got hooked instantly. The conversations feel genuine and thoughtful, and every episode leaves me with something new to think about.\"",
+      "name": "James Wilson",
+      "role": "Austin, TX",
+      "starCount": 5
+    },
+    {
+      "portraitSrc": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6aeb4bf54334fe9e041c9a1c_d478111d2a9a3c54f0e95a7d13732bda_Tes%20Image.webp",
+      "text": "Every episode feels like a conversation with a friend who has done the homework. The guests are sharp, the editing is tight, and I always walk away with one idea I can use that same week.",
+      "name": "Marry Lue",
+      "role": "Denver, CO",
+      "starCount": 5
+    },
+    {
+      "portraitSrc": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6af8606bfb2e13f8c6203007_e0086893ea240fd920ccd84b6a136224_Image%20Three.webp",
+      "text": "I found Podlux on a long road trip and binged ten episodes straight. The interviews on creativity and failure completely changed how I approach my own side projects.",
+      "name": "Daniel Brooks",
+      "role": "Seattle, WA",
+      "starCount": 5
+    },
+    {
+      "portraitSrc": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6af86067e60d5ea5c447ee2d_6a5a25414e3b41fcec1bbd5ceef7b6d3_Image%20Two.webp",
+      "text": "Clear audio, honest hosts and zero fluff. It is the only podcast I recommend to my whole team, and the behind-the-scenes episodes are an absolute gem.",
+      "name": "Wade Warren",
+      "role": "Plano, TX",
+      "starCount": 5
+    }
+  ],
+  "featured": [
+    {
+      "index": 0,
+      "label": "01",
+      "title": "Business & Entrepreneurship",
+      "description": "\"They didn’t just say ‘yes’ — they asked the right questions. That kind of engagement set the tone for everything that followed. We’ve grown smarter and stronger with them at the table.\"",
+      "mainImageSrc": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae81368e1b0ba8cd7cba223_Featured%20Image.webp",
+      "supportImageSrc": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae81789f56a03d13d5a93e0_Feature%20Box%20Image.webp"
+    },
+    {
+      "index": 1,
+      "label": "02",
+      "title": "Creativity & Design",
+      "description": "\"They brought more than approval to the table. Their thoughtful questions challenged our thinking and helped shape a stronger direction. Together, we’ve learned, evolved, and achieved more.\"",
+      "mainImageSrc": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6af00e26b184b2f5a68beb1c_Image%20Left%20Two.webp",
+      "supportImageSrc": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6af00cc9afd1b8985f17d659_Image%20Two.webp"
+    },
+    {
+      "index": 2,
+      "label": "03",
+      "title": "Leadership & Career",
+      "description": "\"From day one, they showed genuine curiosity and a willingness to collaborate. Their insights pushed us forward, strengthened our decisions, and made every step of the journey more meaningful.\"",
+      "mainImageSrc": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6af00e2cf1f7f9c3e5b0ebee_Image%20Left%20Three.webp",
+      "supportImageSrc": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6af00cc95db187a49dfa2a13_Image%20Three.webp"
+    }
+  ],
+  "richHtml": {
+    "episodeDetail": null,
+    "blogDetail": null,
+    "instructions": null,
+    "licenses": null,
+    "changelog": null,
+    "styleGuide": null,
+    "aboutHero": null,
+    "aboutInfo": null,
+    "aboutFeather": null,
+    "aboutJourney": null,
+    "contact": null,
+    "homeHero": "<div class=\"container\"><div class=\"home-hero-layout\"><div class=\"home-hero-top\" style=\"translate: none; rotate: none; scale: none; transform: translate3d(0px, 0px, 0px); opacity: 1;\"><div class=\"home-info-box\"><h1 class=\"hero-title\">PODCast</h1></div><div class=\"wave-item-list\"><div class=\"wave-item-wrap\" style=\"translate: none; rotate: none; scale: none; transform: translate3d(-49.6467%, 0px, 0px);\"><img src=\"https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ad6cca4cd66b38f4a6bf686_Wave%20Icon.svg\" loading=\"eager\" width=\"800\" height=\"182\" alt=\"A horizontal graphic of stylized vertical bars of varying heights forming a wave pattern, resembling an audio waveform.\" class=\"wave-item\"><img src=\"https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ad6cca4cd66b38f4a6bf686_Wave%20Icon.svg\" loading=\"eager\" width=\"800\" height=\"182\" alt=\"A horizontal graphic of stylized vertical bars of varying heights forming a wave pattern, resembling an audio waveform.\" class=\"wave-item\"><img src=\"https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ad6cca4cd66b38f4a6bf686_Wave%20Icon.svg\" loading=\"eager\" width=\"800\" height=\"182\" alt=\"A horizontal graphic of stylized vertical bars of varying heights forming a wave pattern, resembling an audio waveform.\" class=\"wave-item\"><img src=\"https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ad6cca4cd66b38f4a6bf686_Wave%20Icon.svg\" loading=\"eager\" width=\"800\" height=\"182\" alt=\"A horizontal graphic of stylized vertical bars of varying heights forming a wave pattern, resembling an audio waveform.\" class=\"wave-item\"><img src=\"https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ad6cca4cd66b38f4a6bf686_Wave%20Icon.svg\" loading=\"eager\" width=\"800\" height=\"182\" alt=\"A horizontal graphic of stylized vertical bars of varying heights forming a wave pattern, resembling an audio waveform.\" class=\"wave-item\"><img src=\"https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ad6cca4cd66b38f4a6bf686_Wave%20Icon.svg\" loading=\"eager\" width=\"800\" height=\"182\" alt=\"A horizontal graphic of stylized vertical bars of varying heights forming a wave pattern, resembling an audio waveform.\" class=\"wave-item\"><img src=\"https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ad6cca4cd66b38f4a6bf686_Wave%20Icon.svg\" loading=\"eager\" width=\"800\" height=\"182\" alt=\"A horizontal graphic of stylized vertical bars of varying heights forming a wave pattern, resembling an audio waveform.\" class=\"wave-item\"></div></div></div><div class=\"home-bottom-info-wrap\" style=\"translate: none; rotate: none; scale: none; transform: translate3d(0px, 0%, 0px); opacity: 1;\"><div class=\"home-bottom-info-left\"><div class=\"home-left-info\">Your Everyday Podcast Broadcast</div><div class=\"button-box-left\"><a data-wf--primary-button--variant=\"v2\" data-wf-component-id=\"39df92c6-739c-ab59-4bf4-9a303f3b0712\" data-wf-variant-state=\"67262aff-0a2c-6faa-1887-eb434bd7fcf6\" href=\"/contact\" class=\"primary-button-wrap w-variant-67262aff-0a2c-6faa-1887-eb434bd7fcf6 w-inline-block\"><div class=\"primary-button-link w-variant-67262aff-0a2c-6faa-1887-eb434bd7fcf6\" style=\"color: black;\">Get in touch</div><div class=\"button-overlay\" style=\"height: 0%;\"></div></a></div></div><div class=\"home-bottom-info-right\"><div class=\"home-social-list-box\"><div class=\"star-title-box\"><img src=\"https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ad6c9f8cd66b38f4a6b37dd_Icon.svg\" loading=\"eager\" width=\"14\" height=\"14\" alt=\"Star Icon\" class=\"star-icon\"><div class=\"social-info-title\">Follow Us</div></div><div class=\"social-box\"><a href=\"https://youtube.com\" target=\"_blank\" class=\"social-icon-box top w-inline-block\"><div class=\"social-text\" style=\"color: white;\">YouTube</div><div class=\"social-icon-wrap\"><div class=\"social-icon one w-embed\" style=\"translate: none; rotate: none; scale: none; transform: translate(0px, 0%);\"><svg width=\"15\" height=\"15\" viewBox=\"0 0 15 15\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M11.875 8.4375L9.6875 10.625L7.5 8.4375\" stroke-width=\"1.25\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentcolor\"></path>\n<path d=\"M9.6875 10.625V6.875C9.6875 5.49429 8.56819 4.375 7.1875 4.375H2.8125\" stroke-width=\"1.25\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentcolor\"></path>\n</svg></div><div class=\"social-icon two w-embed\" style=\"translate: none; rotate: none; scale: none; transform: translate(0px, 0%);\"><svg width=\"15\" height=\"15\" viewBox=\"0 0 15 15\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M11.875 8.4375L9.6875 10.625L7.5 8.4375\" stroke-width=\"1.25\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentcolor\"></path>\n<path d=\"M9.6875 10.625V6.875C9.6875 5.49429 8.56819 4.375 7.1875 4.375H2.8125\" stroke-width=\"1.25\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentcolor\"></path>\n</svg></div></div></a><a href=\"https://facebook.com\" target=\"_blank\" class=\"social-icon-box w-inline-block\"><div class=\"social-text\" style=\"color: white;\">Facebook</div><div class=\"social-icon-wrap\"><div class=\"social-icon one w-embed\" style=\"translate: none; rotate: none; scale: none; transform: translate(0px, 0%);\"><svg width=\"15\" height=\"15\" viewBox=\"0 0 15 15\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M11.875 8.4375L9.6875 10.625L7.5 8.4375\" stroke-width=\"1.25\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentcolor\"></path>\n<path d=\"M9.6875 10.625V6.875C9.6875 5.49429 8.56819 4.375 7.1875 4.375H2.8125\" stroke-width=\"1.25\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentcolor\"></path>\n</svg></div><div class=\"social-icon two w-embed\" style=\"translate: none; rotate: none; scale: none; transform: translate(0px, 0%);\"><svg width=\"15\" height=\"15\" viewBox=\"0 0 15 15\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M11.875 8.4375L9.6875 10.625L7.5 8.4375\" stroke-width=\"1.25\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentcolor\"></path>\n<path d=\"M9.6875 10.625V6.875C9.6875 5.49429 8.56819 4.375 7.1875 4.375H2.8125\" stroke-width=\"1.25\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentcolor\"></path>\n</svg></div></div></a><a href=\"https://instagram.com\" target=\"_blank\" class=\"social-icon-box w-inline-block\"><div class=\"social-text\" style=\"color: white;\">Instagram</div><div class=\"social-icon-wrap\"><div class=\"social-icon one w-embed\" style=\"translate: none; rotate: none; scale: none; transform: translate(0px, 0%);\"><svg width=\"15\" height=\"15\" viewBox=\"0 0 15 15\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M11.875 8.4375L9.6875 10.625L7.5 8.4375\" stroke-width=\"1.25\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentcolor\"></path>\n<path d=\"M9.6875 10.625V6.875C9.6875 5.49429 8.56819 4.375 7.1875 4.375H2.8125\" stroke-width=\"1.25\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentcolor\"></path>\n</svg></div><div class=\"social-icon two w-embed\" style=\"translate: none; rotate: none; scale: none; transform: translate(0px, 0%);\"><svg width=\"15\" height=\"15\" viewBox=\"0 0 15 15\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M11.875 8.4375L9.6875 10.625L7.5 8.4375\" stroke-width=\"1.25\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentcolor\"></path>\n<path d=\"M9.6875 10.625V6.875C9.6875 5.49429 8.56819 4.375 7.1875 4.375H2.8125\" stroke-width=\"1.25\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentcolor\"></path>\n</svg></div></div></a><a href=\"https://tiktok.com\" target=\"_blank\" class=\"social-icon-box w-inline-block\"><div class=\"social-text\" style=\"color: white;\">TikTok</div><div class=\"social-icon-wrap\"><div class=\"social-icon one w-embed\" style=\"translate: none; rotate: none; scale: none; transform: translate(0px, 0%);\"><svg width=\"15\" height=\"15\" viewBox=\"0 0 15 15\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M11.875 8.4375L9.6875 10.625L7.5 8.4375\" stroke-width=\"1.25\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentcolor\"></path>\n<path d=\"M9.6875 10.625V6.875C9.6875 5.49429 8.56819 4.375 7.1875 4.375H2.8125\" stroke-width=\"1.25\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentcolor\"></path>\n</svg></div><div class=\"social-icon two w-embed\" style=\"translate: none; rotate: none; scale: none; transform: translate(0px, 0%);\"><svg width=\"15\" height=\"15\" viewBox=\"0 0 15 15\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M11.875 8.4375L9.6875 10.625L7.5 8.4375\" stroke-width=\"1.25\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentcolor\"></path>\n<path d=\"M9.6875 10.625V6.875C9.6875 5.49429 8.56819 4.375 7.1875 4.375H2.8125\" stroke-width=\"1.25\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentcolor\"></path>\n</svg></div></div></a><a href=\"https://x.com\" target=\"_blank\" class=\"social-icon-box w-inline-block\"><div class=\"social-text\" style=\"color: white;\">Twitter</div><div class=\"social-icon-wrap\"><div class=\"social-icon one w-embed\" style=\"translate: none; rotate: none; scale: none; transform: translate(0px, 0%);\"><svg width=\"15\" height=\"15\" viewBox=\"0 0 15 15\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M11.875 8.4375L9.6875 10.625L7.5 8.4375\" stroke-width=\"1.25\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentcolor\"></path>\n<path d=\"M9.6875 10.625V6.875C9.6875 5.49429 8.56819 4.375 7.1875 4.375H2.8125\" stroke-width=\"1.25\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentcolor\"></path>\n</svg></div><div class=\"social-icon two w-embed\" style=\"translate: none; rotate: none; scale: none; transform: translate(0px, 0%);\"><svg width=\"15\" height=\"15\" viewBox=\"0 0 15 15\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M11.875 8.4375L9.6875 10.625L7.5 8.4375\" stroke-width=\"1.25\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentcolor\"></path>\n<path d=\"M9.6875 10.625V6.875C9.6875 5.49429 8.56819 4.375 7.1875 4.375H2.8125\" stroke-width=\"1.25\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"currentcolor\"></path>\n</svg></div></div></a></div></div></div></div><img src=\"https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ad6cf0266a4025030c7863a_Round%20Box.webp\" loading=\"eager\" width=\"601\" height=\"601\" alt=\"Purple wavy circular line forming a decorative round border.\" srcset=\"https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ad6cf0266a4025030c7863a_Round%20Box-p-500.png 500w, https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ad6cf0266a4025030c7863a_Round%20Box.webp 601w\" sizes=\"(max-width: 601px) 100vw, 601px\" class=\"round-image\" style=\"translate: none; rotate: none; scale: none; transform: translate3d(0px, 0%, 0px) rotate(-134.046deg); opacity: 1;\"><img src=\"https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ad6cf6a13e26881c04f9d70_Micor.webp\" loading=\"eager\" width=\"918\" height=\"918\" alt=\"Vintage-style black microphone with silver accents on a stand.\" srcset=\"https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ad6cf6a13e26881c04f9d70_Micor-p-500.webp 500w, https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ad6cf6a13e26881c04f9d70_Micor-p-800.webp 800w, https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ad6cf6a13e26881c04f9d70_Micor.webp 918w\" sizes=\"(max-width: 918px) 100vw, 918px\" class=\"micro-box\" style=\"translate: none; rotate: none; scale: none; transform: translate3d(0px, 0%, 0px); opacity: 1;\"><img src=\"https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6aed295d16ce867181b8fb6e_Music%20Icon.svg\" loading=\"eager\" width=\"49\" height=\"87\" alt=\"Purple musical eighth note icon.\" class=\"music-one\" style=\"translate: none; rotate: none; scale: none; transform: translate3d(196px, 0%, 0px); opacity: 1;\"><img src=\"https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6aed295a04aa34248fa31580_Music%20Icon%20Two.svg\" loading=\"eager\" width=\"92\" height=\"66\" alt=\"Orange musical note icon with two connected eighth notes.\" class=\"music-two\" style=\"translate: none; rotate: none; scale: none; transform: translate3d(-322px, 0%, 0px); opacity: 1;\"></div></div>",
+    "homeAbout": "<div class=\"container\"><div class=\"about-layout\"><div class=\"about-info-box\"><div class=\"about-label-box\"><img src=\"https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ad99ddc9291300ea51b384a_Label%20Icon.svg\" loading=\"eager\" width=\"14\" height=\"14\" alt=\"A black diamond shape with curved sides and a gradient from dark in the center to lighter gray at the edges.\" class=\"about-label-icon\"><div class=\"label-text\">About us</div></div><div class=\"label-info-text\" aria-label=\"Discover the Inspiring Story Behind Our Podcast and the Passion That Drives Every Conversation We Share With Listeners Around the World.\"><span class=\"gsap_split_word gsap_split_word1\" aria-hidden=\"true\" style=\"position: relative; display: inline-block;\"><span class=\"gsap_split_letter-mask gsap_split_letter1-mask\" aria-hidden=\"true\" style=\"overflow: clip; position: relative; display: inline-block;\"><span class=\"gsap_split_letter gsap_split_letter1\" aria-hidden=\"true\" style=\"position: relative; display: inline-block; opacity: 0; translate: none; rotate: none; scale: none; transform: translate3d(0px, 0px, 0px);\">D</span></span><span class=\"gsap_split_letter-mask gsap_split_letter2-mask\" aria-hidden=\"true\" style=\"overflow: clip; position: relative; display: inline-block;\"><span class=\"gsap_split_letter gsap_split_letter2\" aria-hidden=\"true\" style=\"position: relative; display: inline-block; opacity: 0; translate: none; rotate: none; scale: none; transform: translate3d(0px, 0px, 0px);\">i</span></span><span class=\"gsap_split_letter-mask gsap_split_letter3-mask\" aria-hidden=\"true\" style=\"overflow: clip; position: relative; display: inline-block;\"><span class=\"gsap_split_letter gsap_split_letter3\" aria-hidden=\"true\" style=\"position: relative; display: inline-block; opacity: 0; translate: none; rotate: none; scale: none; transform: translate3d(0px, 0px, 0px);\">s</span></span><span class=\"gsap_split_letter-mask gsap_split_letter4-mask\" aria-hidden=\"true\" style=\"overflow: clip; position: relative; display: inline-block;\"><span class=\"gsap_split_letter gsap_split_letter4\" aria-hidden=\"true\" style=\"position: relative; display: inline-block; opacity: 0; translate: none; rotate: none; scale: none; transform: translate3d(0px, 0px, 0px);\">c</span></span><span class=\"gsap_split_letter-mask gsap_split_letter5-mask\" aria-hidden=\"true\" style=\"overflow: clip; position: relative; display: inline-block;\"><span class=\"gsap_split_letter gsap_split_letter5\" aria-hidden=\"true\" style=\"position: relative; display: inline-block; opacity: 0; translate: none; rotate: none; scale: none; transform: translate3d(0px, 0px, 0px);\">o</span></span><span class=\"gsap_split_letter-mask gsap_split_letter6-mask\" aria-hidden=\"true\" style=\"overflow: clip; position: relative; display: inline-block;\"><span class=\"gsap_split_letter gsap_split_letter6\" aria-hidden=\"true\" style=\"position: relative; display: inline-block; opacity: 0; translate: none; rotate: none; scale: none; transform: translate3d(0px, 0px, 0px);\">v</span></span><span class=\"gsap_split_letter-mask gsap_split_letter7-mask\" aria-hidden=\"true\" style=\"overflow: clip; position: relative; display: inline-block;\"><span class=\"gsap_split_letter gsap_split_letter7\" aria-hidden=\"true\" style=\"position: relative; display: inline-block; opacity: 0; translate: none; rotate: none; scale: none; transform: translate3d(0px, 0px, 0px);\">e</span></span><span class=\"gsap_split_letter-mask gsap_split_letter8-mask\" aria-hidden=\"true\" style=\"overflow: clip; position: relative; display: inline-block;\"><span class=\"gsap_split_letter gsap_split_letter8\" aria-hidden=\"true\" style=\"position: relative; display: inline-block; opacity: 0; translate: none; rotate: none; scale: none; transform: translate3d(0px, 0px, 0px);\">r</span></span></span> <span class=\"gsap_split_word gsap_split_word2\" aria-hidden=\"true\" style=\"position: relative; display: inline-block;\"><span class=\"gsap_split_letter-mask gsap_split_letter9-mask\" aria-hidden=\"true\" style=\"overflow: clip; position: relative; display: inline-block;\"><span class=\"gsap_split_letter gsap_split_letter9\" aria-hidden=\"true\" style=\"position: relative; display: inline-block; opacity: 0; translate: none; rotate: none; scale: none; transform: translate3d(0px, 0px, 0px);\">t</span></span><span class=\"gsap_split_letter-mask gsap_split_letter10-mask\" aria-hidden=\"true\" style=\"overflow: clip; position: relative; display: inline-block;\"><span class=\"gsap_split_letter gsap_split_letter10\" aria-hidden=\"true\" style=\"position: relative; display: inline-block; opacity: 0; translate: none; rotate: none; scale: none; transform: translate3d(0px, 0px, 0px);\">h</span></span><span class=\"gsap_split_letter-mask gsap_split_letter11-mask\" aria-hidden=\"true\" style=\"overflow: clip; position: relative; display: inline-block;\"><span class=\"gsap_split_letter gsap_split_letter11\" aria-hidden=\"true\" style=\"position: relative; display: inline-block; opacity: 0; translate: none; rotate: none; scale: none; transform: translate3d(0px, 0px, 0px);\">e</span></span></span> <span class=\"gsap_split_word gsap_split_word3\" aria-hidden=\"true\" style=\"position: relative; display: inline-block;\"><span class=\"gsap_split_letter-mask gsap_split_letter12-mask\" aria-hidden=\"true\" style=\"overflow: clip; position: relative; display: inline-block;\"><span class=\"gsap_split_letter gsap_split_letter12\" aria-hidden=\"true\" style=\"position: relative; display: inline-block; opacity: 0; translate: none; rotate: none; scale: none; transform: translate3d(0px, 0px, 0px);\">I</span></span><span class=\"gsap_split_letter-mask gsap_split_letter13-mask\" aria-hidden=\"true\" style=\"overflow: clip; position: relative; display: inline-block;\"><span class=\"gsap_split_letter gsap_split_letter13\" aria-hidden=\"true\" style=\"position: relative; display: inline-block; opacity: 0; translate: none; rotate: none; scale: none; transform: translate3d(0px, 0px, 0px);\">n</span></span><span class=\"gsap_split_letter-mask gsap_split_letter14-mask\" aria-hidden=\"true\" style=\"overflow: clip; position: relative; display: inline-block;\"><span class=\"gsap_split_letter gsap_split_letter14\" aria-hidden=\"true\" style=\"position: relative; display: inline-block; opacity: 0; translate: none; rotate: none; scale: none; transform: translate3d(0px, 0px, 0px);\">s</span></span><span class=\"gsap_split_letter-mask gsap_split_letter15-mask\" aria-hidden=\"true\" style=\"overflow: clip; position: relative; display: inline-block;\"><span class=\"gsap_split_letter gsap_split_letter15\" aria-hidden=\"true\" style=\"position: relative; display: inline-block; opacity: 0; translate: none; rotate: none; scale: none; transform: translate3d(0px, 0px, 0px);\">p</span></span><span class=\"gsap_split_letter-mask gsap_split_letter16-mask\" aria-hidden=\"true\" style=\"overflow: clip; position: relative; display: inline-block;\"><span class=\"gsap_split_letter gsap_split_letter16\" aria-hidden=\"true\" style=\"position: relative; display: inline-block; opacity: 0; translate: none; rotate: none; scale: none; transform: translate3d(0px, 0px, 0px);\">i</span></span><span class=\"gsap_split_letter-mask gsap_split_letter17-mask\" aria-hidden=\"true\" style=\"overflow: clip; position: relative; display: inline-block;\"><span class=\"gsap_split_letter gsap_split_letter17\" aria-hidden=\"true\" style=\"position: relative; display: inline-block; opacity: 0; translate: none; rotate: none; scale: none; transform: translate3d(0px, 0px, 0px);\">r</span></span><span class=\"gsap_split_letter-mask gsap_split_letter18-mask\" aria-hidden=\"true\" style=\"overflow: clip; position: relative; display: inline-block;\"><span class=\"gsap_split_letter gsap_split_letter18\" aria-hidden=\"true\" style=\"position: relative; display: inline-block; opacity: 0; translate: none; rotate: none; scale: none; transform: translate3d(0px, 0px, 0px);\">i</span></span><span class=\"gsap_split_letter-mask gsap_split_letter19-mask\" aria-hidden=\"true\" style=\"overflow: clip; position: relative; display: inline-block;\"><span class=\"gsap_split_letter gsap_split_letter19\" aria-hidden=\"true\" style=\"position: relative; display: inline-block; opacity: 0; translate: none; rotate: none; scale: none; transform: translate3d(0px, 0px, 0px);\">n</span></span><span class=\"gsap_split_letter-mask gsap_split_letter20-mask\" aria-hidden=\"true\" style=\"overflow: clip; position: relative; display: inline-block;\"><span class=\"gsap_split_letter gsap_split_letter20\" aria-hidden=\"true\" style=\"position: relative; display: inline-block; opacity: 0; translate: none; rotate: none; scale: none; transform: translate3d(0px, 0px, 0px);\">g</span></span></span> <span class=\"gsap_split_word gsap_split_word4\" aria-hidden=\"true\" style=\"position: relative; display: inline-block;\"><span class=\"gsap_split_letter-mask gsap_split_letter21-mask\" aria-hidden=\"true\" style=\"overflow: clip; position: relative; display: inline-block;\"><span class=\"gsap_split_letter gsap_split_letter21\" aria-hidden=\"true\" style=\"position: relative; display: inline-block; opacity: 0; translate: none; rotate: none; scale: none; transform: translate3d(0px, 0px, 0px);\">S</span></span><span class=\"gsap_split_letter-mask gsap_split_letter22-mask\" aria-hidden=\"true\" style=\"overflow: clip; position: relative; display: inline-block;\"><span class=\"gsap_split_letter gsap_split_letter22\" aria-hidden=\"true\" style=\"position: relative; display: inline-block; opacity: 0; translate: none; rotate: none; scale: none; transform: translate3d(0px, 0px, 0px);\">t</span></span><span class=\"gsap_split_letter-mask gsap_split_letter23-mask\" aria-hidden=\"true\" style=\"overflow: clip; position: relative; display: inline-block;\"><span class=\"gsap_split_letter gsap_split_letter23\" aria-hidden=\"true\" style=\"position: relative; display: inline-block; opacity: 0; translate: none; rotate: none; scale: none; transform: translate3d(0px, 0px, 0px);\">o</span></span><span class=\"gsap_split_letter-mask gsap_split_letter24-mask\" aria-hidden=\"true\" style=\"overflow: clip; position: relative; display: inline-block;\"><span class=\"gsap_split_letter gsap_split_letter24\" aria-hidden=\"true\" style=\"position: relative; display: inline-block; opacity: 0; translate: none; rotate: none; scale: none; transform: translate3d(0px, 0px, 0px);\">r</span></span><span class=\"gsap_split_letter-mask gsap_split_letter25-mask\" aria-hidden=\"true\" style=\"overflow: clip; position: relative; display: inline-block;\"><span class=\"gsap_split_letter gsap_split_letter25\" aria-hidden=\"true\" style=\"position: relative; display: inline-block; opacity: 0; translate: none; rotate: none; scale: none; transform: translate3d(0px, 0px, 0px);\">y</span></span></span> <span class=\"gsap_split_word gsap_split_word5\" aria-hidden=\"true\" style=\"position: relative; display: inline-block;\"><span class=\"gsap_split_letter-mask gsap_split_letter26-mask\" aria-hidden=\"true\" style=\"overflow: clip; position: relative; display: inline-block;\"><span class=\"gsap_split_letter gsap_split_letter26\" aria-hidden=\"true\" style=\"position: relative; display: inline-block; opacity: 0; translate: none; rotate: none; scale: none; transform: translate3d(0px, 0px, 0px);\">B</span></span><span class=\"gsap_split_letter-mask gsap_split_letter27-mask\" aria-hidden=\"true\" style=\"overflow: clip; position: relative; display: inline-block;\"><span class=\"gsap_split_letter gsap_split_letter27\" aria-hidden=\"true\" style=\"position: relative; display: inline-block; opacity: 0; translate: none; rotate: none; scale: none; transform: translate3d(0px, 0px, 0px);\">e</span></span><span class=\"gsap_split_letter-mask gsap_split_letter28-mask\" aria-hidden=\"true\" style=\"overflow: clip; position: relative; display: inline-block;\"><span class=\"gsap_split_letter gsap_split_letter28\" aria-hidden=\"true\" style=\"position: relative; display: inline-block; opacity: 0; translate: none; rotate: none; scale: none; transform: translate3d(0px, 0px, 0px);\">h</span></span><span class=\"gsap_split_letter-mask gsap_split_letter29-mask\" aria-hidden=\"true\" style=\"overflow: clip; position: relative; display: inline-block;\"><span class=\"gsap_split_letter gsap_split_letter29\" aria-hidden=\"true\" style=\"position: relative; display: inline-block; opacity: 0; translate: none; rotate: none; scale: none; transform: translate3d(0px, 0px, 0px);\">i</span></span><span class=\"gsap_split_letter-mask gsap_split_letter30-mask\" aria-hidden=\"true\" style=\"overflow: clip; position: relative; display: inline-block;\"><span class=\"gsap_split_letter gsap_split_letter30\" aria-hidden=\"true\" style=\"position: relative; display: inline-block; opacity: 0; translate: none; rotate: none; scale: none; transform: translate3d(0px, 0px, 0px);\">n</span></span><span class=\"gsap_split_letter-mask gsap_split_letter31-mask\" aria-hidden=\"true\" style=\"overflow: clip; position: relative; display: inline-block;\"><span class=\"gsap_split_letter gsap_split_letter31\" aria-hidden=\"true\" style=\"position: relative; display: inline-block; opacity: 0; translate: none; rotate: none; scale: none; transform: translate3d(0px, 0px, 0px);\">d</span></span></span> <span class=\"gsap_split_word gsap_split_word6\" aria-hidden=\"true\" style=\"position: relative; display: inline-block;\"><span class=\"gsap_split_letter-mask gsap_split_letter32-mask\" aria-hidden=\"true\" style=\"overflow: clip; position: relative; display: inline-block;\"><span class=\"gsap_split_letter gsap_split_letter32\" aria-hidden=\"true\" style=\"position: relative; display: inline-block; opacity: 0; translate: none; rotate: none; scale: none; transform: translate3d(0px, 0px, 0px);\">O</span></span><span class=\"gsap_split_letter-mask gsap_split_letter33-mask\" aria-hidden=\"true\" style=\"overflow: clip; position: relative; display: inline-block;\"><span class=\"gsap_split_letter gsap_split_letter33\" aria-hidden=\"true\" style=\"position: relative; display: inline-block; opacity: 0; translate: none; rotate: none; scale: none; transform: translate3d(0px, 0px, 0px);\">u</span></span><span class=\"gsap_split_letter-mask gsap_split_letter34-mask\" aria-hidden=\"true\" style=\"overflow: clip; position: relative; display: inline-block;\"><span class=\"gsap_split_letter gsap_split_letter34\" aria-hidden=\"true\" style=\"position: relative; display: inline-block; opacity: 0; translate: none; rotate: none; scale: none; transform: translate3d(0px, 0px, 0px);\">r</span></span></span> <span class=\"gsap_split_word gsap_split_word7\" aria-hidden=\"true\" style=\"position: relative; display: inline-block;\"><span class=\"gsap_split_letter-mask gsap_split_letter35-mask\" aria-hidden=\"true\" style=\"overflow: clip; position: relative; display: inline-block;\"><span class=\"gsap_split_letter gsap_split_letter35\" aria-hidden=\"true\" style=\"position: relative; display: inline-block; opacity: 0; translate: none; rotate: none; scale: none; transform: translate3d(0px, 0px, 0px);\">P</span></span><span class=\"gsap_split_letter-mask gsap_split_letter36-mask\" aria-hidden=\"true\" style=\"overflow: clip; position: relative; display: inline-block;\"><span class=\"gsap_split_letter gsap_split_letter36\" aria-hidden=\"true\" style=\"position: relative; display: inline-block; opacity: 0; translate: none; rotate: none; scale: none; transform: translate3d(0px, 0px, 0px);\">o</span></span><span class=\"gsap_split_letter-mask gsap_split_letter37-mask\" aria-hidden=\"true\" style=\"overflow: clip; position: relative; display: inline-block;\"><span class=\"gsap_split_letter gsap_split_letter37\" aria-hidden=\"true\" style=\"position: relative; display: inline-block; opacity: 0; translate: none; rotate: none; scale: none; transform: translate3d(0px, 0px, 0px);\">d</span></span><span class=\"gsap_split_letter-mask gsap_split_letter38-mask\" aria-hidden=\"true\" style=\"overflow: clip; position: relative; display: inline-block;\"><span class=\"gsap_split_letter gsap_split_letter38\" aria-hidden=\"true\" style=\"position: relative; display: inline-block; opacity: 0; translate: none; rotate: none; scale: none; transform: translate3d(0px, 0px, 0px);\">c</span></span><span class=\"gsap_split_letter-mask gsap_split_letter39-mask\" aria-hidden=\"true\" style=\"overflow: clip; position: relative; display: inline-block;\"><span class=\"gsap_split_letter gsap_split_letter39\" aria-hidden=\"true\" style=\"position: relative; display: inline-block; opacity: 0; translate: none; rotate: none; scale: none; transform: translate3d(0px, 0px, 0px);\">a</span></span><span class=\"gsap_split_letter-mask gsap_split_letter40-mask\" aria-hidden=\"true\" style=\"overflow: clip; position: relative; display: inline-block;\"><span class=\"gsap_split_letter gsap_split_letter40\" aria-hidden=\"true\" style=\"position: relative; display: inline-block; opacity: 0; translate: none; rotate: none; scale: none; transform: translate3d(0px, 0px, 0px);\">s</span></span><span class=\"gsap_split_letter-mask gsap_split_letter41-mask\" aria-hidden=\"true\" style=\"overflow: clip; position: relative; display: inline-block;\"><span class=\"gsap_split_letter gsap_split_letter41\" aria-hidden=\"true\" style=\"position: relative; display: inline-block; opacity: 0; translate: none; rotate: none; scale: none; transform: translate3d(0px, 0px, 0px);\">t</span></span></span> <span class=\"gsap_split_word gsap_split_word8\" aria-hidden=\"true\" style=\"position: relative; display: inline-block;\"><span class=\"gsap_split_letter-mask gsap_split_letter42-mask\" aria-hidden=\"true\" style=\"overflow: clip; position: relative; display: inline-block;\"><span class=\"gsap_split_letter gsap_split_letter42\" aria-hidden=\"true\" style=\"position: relative; display: inline-block; opacity: 0; translate: none; rotate: none; scale: none; transform: translate3d(0px, 0px, 0px);\">a</span></span><span class=\"gsap_split_letter-mask gsap_split_letter43-mask\" aria-hidden=\"true\" style=\"overflow: clip; position: relative; display: inline-block;\"><span class=\"gsap_split_letter gsap_split_letter43\" aria-hidden=\"true\" style=\"position: relative; display: inline-block; opacity: 0; translate: none; rotate: none; scale: none; transform: translate3d(0px, 0px, 0px);\">n</span></span><span class=\"gsap_split_letter-mask gsap_split_letter44-mask\" aria-hidden=\"true\" style=\"overflow: clip; position: relative; display: inline-block;\"><span class=\"gsap_split_letter gsap_split_letter44\" aria-hidden=\"true\" style=\"position: relative; display: inline-block; opacity: 0; translate: none; rotate: none; scale: none; transform: translate3d(0px, 0px, 0px);\">d</span></span></span> <span class=\"gsap_split_word gsap_split_word9\" aria-hidden=\"true\" style=\"position: relative; display: inline-block;\"><span class=\"gsap_split_letter-mask gsap_split_letter45-mask\" aria-hidden=\"true\" style=\"overflow: clip; position: relative; display: inline-block;\"><span class=\"gsap_split_letter gsap_split_letter45\" aria-hidden=\"true\" style=\"position: relative; display: inline-block; opacity: 0; translate: none; rotate: none; scale: none; transform: translate3d(0px, 0px, 0px);\">t</span></span><span class=\"gsap_split_letter-mask gsap_split_letter46-mask\" aria-hidden=\"true\" style=\"overflow: clip; position: relative; display: inline-block;\"><span class=\"gsap_split_letter gsap_split_letter46\" aria-hidden=\"true\" style=\"position: relative; display: inline-block; opacity: 0; translate: none; rotate: none; scale: none; transform: translate3d(0px, 0px, 0px);\">h</span></span><span class=\"gsap_split_letter-mask gsap_split_letter47-mask\" aria-hidden=\"true\" style=\"overflow: clip; position: relative; display: inline-block;\"><span class=\"gsap_split_letter gsap_split_letter47\" aria-hidden=\"true\" style=\"position: relative; display: inline-block; opacity: 0; translate: none; rotate: none; scale: none; transform: translate3d(0px, 0px, 0px);\">e</span></span></span> <span class=\"gsap_split_word gsap_split_word10\" aria-hidden=\"true\" style=\"position: relative; display: inline-block;\"><span class=\"gsap_split_letter-mask gsap_split_letter48-mask\" aria-hidden=\"true\" style=\"overflow: clip; position: relative; display: inline-block;\"><span class=\"gsap_split_letter gsap_split_letter48\" aria-hidden=\"true\" style=\"position: relative; display: inline-block; opacity: 0; translate: none; rotate: none; scale: none; transform: translate3d(0px, 0px, 0px);\">P</span></span><span class=\"gsap_split_letter-mask gsap_split_letter49-mask\" aria-hidden=\"true\" style=\"overflow: clip; position: relative; display: inline-block;\"><span class=\"gsap_split_letter gsap_split_letter49\" aria-hidden=\"true\" style=\"position: relative; display: inline-block; opacity: 0; translate: none; rotate: none; scale: none; transform: translate3d(0px, 0px, 0px);\">a</span></span><span class=\"gsap_split_letter-mask gsap_split_letter50-mask\" aria-hidden=\"true\" style=\"overflow: clip; position: relative; display: inline-block;\"><span class=\"gsap_split_letter gsap_split_letter50\" aria-hidden=\"true\" style=\"position: relative; display: inline-block; opacity: 0; translate: none; rotate: none; scale: none; transform: translate3d(0px, 0px, 0px);\">s</span></span><span class=\"gsap_split_letter-mask gsap_split_letter51-mask\" aria-hidden=\"true\" style=\"overflow: clip; position: relative; display: inline-block;\"><span class=\"gsap_split_letter gsap_split_letter51\" aria-hidden=\"true\" style=\"position: relative; display: inline-block; opacity: 0; translate: none; rotate: none; scale: none; transform: translate3d(0px, 0px, 0px);\">s</span></span><span class=\"gsap_split_letter-mask gsap_split_letter52-mask\" aria-hidden=\"true\" style=\"overflow: clip; position: relative; display: inline-block;\"><span class=\"gsap_split_letter gsap_split_letter52\" aria-hidden=\"true\" style=\"position: relative; display: inline-block; opacity: 0; translate: none; rotate: none; scale: none; transform: translate3d(0px, 0px, 0px);\">i</span></span><span class=\"gsap_split_letter-mask gsap_split_letter53-mask\" aria-hidden=\"true\" style=\"overflow: clip; position: relative; display: inline-block;\"><span class=\"gsap_split_letter gsap_split_letter53\" aria-hidden=\"true\" style=\"position: relative; display: inline-block; opacity: 0; translate: none; rotate: none; scale: none; transform: translate3d(0px, 0px, 0px);\">o</span></span><span class=\"gsap_split_letter-mask gsap_split_letter54-mask\" aria-hidden=\"true\" style=\"overflow: clip; position: relative; display: inline-block;\"><span class=\"gsap_split_letter gsap_split_letter54\" aria-hidden=\"true\" style=\"position: relative; display: inline-block; opacity: 0; translate: none; rotate: none; scale: none; transform: translate3d(0px, 0px, 0px);\">n</span></span></span> <span class=\"gsap_split_word gsap_split_word11\" aria-hidden=\"true\" style=\"position: relative; display: inline-block;\"><span class=\"gsap_split_letter-mask gsap_split_letter55-mask\" aria-hidden=\"true\" style=\"overflow: clip; position: relative; display: inline-block;\"><span class=\"gsap_split_letter gsap_split_letter55\" aria-hidden=\"true\" style=\"position: relative; display: inline-block; opacity: 0; translate: none; rotate: none; scale: none; transform: translate3d(0px, 0px, 0px);\">T</span></span><span class=\"gsap_split_letter-mask gsap_split_letter56-mask\" aria-hidden=\"true\" style=\"overflow: clip; position: relative; display: inline-block;\"><span class=\"gsap_split_letter gsap_split_letter56\" aria-hidden=\"true\" style=\"position: relative; display: inline-block; opacity: 0; translate: none; rotate: none; scale: none; transform: translate3d(0px, 0px, 0px);\">h</span></span><span class=\"gsap_split_letter-mask gsap_split_letter57-mask\" aria-hidden=\"true\" style=\"overflow: clip; position: relative; display: inline-block;\"><span class=\"gsap_split_letter gsap_split_letter57\" aria-hidden=\"true\" style=\"position: relative; display: inline-block; opacity: 0; translate: none; rotate: none; scale: none; transform: translate3d(0px, 0px, 0px);\">a</span></span><span class=\"gsap_split_letter-mask gsap_split_letter58-mask\" aria-hidden=\"true\" style=\"overflow: clip; position: relative; display: inline-block;\"><span class=\"gsap_split_letter gsap_split_letter58\" aria-hidden=\"true\" style=\"position: relative; display: inline-block; opacity: 0; translate: none; rotate: none; scale: none; transform: translate3d(0px, 0px, 0px);\">t</span></span></span> <span class=\"gsap_split_word gsap_split_word12\" aria-hidden=\"true\" style=\"position: relative; display: inline-block;\"><span class=\"gsap_split_letter-mask gsap_split_letter59-mask\" aria-hidden=\"true\" style=\"overflow: clip; position: relative; display: inline-block;\"><span class=\"gsap_split_letter gsap_split_letter59\" aria-hidden=\"true\" style=\"position: relative; display: inline-block; opacity: 0; translate: none; rotate: none; scale: none; transform: translate3d(0px, 0px, 0px);\">D</span></span><span class=\"gsap_split_letter-mask gsap_split_letter60-mask\" aria-hidden=\"true\" style=\"overflow: clip; position: relative; display: inline-block;\"><span class=\"gsap_split_letter gsap_split_letter60\" aria-hidden=\"true\" style=\"position: relative; display: inline-block; opacity: 0; translate: none; rotate: none; scale: none; transform: translate3d(0px, 0px, 0px);\">r</span></span><span class=\"gsap_split_letter-mask gsap_split_letter61-mask\" aria-hidden=\"true\" style=\"overflow: clip; position: relative; display: inline-block;\"><span class=\"gsap_split_letter gsap_split_letter61\" aria-hidden=\"true\" style=\"position: relative; display: inline-block; opacity: 0; translate: none; rotate: none; scale: none; transform: translate3d(0px, 0px, 0px);\">i</span></span><span class=\"gsap_split_letter-mask gsap_split_letter62-mask\" aria-hidden=\"true\" style=\"overflow: clip; position: relative; display: inline-block;\"><span class=\"gsap_split_letter gsap_split_letter62\" aria-hidden=\"true\" style=\"position: relative; display: inline-block; opacity: 0; translate: none; rotate: none; scale: none; transform: translate3d(0px, 0px, 0px);\">v</span></span><span class=\"gsap_split_letter-mask gsap_split_letter63-mask\" aria-hidden=\"true\" style=\"overflow: clip; position: relative; display: inline-block;\"><span class=\"gsap_split_letter gsap_split_letter63\" aria-hidden=\"true\" style=\"position: relative; display: inline-block; opacity: 0; translate: none; rotate: none; scale: none; transform: translate3d(0px, 0px, 0px);\">e</span></span><span class=\"gsap_split_letter-mask gsap_split_letter64-mask\" aria-hidden=\"true\" style=\"overflow: clip; position: relative; display: inline-block;\"><span class=\"gsap_split_letter gsap_split_letter64\" aria-hidden=\"true\" style=\"position: relative; display: inline-block; opacity: 0; translate: none; rotate: none; scale: none; transform: translate3d(0px, 0px, 0px);\">s</span></span></span> <span class=\"gsap_split_word gsap_split_word13\" aria-hidden=\"true\" style=\"position: relative; display: inline-block;\"><span class=\"gsap_split_letter-mask gsap_split_letter65-mask\" aria-hidden=\"true\" style=\"overflow: clip; position: relative; display: inline-block;\"><span class=\"gsap_split_letter gsap_split_letter65\" aria-hidden=\"true\" style=\"position: relative; display: inline-block; opacity: 0; translate: none; rotate: none; scale: none; transform: translate3d(0px, 0px, 0px);\">E</span></span><span class=\"gsap_split_letter-mask gsap_split_letter66-mask\" aria-hidden=\"true\" style=\"overflow: clip; position: relative; display: inline-block;\"><span class=\"gsap_split_letter gsap_split_letter66\" aria-hidden=\"true\" style=\"position: relative; display: inline-block; opacity: 0; translate: none; rotate: none; scale: none; transform: translate3d(0px, 0px, 0px);\">v</span></span><span class=\"gsap_split_letter-mask gsap_split_letter67-mask\" aria-hidden=\"true\" style=\"overflow: clip; position: relative; display: inline-block;\"><span class=\"gsap_split_letter gsap_split_letter67\" aria-hidden=\"true\" style=\"position: relative; display: inline-block; opacity: 0; translate: none; rotate: none; scale: none; transform: translate3d(0px, 0px, 0px);\">e</span></span><span class=\"gsap_split_letter-mask gsap_split_letter68-mask\" aria-hidden=\"true\" style=\"overflow: clip; position: relative; display: inline-block;\"><span class=\"gsap_split_letter gsap_split_letter68\" aria-hidden=\"true\" style=\"position: relative; display: inline-block; opacity: 0; translate: none; rotate: none; scale: none; transform: translate3d(0px, 0px, 0px);\">r</span></span><span class=\"gsap_split_letter-mask gsap_split_letter69-mask\" aria-hidden=\"true\" style=\"overflow: clip; position: relative; display: inline-block;\"><span class=\"gsap_split_letter gsap_split_letter69\" aria-hidden=\"true\" style=\"position: relative; display: inline-block; opacity: 0; translate: none; rotate: none; scale: none; transform: translate3d(0px, 0px, 0px);\">y</span></span></span> <span class=\"gsap_split_word gsap_split_word14\" aria-hidden=\"true\" style=\"position: relative; display: inline-block;\"><span class=\"gsap_split_letter-mask gsap_split_letter70-mask\" aria-hidden=\"true\" style=\"overflow: clip; position: relative; display: inline-block;\"><span class=\"gsap_split_letter gsap_split_letter70\" aria-hidden=\"true\" style=\"position: relative; display: inline-block; opacity: 0; translate: none; rotate: none; scale: none; transform: translate3d(0px, 0px, 0px);\">C</span></span><span class=\"gsap_split_letter-mask gsap_split_letter71-mask\" aria-hidden=\"true\" style=\"overflow: clip; position: relative; display: inline-block;\"><span class=\"gsap_split_letter gsap_split_letter71\" aria-hidden=\"true\" style=\"position: relative; display: inline-block; opacity: 0; translate: none; rotate: none; scale: none; transform: translate3d(0px, 0px, 0px);\">o</span></span><span class=\"gsap_split_letter-mask gsap_split_letter72-mask\" aria-hidden=\"true\" style=\"overflow: clip; position: relative; display: inline-block;\"><span class=\"gsap_split_letter gsap_split_letter72\" aria-hidden=\"true\" style=\"position: relative; display: inline-block; opacity: 0; translate: none; rotate: none; scale: none; transform: translate3d(0px, 0px, 0px);\">n</span></span><span class=\"gsap_split_letter-mask gsap_split_letter73-mask\" aria-hidden=\"true\" style=\"overflow: clip; position: relative; display: inline-block;\"><span class=\"gsap_split_letter gsap_split_letter73\" aria-hidden=\"true\" style=\"position: relative; display: inline-block; opacity: 0; translate: none; rotate: none; scale: none; transform: translate3d(0px, 0px, 0px);\">v</span></span><span class=\"gsap_split_letter-mask gsap_split_letter74-mask\" aria-hidden=\"true\" style=\"overflow: clip; position: relative; display: inline-block;\"><span class=\"gsap_split_letter gsap_split_letter74\" aria-hidden=\"true\" style=\"position: relative; display: inline-block; opacity: 0; translate: none; rotate: none; scale: none; transform: translate3d(0px, 0px, 0px);\">e</span></span><span class=\"gsap_split_letter-mask gsap_split_letter75-mask\" aria-hidden=\"true\" style=\"overflow: clip; position: relative; display: inline-block;\"><span class=\"gsap_split_letter gsap_split_letter75\" aria-hidden=\"true\" style=\"position: relative; display: inline-block; opacity: 0; translate: none; rotate: none; scale: none; transform: translate3d(0px, 0px, 0px);\">r</span></span><span class=\"gsap_split_letter-mask gsap_split_letter76-mask\" aria-hidden=\"true\" style=\"overflow: clip; position: relative; display: inline-block;\"><span class=\"gsap_split_letter gsap_split_letter76\" aria-hidden=\"true\" style=\"position: relative; display: inline-block; opacity: 0; translate: none; rotate: none; scale: none; transform: translate3d(0px, 0px, 0px);\">s</span></span><span class=\"gsap_split_letter-mask gsap_split_letter77-mask\" aria-hidden=\"true\" style=\"overflow: clip; position: relative; display: inline-block;\"><span class=\"gsap_split_letter gsap_split_letter77\" aria-hidden=\"true\" style=\"position: relative; display: inline-block; opacity: 0; translate: none; rotate: none; scale: none; transform: translate3d(0px, 0px, 0px);\">a</span></span><span class=\"gsap_split_letter-mask gsap_split_letter78-mask\" aria-hidden=\"true\" style=\"overflow: clip; position: relative; display: inline-block;\"><span class=\"gsap_split_letter gsap_split_letter78\" aria-hidden=\"true\" style=\"position: relative; display: inline-block; opacity: 0; translate: none; rotate: none; scale: none; transform: translate3d(0px, 0px, 0px);\">t</span></span><span class=\"gsap_split_letter-mask gsap_split_letter79-mask\" aria-hidden=\"true\" style=\"overflow: clip; position: relative; display: inline-block;\"><span class=\"gsap_split_letter gsap_split_letter79\" aria-hidden=\"true\" style=\"position: relative; display: inline-block; opacity: 0; translate: none; rotate: none; scale: none; transform: translate3d(0px, 0px, 0px);\">i</span></span><span class=\"gsap_split_letter-mask gsap_split_letter80-mask\" aria-hidden=\"true\" style=\"overflow: clip; position: relative; display: inline-block;\"><span class=\"gsap_split_letter gsap_split_letter80\" aria-hidden=\"true\" style=\"position: relative; display: inline-block; opacity: 0; translate: none; rotate: none; scale: none; transform: translate3d(0px, 0px, 0px);\">o</span></span><span class=\"gsap_split_letter-mask gsap_split_letter81-mask\" aria-hidden=\"true\" style=\"overflow: clip; position: relative; display: inline-block;\"><span class=\"gsap_split_letter gsap_split_letter81\" aria-hidden=\"true\" style=\"position: relative; display: inline-block; opacity: 0; translate: none; rotate: none; scale: none; transform: translate3d(0px, 0px, 0px);\">n</span></span></span> <span class=\"gsap_split_word gsap_split_word15\" aria-hidden=\"true\" style=\"position: relative; display: inline-block;\"><span class=\"gsap_split_letter-mask gsap_split_letter82-mask\" aria-hidden=\"true\" style=\"overflow: clip; position: relative; display: inline-block;\"><span class=\"gsap_split_letter gsap_split_letter82\" aria-hidden=\"true\" style=\"position: relative; display: inline-block; opacity: 0; translate: none; rotate: none; scale: none; transform: translate3d(0px, 0px, 0px);\">W</span></span><span class=\"gsap_split_letter-mask gsap_split_letter83-mask\" aria-hidden=\"true\" style=\"overflow: clip; position: relative; display: inline-block;\"><span class=\"gsap_split_letter gsap_split_letter83\" aria-hidden=\"true\" style=\"position: relative; display: inline-block; opacity: 0; translate: none; rotate: none; scale: none; transform: translate3d(0px, 0px, 0px);\">e</span></span></span> <span class=\"gsap_split_word gsap_split_word16\" aria-hidden=\"true\" style=\"position: relative; display: inline-block;\"><span class=\"gsap_split_letter-mask gsap_split_letter84-mask\" aria-hidden=\"true\" style=\"overflow: clip; position: relative; display: inline-block;\"><span class=\"gsap_split_letter gsap_split_letter84\" aria-hidden=\"true\" style=\"position: relative; display: inline-block; opacity: 0; translate: none; rotate: none; scale: none; transform: translate3d(0px, 0px, 0px);\">S</span></span><span class=\"gsap_split_letter-mask gsap_split_letter85-mask\" aria-hidden=\"true\" style=\"overflow: clip; position: relative; display: inline-block;\"><span class=\"gsap_split_letter gsap_split_letter85\" aria-hidden=\"true\" style=\"position: relative; display: inline-block; opacity: 0; translate: none; rotate: none; scale: none; transform: translate3d(0px, 0px, 0px);\">h</span></span><span class=\"gsap_split_letter-mask gsap_split_letter86-mask\" aria-hidden=\"true\" style=\"overflow: clip; position: relative; display: inline-block;\"><span class=\"gsap_split_letter gsap_split_letter86\" aria-hidden=\"true\" style=\"position: relative; display: inline-block; opacity: 0; translate: none; rotate: none; scale: none; transform: translate3d(0px, 0px, 0px);\">a</span></span><span class=\"gsap_split_letter-mask gsap_split_letter87-mask\" aria-hidden=\"true\" style=\"overflow: clip; position: relative; display: inline-block;\"><span class=\"gsap_split_letter gsap_split_letter87\" aria-hidden=\"true\" style=\"position: relative; display: inline-block; opacity: 0; translate: none; rotate: none; scale: none; transform: translate3d(0px, 0px, 0px);\">r</span></span><span class=\"gsap_split_letter-mask gsap_split_letter88-mask\" aria-hidden=\"true\" style=\"overflow: clip; position: relative; display: inline-block;\"><span class=\"gsap_split_letter gsap_split_letter88\" aria-hidden=\"true\" style=\"position: relative; display: inline-block; opacity: 0; translate: none; rotate: none; scale: none; transform: translate3d(0px, 0px, 0px);\">e</span></span></span> <span class=\"gsap_split_word gsap_split_word17\" aria-hidden=\"true\" style=\"position: relative; display: inline-block;\"><span class=\"gsap_split_letter-mask gsap_split_letter89-mask\" aria-hidden=\"true\" style=\"overflow: clip; position: relative; display: inline-block;\"><span class=\"gsap_split_letter gsap_split_letter89\" aria-hidden=\"true\" style=\"position: relative; display: inline-block; opacity: 0; translate: none; rotate: none; scale: none; transform: translate3d(0px, 0px, 0px);\">W</span></span><span class=\"gsap_split_letter-mask gsap_split_letter90-mask\" aria-hidden=\"true\" style=\"overflow: clip; position: relative; display: inline-block;\"><span class=\"gsap_split_letter gsap_split_letter90\" aria-hidden=\"true\" style=\"position: relative; display: inline-block; opacity: 0; translate: none; rotate: none; scale: none; transform: translate3d(0px, 0px, 0px);\">i</span></span><span class=\"gsap_split_letter-mask gsap_split_letter91-mask\" aria-hidden=\"true\" style=\"overflow: clip; position: relative; display: inline-block;\"><span class=\"gsap_split_letter gsap_split_letter91\" aria-hidden=\"true\" style=\"position: relative; display: inline-block; opacity: 0; translate: none; rotate: none; scale: none; transform: translate3d(0px, 0px, 0px);\">t</span></span><span class=\"gsap_split_letter-mask gsap_split_letter92-mask\" aria-hidden=\"true\" style=\"overflow: clip; position: relative; display: inline-block;\"><span class=\"gsap_split_letter gsap_split_letter92\" aria-hidden=\"true\" style=\"position: relative; display: inline-block; opacity: 0; translate: none; rotate: none; scale: none; transform: translate3d(0px, 0px, 0px);\">h</span></span></span> <span class=\"gsap_split_word gsap_split_word18\" aria-hidden=\"true\" style=\"position: relative; display: inline-block;\"><span class=\"gsap_split_letter-mask gsap_split_letter93-mask\" aria-hidden=\"true\" style=\"overflow: clip; position: relative; display: inline-block;\"><span class=\"gsap_split_letter gsap_split_letter93\" aria-hidden=\"true\" style=\"position: relative; display: inline-block; opacity: 0; translate: none; rotate: none; scale: none; transform: translate3d(0px, 0px, 0px);\">L</span></span><span class=\"gsap_split_letter-mask gsap_split_letter94-mask\" aria-hidden=\"true\" style=\"overflow: clip; position: relative; display: inline-block;\"><span class=\"gsap_split_letter gsap_split_letter94\" aria-hidden=\"true\" style=\"position: relative; display: inline-block; opacity: 0; translate: none; rotate: none; scale: none; transform: translate3d(0px, 0px, 0px);\">i</span></span><span class=\"gsap_split_letter-mask gsap_split_letter95-mask\" aria-hidden=\"true\" style=\"overflow: clip; position: relative; display: inline-block;\"><span class=\"gsap_split_letter gsap_split_letter95\" aria-hidden=\"true\" style=\"position: relative; display: inline-block; opacity: 0; translate: none; rotate: none; scale: none; transform: translate3d(0px, 0px, 0px);\">s</span></span><span class=\"gsap_split_letter-mask gsap_split_letter96-mask\" aria-hidden=\"true\" style=\"overflow: clip; position: relative; display: inline-block;\"><span class=\"gsap_split_letter gsap_split_letter96\" aria-hidden=\"true\" style=\"position: relative; display: inline-block; opacity: 0; translate: none; rotate: none; scale: none; transform: translate3d(0px, 0px, 0px);\">t</span></span><span class=\"gsap_split_letter-mask gsap_split_letter97-mask\" aria-hidden=\"true\" style=\"overflow: clip; position: relative; display: inline-block;\"><span class=\"gsap_split_letter gsap_split_letter97\" aria-hidden=\"true\" style=\"position: relative; display: inline-block; opacity: 0; translate: none; rotate: none; scale: none; transform: translate3d(0px, 0px, 0px);\">e</span></span><span class=\"gsap_split_letter-mask gsap_split_letter98-mask\" aria-hidden=\"true\" style=\"overflow: clip; position: relative; display: inline-block;\"><span class=\"gsap_split_letter gsap_split_letter98\" aria-hidden=\"true\" style=\"position: relative; display: inline-block; opacity: 0; translate: none; rotate: none; scale: none; transform: translate3d(0px, 0px, 0px);\">n</span></span><span class=\"gsap_split_letter-mask gsap_split_letter99-mask\" aria-hidden=\"true\" style=\"overflow: clip; position: relative; display: inline-block;\"><span class=\"gsap_split_letter gsap_split_letter99\" aria-hidden=\"true\" style=\"position: relative; display: inline-block; opacity: 0; translate: none; rotate: none; scale: none; transform: translate3d(0px, 0px, 0px);\">e</span></span><span class=\"gsap_split_letter-mask gsap_split_letter100-mask\" aria-hidden=\"true\" style=\"overflow: clip; position: relative; display: inline-block;\"><span class=\"gsap_split_letter gsap_split_letter100\" aria-hidden=\"true\" style=\"position: relative; display: inline-block; opacity: 0; translate: none; rotate: none; scale: none; transform: translate3d(0px, 0px, 0px);\">r</span></span><span class=\"gsap_split_letter-mask gsap_split_letter101-mask\" aria-hidden=\"true\" style=\"overflow: clip; position: relative; display: inline-block;\"><span class=\"gsap_split_letter gsap_split_letter101\" aria-hidden=\"true\" style=\"position: relative; display: inline-block; opacity: 0; translate: none; rotate: none; scale: none; transform: translate3d(0px, 0px, 0px);\">s</span></span></span> <span class=\"gsap_split_word gsap_split_word19\" aria-hidden=\"true\" style=\"position: relative; display: inline-block;\"><span class=\"gsap_split_letter-mask gsap_split_letter102-mask\" aria-hidden=\"true\" style=\"overflow: clip; position: relative; display: inline-block;\"><span class=\"gsap_split_letter gsap_split_letter102\" aria-hidden=\"true\" style=\"position: relative; display: inline-block; opacity: 0; translate: none; rotate: none; scale: none; transform: translate3d(0px, 0px, 0px);\">A</span></span><span class=\"gsap_split_letter-mask gsap_split_letter103-mask\" aria-hidden=\"true\" style=\"overflow: clip; position: relative; display: inline-block;\"><span class=\"gsap_split_letter gsap_split_letter103\" aria-hidden=\"true\" style=\"position: relative; display: inline-block; opacity: 0; translate: none; rotate: none; scale: none; transform: translate3d(0px, 0px, 0px);\">r</span></span><span class=\"gsap_split_letter-mask gsap_split_letter104-mask\" aria-hidden=\"true\" style=\"overflow: clip; position: relative; display: inline-block;\"><span class=\"gsap_split_letter gsap_split_letter104\" aria-hidden=\"true\" style=\"position: relative; display: inline-block; opacity: 0; translate: none; rotate: none; scale: none; transform: translate3d(0px, 0px, 0px);\">o</span></span><span class=\"gsap_split_letter-mask gsap_split_letter105-mask\" aria-hidden=\"true\" style=\"overflow: clip; position: relative; display: inline-block;\"><span class=\"gsap_split_letter gsap_split_letter105\" aria-hidden=\"true\" style=\"position: relative; display: inline-block; opacity: 0; translate: none; rotate: none; scale: none; transform: translate3d(0px, 0px, 0px);\">u</span></span><span class=\"gsap_split_letter-mask gsap_split_letter106-mask\" aria-hidden=\"true\" style=\"overflow: clip; position: relative; display: inline-block;\"><span class=\"gsap_split_letter gsap_split_letter106\" aria-hidden=\"true\" style=\"position: relative; display: inline-block; opacity: 0; translate: none; rotate: none; scale: none; transform: translate3d(0px, 0px, 0px);\">n</span></span><span class=\"gsap_split_letter-mask gsap_split_letter107-mask\" aria-hidden=\"true\" style=\"overflow: clip; position: relative; display: inline-block;\"><span class=\"gsap_split_letter gsap_split_letter107\" aria-hidden=\"true\" style=\"position: relative; display: inline-block; opacity: 0; translate: none; rotate: none; scale: none; transform: translate3d(0px, 0px, 0px);\">d</span></span></span> <span class=\"gsap_split_word gsap_split_word20\" aria-hidden=\"true\" style=\"position: relative; display: inline-block;\"><span class=\"gsap_split_letter-mask gsap_split_letter108-mask\" aria-hidden=\"true\" style=\"overflow: clip; position: relative; display: inline-block;\"><span class=\"gsap_split_letter gsap_split_letter108\" aria-hidden=\"true\" style=\"position: relative; display: inline-block; opacity: 0; translate: none; rotate: none; scale: none; transform: translate3d(0px, 0px, 0px);\">t</span></span><span class=\"gsap_split_letter-mask gsap_split_letter109-mask\" aria-hidden=\"true\" style=\"overflow: clip; position: relative; display: inline-block;\"><span class=\"gsap_split_letter gsap_split_letter109\" aria-hidden=\"true\" style=\"position: relative; display: inline-block; opacity: 0; translate: none; rotate: none; scale: none; transform: translate3d(0px, 0px, 0px);\">h</span></span><span class=\"gsap_split_letter-mask gsap_split_letter110-mask\" aria-hidden=\"true\" style=\"overflow: clip; position: relative; display: inline-block;\"><span class=\"gsap_split_letter gsap_split_letter110\" aria-hidden=\"true\" style=\"position: relative; display: inline-block; opacity: 0; translate: none; rotate: none; scale: none; transform: translate3d(0px, 0px, 0px);\">e</span></span></span> <span class=\"gsap_split_word gsap_split_word21\" aria-hidden=\"true\" style=\"position: relative; display: inline-block;\"><span class=\"gsap_split_letter-mask gsap_split_letter111-mask\" aria-hidden=\"true\" style=\"overflow: clip; position: relative; display: inline-block;\"><span class=\"gsap_split_letter gsap_split_letter111\" aria-hidden=\"true\" style=\"position: relative; display: inline-block; opacity: 0; translate: none; rotate: none; scale: none; transform: translate3d(0px, 0px, 0px);\">W</span></span><span class=\"gsap_split_letter-mask gsap_split_letter112-mask\" aria-hidden=\"true\" style=\"overflow: clip; position: relative; display: inline-block;\"><span class=\"gsap_split_letter gsap_split_letter112\" aria-hidden=\"true\" style=\"position: relative; display: inline-block; opacity: 0; translate: none; rotate: none; scale: none; transform: translate3d(0px, 0px, 0px);\">o</span></span><span class=\"gsap_split_letter-mask gsap_split_letter113-mask\" aria-hidden=\"true\" style=\"overflow: clip; position: relative; display: inline-block;\"><span class=\"gsap_split_letter gsap_split_letter113\" aria-hidden=\"true\" style=\"position: relative; display: inline-block; opacity: 0; translate: none; rotate: none; scale: none; transform: translate3d(0px, 0px, 0px);\">r</span></span><span class=\"gsap_split_letter-mask gsap_split_letter114-mask\" aria-hidden=\"true\" style=\"overflow: clip; position: relative; display: inline-block;\"><span class=\"gsap_split_letter gsap_split_letter114\" aria-hidden=\"true\" style=\"position: relative; display: inline-block; opacity: 0; translate: none; rotate: none; scale: none; transform: translate3d(0px, 0px, 0px);\">l</span></span><span class=\"gsap_split_letter-mask gsap_split_letter115-mask\" aria-hidden=\"true\" style=\"overflow: clip; position: relative; display: inline-block;\"><span class=\"gsap_split_letter gsap_split_letter115\" aria-hidden=\"true\" style=\"position: relative; display: inline-block; opacity: 0; translate: none; rotate: none; scale: none; transform: translate3d(0px, 0px, 0px);\">d</span></span><span class=\"gsap_split_letter-mask gsap_split_letter116-mask\" aria-hidden=\"true\" style=\"overflow: clip; position: relative; display: inline-block;\"><span class=\"gsap_split_letter gsap_split_letter116\" aria-hidden=\"true\" style=\"position: relative; display: inline-block; opacity: 0; translate: none; rotate: none; scale: none; transform: translate3d(0px, 0px, 0px);\">.</span></span></span></div></div><div class=\"about-info-bottom-box\"><div class=\"about-info-image-wrap\" style=\"translate: none; rotate: none; scale: none; transform: translate3d(0px, 0%, 0px); opacity: 1;\"><img src=\"https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6adc349fa79153ce7b3a63ec_Banner%20Image.webp\" loading=\"eager\" width=\"1245\" height=\"588\" alt=\"Two people wearing headphones talk into microphones in a dimly lit room with purple ambient lighting, recording a podcast or radio show.\" srcset=\"https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6adc349fa79153ce7b3a63ec_Banner%20Image-p-500.webp 500w, https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6adc349fa79153ce7b3a63ec_Banner%20Image-p-800.webp 800w, https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6adc349fa79153ce7b3a63ec_Banner%20Image.webp 1245w\" sizes=\"(max-width: 1245px) 100vw, 1245px\" class=\"banner-image\"></div><div class=\"about-count-wrap\"><div class=\"about-count-item\" style=\"translate: none; rotate: none; scale: none; transform: translate3d(0px, 0%, 0px); opacity: 1;\"><div class=\"about-count-text counter\">150+</div><div class=\"about-count-label-box\"><div class=\"round-box\"></div><div class=\"about-count-label\">Episodes Published</div></div></div><div class=\"about-count-item\" style=\"translate: none; rotate: none; scale: none; transform: translate3d(0px, 0%, 0px); opacity: 1;\"><div class=\"about-count-text counter\">50K+</div><div class=\"about-count-label-box\"><div class=\"round-box\"></div><div class=\"about-count-label\">Monthly Listeners</div></div></div><div class=\"about-count-item\" style=\"translate: none; rotate: none; scale: none; transform: translate3d(0px, 0%, 0px); opacity: 1;\"><div class=\"about-count-text counter\">80+</div><div class=\"about-count-label-box\"><div class=\"round-box\"></div><div class=\"about-count-label\">Amazing Guests</div></div></div></div></div></div></div><div class=\"marquee-top\"><img src=\"https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6af950b51224a3892dd7bcf0_Mar%20Top.png\" loading=\"eager\" width=\"1440\" height=\"88\" alt=\"A horizontal pattern of vertical cream-colored elongated drops of varying lengths, resembling dripping paint or icicles.\" class=\"one-top\" style=\"translate: none; rotate: none; scale: none; transform: translate3d(-49.6467%, 0px, 0px);\"><img src=\"https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6af950b51224a3892dd7bcf0_Mar%20Top.png\" loading=\"eager\" width=\"1440\" height=\"88\" alt=\"A horizontal pattern of vertical cream-colored elongated drops of varying lengths, resembling dripping paint or icicles.\" class=\"one-top\" style=\"translate: none; rotate: none; scale: none; transform: translate3d(-49.6467%, 0px, 0px);\"><img src=\"https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6af950b51224a3892dd7bcf0_Mar%20Top.png\" loading=\"eager\" width=\"1440\" height=\"88\" alt=\"A horizontal pattern of vertical cream-colored elongated drops of varying lengths, resembling dripping paint or icicles.\" class=\"one-top\" style=\"translate: none; rotate: none; scale: none; transform: translate3d(-49.6467%, 0px, 0px);\"></div><div class=\"marquee-bottom\"><img src=\"https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6af950b579c0e4f0e73d7626_Mar%20Bottom.png\" loading=\"eager\" width=\"1440\" height=\"88\" alt=\"Pattern of vertical bars with rounded tops in varying heights arranged in a repeating sequence.\" class=\"bottom\" style=\"translate: none; rotate: none; scale: none; transform: translate3d(49.6467%, 0px, 0px);\"><img src=\"https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6af950b579c0e4f0e73d7626_Mar%20Bottom.png\" loading=\"eager\" width=\"1440\" height=\"88\" alt=\"Pattern of vertical bars with rounded tops in varying heights arranged in a repeating sequence.\" class=\"bottom\" style=\"translate: none; rotate: none; scale: none; transform: translate3d(49.6467%, 0px, 0px);\"><img src=\"https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6af950b579c0e4f0e73d7626_Mar%20Bottom.png\" loading=\"eager\" width=\"1440\" height=\"88\" alt=\"Pattern of vertical bars with rounded tops in varying heights arranged in a repeating sequence.\" class=\"bottom\" style=\"translate: none; rotate: none; scale: none; transform: translate3d(49.6467%, 0px, 0px);\"></div>",
+    "homeMarquee": "<div class=\"container\"><div class=\"text-marquee-layout\"><div class=\"stack-one\"><div class=\"text-top-info\" style=\"translate: none; rotate: none; scale: none; transform: translate3d(-24.8233%, 0px, 0px);\"><div class=\"text-item-box\"><img src=\"https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6adc3726399c5cc018e98ce4_Sound.svg\" loading=\"eager\" width=\"94\" height=\"94\" alt=\"Purple vertical bars of varying heights arranged symmetrically representing a sound wave or audio signal.\" class=\"sound-icon\"><div class=\"sound-text\">Next Chapter</div></div><div class=\"text-item-box\"><img src=\"https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6adc3726399c5cc018e98ce4_Sound.svg\" loading=\"eager\" width=\"94\" height=\"94\" alt=\"Purple vertical bars of varying heights arranged symmetrically representing a sound wave or audio signal.\" class=\"sound-icon\"><div class=\"sound-text\">EchoCast</div></div></div><div class=\"text-top-info\" style=\"translate: none; rotate: none; scale: none; transform: translate3d(-24.8233%, 0px, 0px);\"><div class=\"text-item-box\"><img src=\"https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6adc3726399c5cc018e98ce4_Sound.svg\" loading=\"eager\" width=\"94\" height=\"94\" alt=\"Purple vertical bars of varying heights arranged symmetrically representing a sound wave or audio signal.\" class=\"sound-icon\"><div class=\"sound-text\">Next Chapter</div></div><div class=\"text-item-box\"><img src=\"https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6adc3726399c5cc018e98ce4_Sound.svg\" loading=\"eager\" width=\"94\" height=\"94\" alt=\"Purple vertical bars of varying heights arranged symmetrically representing a sound wave or audio signal.\" class=\"sound-icon\"><div class=\"sound-text\">EchoCast</div></div></div><div class=\"text-top-info\" style=\"translate: none; rotate: none; scale: none; transform: translate3d(-24.8233%, 0px, 0px);\"><div class=\"text-item-box\"><img src=\"https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6adc3726399c5cc018e98ce4_Sound.svg\" loading=\"eager\" width=\"94\" height=\"94\" alt=\"Purple vertical bars of varying heights arranged symmetrically representing a sound wave or audio signal.\" class=\"sound-icon\"><div class=\"sound-text\">Next Chapter</div></div><div class=\"text-item-box\"><img src=\"https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6adc3726399c5cc018e98ce4_Sound.svg\" loading=\"eager\" width=\"94\" height=\"94\" alt=\"Purple vertical bars of varying heights arranged symmetrically representing a sound wave or audio signal.\" class=\"sound-icon\"><div class=\"sound-text\">EchoCast</div></div></div><div class=\"text-top-info\" style=\"translate: none; rotate: none; scale: none; transform: translate3d(-24.8233%, 0px, 0px);\"><div class=\"text-item-box\"><img src=\"https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6adc3726399c5cc018e98ce4_Sound.svg\" loading=\"eager\" width=\"94\" height=\"94\" alt=\"Purple vertical bars of varying heights arranged symmetrically representing a sound wave or audio signal.\" class=\"sound-icon\"><div class=\"sound-text\">Next Chapter</div></div><div class=\"text-item-box\"><img src=\"https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6adc3726399c5cc018e98ce4_Sound.svg\" loading=\"eager\" width=\"94\" height=\"94\" alt=\"Purple vertical bars of varying heights arranged symmetrically representing a sound wave or audio signal.\" class=\"sound-icon\"><div class=\"sound-text\">EchoCast</div></div></div><div class=\"text-top-info\" style=\"translate: none; rotate: none; scale: none; transform: translate3d(-24.8233%, 0px, 0px);\"><div class=\"text-item-box\"><img src=\"https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6adc3726399c5cc018e98ce4_Sound.svg\" loading=\"eager\" width=\"94\" height=\"94\" alt=\"Purple vertical bars of varying heights arranged symmetrically representing a sound wave or audio signal.\" class=\"sound-icon\"><div class=\"sound-text\">Next Chapter</div></div><div class=\"text-item-box\"><img src=\"https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6adc3726399c5cc018e98ce4_Sound.svg\" loading=\"eager\" width=\"94\" height=\"94\" alt=\"Purple vertical bars of varying heights arranged symmetrically representing a sound wave or audio signal.\" class=\"sound-icon\"><div class=\"sound-text\">EchoCast</div></div></div><div class=\"text-top-info\" style=\"translate: none; rotate: none; scale: none; transform: translate3d(-24.8233%, 0px, 0px);\"><div class=\"text-item-box\"><img src=\"https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6adc3726399c5cc018e98ce4_Sound.svg\" loading=\"eager\" width=\"94\" height=\"94\" alt=\"Purple vertical bars of varying heights arranged symmetrically representing a sound wave or audio signal.\" class=\"sound-icon\"><div class=\"sound-text\">Next Chapter</div></div><div class=\"text-item-box\"><img src=\"https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6adc3726399c5cc018e98ce4_Sound.svg\" loading=\"eager\" width=\"94\" height=\"94\" alt=\"Purple vertical bars of varying heights arranged symmetrically representing a sound wave or audio signal.\" class=\"sound-icon\"><div class=\"sound-text\">EchoCast</div></div></div></div><div class=\"stack-two\"><div class=\"text-top-info two\" style=\"translate: none; rotate: none; scale: none; transform: translate3d(24.8233%, 0px, 0px);\"><div class=\"text-item-box\"><img src=\"https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6aed295a04aa34248fa31580_Music%20Icon%20Two.svg\" loading=\"eager\" width=\"92\" height=\"66\" alt=\"Orange musical note icon with two connected eighth notes.\" class=\"sound-icon\"><div class=\"sound-text\">The Thought Lab</div></div><div class=\"text-item-box\"><img src=\"https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6aed295a04aa34248fa31580_Music%20Icon%20Two.svg\" loading=\"eager\" width=\"92\" height=\"66\" alt=\"Orange musical note icon with two connected eighth notes.\" class=\"sound-icon\"><div class=\"sound-text\">EchoCast</div></div></div><div class=\"text-top-info two\" style=\"translate: none; rotate: none; scale: none; transform: translate3d(24.8233%, 0px, 0px);\"><div class=\"text-item-box\"><img src=\"https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6aed295a04aa34248fa31580_Music%20Icon%20Two.svg\" loading=\"eager\" width=\"92\" height=\"66\" alt=\"Orange musical note icon with two connected eighth notes.\" class=\"sound-icon\"><div class=\"sound-text\">The Thought Lab</div></div><div class=\"text-item-box\"><img src=\"https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6aed295a04aa34248fa31580_Music%20Icon%20Two.svg\" loading=\"eager\" width=\"92\" height=\"66\" alt=\"Orange musical note icon with two connected eighth notes.\" class=\"sound-icon\"><div class=\"sound-text\">EchoCast</div></div></div><div class=\"text-top-info two\" style=\"translate: none; rotate: none; scale: none; transform: translate3d(24.8233%, 0px, 0px);\"><div class=\"text-item-box\"><img src=\"https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6aed295a04aa34248fa31580_Music%20Icon%20Two.svg\" loading=\"eager\" width=\"92\" height=\"66\" alt=\"Orange musical note icon with two connected eighth notes.\" class=\"sound-icon\"><div class=\"sound-text\">The Thought Lab</div></div><div class=\"text-item-box\"><img src=\"https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6aed295a04aa34248fa31580_Music%20Icon%20Two.svg\" loading=\"eager\" width=\"92\" height=\"66\" alt=\"Orange musical note icon with two connected eighth notes.\" class=\"sound-icon\"><div class=\"sound-text\">EchoCast</div></div></div><div class=\"text-top-info two\" style=\"translate: none; rotate: none; scale: none; transform: translate3d(24.8233%, 0px, 0px);\"><div class=\"text-item-box\"><img src=\"https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6aed295a04aa34248fa31580_Music%20Icon%20Two.svg\" loading=\"eager\" width=\"92\" height=\"66\" alt=\"Orange musical note icon with two connected eighth notes.\" class=\"sound-icon\"><div class=\"sound-text\">The Thought Lab</div></div><div class=\"text-item-box\"><img src=\"https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6aed295a04aa34248fa31580_Music%20Icon%20Two.svg\" loading=\"eager\" width=\"92\" height=\"66\" alt=\"Orange musical note icon with two connected eighth notes.\" class=\"sound-icon\"><div class=\"sound-text\">EchoCast</div></div></div><div class=\"text-top-info two\" style=\"translate: none; rotate: none; scale: none; transform: translate3d(24.8233%, 0px, 0px);\"><div class=\"text-item-box\"><img src=\"https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6aed295a04aa34248fa31580_Music%20Icon%20Two.svg\" loading=\"eager\" width=\"92\" height=\"66\" alt=\"Orange musical note icon with two connected eighth notes.\" class=\"sound-icon\"><div class=\"sound-text\">The Thought Lab</div></div><div class=\"text-item-box\"><img src=\"https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6aed295a04aa34248fa31580_Music%20Icon%20Two.svg\" loading=\"eager\" width=\"92\" height=\"66\" alt=\"Orange musical note icon with two connected eighth notes.\" class=\"sound-icon\"><div class=\"sound-text\">EchoCast</div></div></div><div class=\"text-top-info two\" style=\"translate: none; rotate: none; scale: none; transform: translate3d(24.8233%, 0px, 0px);\"><div class=\"text-item-box\"><img src=\"https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6aed295a04aa34248fa31580_Music%20Icon%20Two.svg\" loading=\"eager\" width=\"92\" height=\"66\" alt=\"Orange musical note icon with two connected eighth notes.\" class=\"sound-icon\"><div class=\"sound-text\">The Thought Lab</div></div><div class=\"text-item-box\"><img src=\"https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6aed295a04aa34248fa31580_Music%20Icon%20Two.svg\" loading=\"eager\" width=\"92\" height=\"66\" alt=\"Orange musical note icon with two connected eighth notes.\" class=\"sound-icon\"><div class=\"sound-text\">EchoCast</div></div></div></div><div class=\"stack-three\"><div class=\"text-top-info\" style=\"translate: none; rotate: none; scale: none; transform: translate3d(-24.8233%, 0px, 0px);\"><div class=\"text-item-box\"><img src=\"https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6adc3726399c5cc018e98ce4_Sound.svg\" loading=\"eager\" width=\"94\" height=\"94\" alt=\"Purple vertical bars of varying heights arranged symmetrically representing a sound wave or audio signal.\" class=\"sound-icon\"><div class=\"sound-text\">EchoCast</div></div><div class=\"text-item-box\"><img src=\"https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6adc3726399c5cc018e98ce4_Sound.svg\" loading=\"eager\" width=\"94\" height=\"94\" alt=\"Purple vertical bars of varying heights arranged symmetrically representing a sound wave or audio signal.\" class=\"sound-icon\"><div class=\"sound-text\">Next Chapter</div></div></div><div class=\"text-top-info\" style=\"translate: none; rotate: none; scale: none; transform: translate3d(-24.8233%, 0px, 0px);\"><div class=\"text-item-box\"><img src=\"https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6adc3726399c5cc018e98ce4_Sound.svg\" loading=\"eager\" width=\"94\" height=\"94\" alt=\"Purple vertical bars of varying heights arranged symmetrically representing a sound wave or audio signal.\" class=\"sound-icon\"><div class=\"sound-text\">EchoCast</div></div><div class=\"text-item-box\"><img src=\"https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6adc3726399c5cc018e98ce4_Sound.svg\" loading=\"eager\" width=\"94\" height=\"94\" alt=\"Purple vertical bars of varying heights arranged symmetrically representing a sound wave or audio signal.\" class=\"sound-icon\"><div class=\"sound-text\">Next Chapter</div></div></div><div class=\"text-top-info\" style=\"translate: none; rotate: none; scale: none; transform: translate3d(-24.8233%, 0px, 0px);\"><div class=\"text-item-box\"><img src=\"https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6adc3726399c5cc018e98ce4_Sound.svg\" loading=\"eager\" width=\"94\" height=\"94\" alt=\"Purple vertical bars of varying heights arranged symmetrically representing a sound wave or audio signal.\" class=\"sound-icon\"><div class=\"sound-text\">EchoCast</div></div><div class=\"text-item-box\"><img src=\"https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6adc3726399c5cc018e98ce4_Sound.svg\" loading=\"eager\" width=\"94\" height=\"94\" alt=\"Purple vertical bars of varying heights arranged symmetrically representing a sound wave or audio signal.\" class=\"sound-icon\"><div class=\"sound-text\">Next Chapter</div></div></div><div class=\"text-top-info\" style=\"translate: none; rotate: none; scale: none; transform: translate3d(-24.8233%, 0px, 0px);\"><div class=\"text-item-box\"><img src=\"https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6adc3726399c5cc018e98ce4_Sound.svg\" loading=\"eager\" width=\"94\" height=\"94\" alt=\"Purple vertical bars of varying heights arranged symmetrically representing a sound wave or audio signal.\" class=\"sound-icon\"><div class=\"sound-text\">EchoCast</div></div><div class=\"text-item-box\"><img src=\"https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6adc3726399c5cc018e98ce4_Sound.svg\" loading=\"eager\" width=\"94\" height=\"94\" alt=\"Purple vertical bars of varying heights arranged symmetrically representing a sound wave or audio signal.\" class=\"sound-icon\"><div class=\"sound-text\">Next Chapter</div></div></div><div class=\"text-top-info\" style=\"translate: none; rotate: none; scale: none; transform: translate3d(-24.8233%, 0px, 0px);\"><div class=\"text-item-box\"><img src=\"https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6adc3726399c5cc018e98ce4_Sound.svg\" loading=\"eager\" width=\"94\" height=\"94\" alt=\"Purple vertical bars of varying heights arranged symmetrically representing a sound wave or audio signal.\" class=\"sound-icon\"><div class=\"sound-text\">EchoCast</div></div><div class=\"text-item-box\"><img src=\"https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6adc3726399c5cc018e98ce4_Sound.svg\" loading=\"eager\" width=\"94\" height=\"94\" alt=\"Purple vertical bars of varying heights arranged symmetrically representing a sound wave or audio signal.\" class=\"sound-icon\"><div class=\"sound-text\">Next Chapter</div></div></div><div class=\"text-top-info\" style=\"translate: none; rotate: none; scale: none; transform: translate3d(-24.8233%, 0px, 0px);\"><div class=\"text-item-box\"><img src=\"https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6adc3726399c5cc018e98ce4_Sound.svg\" loading=\"eager\" width=\"94\" height=\"94\" alt=\"Purple vertical bars of varying heights arranged symmetrically representing a sound wave or audio signal.\" class=\"sound-icon\"><div class=\"sound-text\">EchoCast</div></div><div class=\"text-item-box\"><img src=\"https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6adc3726399c5cc018e98ce4_Sound.svg\" loading=\"eager\" width=\"94\" height=\"94\" alt=\"Purple vertical bars of varying heights arranged symmetrically representing a sound wave or audio signal.\" class=\"sound-icon\"><div class=\"sound-text\">Next Chapter</div></div></div></div><div class=\"stack-four\"><div class=\"text-top-info two\" style=\"translate: none; rotate: none; scale: none; transform: translate3d(24.8233%, 0px, 0px);\"><div class=\"text-item-box\"><img src=\"https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6aed295a04aa34248fa31580_Music%20Icon%20Two.svg\" loading=\"eager\" width=\"92\" height=\"66\" alt=\"Orange musical note icon with two connected eighth notes.\" class=\"sound-icon\"><div class=\"sound-text\">VeraVoice</div></div><div class=\"text-item-box\"><img src=\"https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6aed295a04aa34248fa31580_Music%20Icon%20Two.svg\" loading=\"eager\" width=\"92\" height=\"66\" alt=\"Orange musical note icon with two connected eighth notes.\" class=\"sound-icon\"><div class=\"sound-text\">Vision Talks</div></div></div><div class=\"text-top-info two\" style=\"translate: none; rotate: none; scale: none; transform: translate3d(24.8233%, 0px, 0px);\"><div class=\"text-item-box\"><img src=\"https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6aed295a04aa34248fa31580_Music%20Icon%20Two.svg\" loading=\"eager\" width=\"92\" height=\"66\" alt=\"Orange musical note icon with two connected eighth notes.\" class=\"sound-icon\"><div class=\"sound-text\">VeraVoice</div></div><div class=\"text-item-box\"><img src=\"https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6aed295a04aa34248fa31580_Music%20Icon%20Two.svg\" loading=\"eager\" width=\"92\" height=\"66\" alt=\"Orange musical note icon with two connected eighth notes.\" class=\"sound-icon\"><div class=\"sound-text\">Vision Talks</div></div></div><div class=\"text-top-info two\" style=\"translate: none; rotate: none; scale: none; transform: translate3d(24.8233%, 0px, 0px);\"><div class=\"text-item-box\"><img src=\"https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6aed295a04aa34248fa31580_Music%20Icon%20Two.svg\" loading=\"eager\" width=\"92\" height=\"66\" alt=\"Orange musical note icon with two connected eighth notes.\" class=\"sound-icon\"><div class=\"sound-text\">VeraVoice</div></div><div class=\"text-item-box\"><img src=\"https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6aed295a04aa34248fa31580_Music%20Icon%20Two.svg\" loading=\"eager\" width=\"92\" height=\"66\" alt=\"Orange musical note icon with two connected eighth notes.\" class=\"sound-icon\"><div class=\"sound-text\">Vision Talks</div></div></div><div class=\"text-top-info two\" style=\"translate: none; rotate: none; scale: none; transform: translate3d(24.8233%, 0px, 0px);\"><div class=\"text-item-box\"><img src=\"https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6aed295a04aa34248fa31580_Music%20Icon%20Two.svg\" loading=\"eager\" width=\"92\" height=\"66\" alt=\"Orange musical note icon with two connected eighth notes.\" class=\"sound-icon\"><div class=\"sound-text\">VeraVoice</div></div><div class=\"text-item-box\"><img src=\"https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6aed295a04aa34248fa31580_Music%20Icon%20Two.svg\" loading=\"eager\" width=\"92\" height=\"66\" alt=\"Orange musical note icon with two connected eighth notes.\" class=\"sound-icon\"><div class=\"sound-text\">Vision Talks</div></div></div><div class=\"text-top-info two\" style=\"translate: none; rotate: none; scale: none; transform: translate3d(24.8233%, 0px, 0px);\"><div class=\"text-item-box\"><img src=\"https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6aed295a04aa34248fa31580_Music%20Icon%20Two.svg\" loading=\"eager\" width=\"92\" height=\"66\" alt=\"Orange musical note icon with two connected eighth notes.\" class=\"sound-icon\"><div class=\"sound-text\">VeraVoice</div></div><div class=\"text-item-box\"><img src=\"https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6aed295a04aa34248fa31580_Music%20Icon%20Two.svg\" loading=\"eager\" width=\"92\" height=\"66\" alt=\"Orange musical note icon with two connected eighth notes.\" class=\"sound-icon\"><div class=\"sound-text\">Vision Talks</div></div></div><div class=\"text-top-info two\" style=\"translate: none; rotate: none; scale: none; transform: translate3d(24.8233%, 0px, 0px);\"><div class=\"text-item-box\"><img src=\"https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6aed295a04aa34248fa31580_Music%20Icon%20Two.svg\" loading=\"eager\" width=\"92\" height=\"66\" alt=\"Orange musical note icon with two connected eighth notes.\" class=\"sound-icon\"><div class=\"sound-text\">VeraVoice</div></div><div class=\"text-item-box\"><img src=\"https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6aed295a04aa34248fa31580_Music%20Icon%20Two.svg\" loading=\"eager\" width=\"92\" height=\"66\" alt=\"Orange musical note icon with two connected eighth notes.\" class=\"sound-icon\"><div class=\"sound-text\">Vision Talks</div></div></div></div></div></div>",
+    "homeGallery": "<div class=\"container\"><div class=\"gallery-layout\"><div class=\"gallery-box\" style=\"translate: none; rotate: none; scale: none; transform: translate3d(0px, 0%, 0px); opacity: 1;\"><div class=\"lable-wrap\"><div class=\"box black\"></div><div class=\"label-text\">Our gallery</div></div><div class=\"gallery-text\">Explore Our Favorite Podcast Moments and <span class=\"music-icon\">♫ </span>Get a Behind-the-Scenes Look at the Journey Behind Every Conversation.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div><div class=\"button-box-left\"><a data-wf--primary-button--variant=\"v3\" data-wf-component-id=\"39df92c6-739c-ab59-4bf4-9a303f3b0712\" data-wf-variant-state=\"5469368a-dcae-d8c4-215a-aa6672f7c69c\" href=\"/about\" class=\"primary-button-wrap w-variant-5469368a-dcae-d8c4-215a-aa6672f7c69c w-inline-block\"><div class=\"primary-button-link\" style=\"color: white;\">Learn More</div><div class=\"button-overlay w-variant-5469368a-dcae-d8c4-215a-aa6672f7c69c\" style=\"height: 0%;\"></div></a></div></div><img src=\"https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae80478c515c98bc5aac948_Oe.webp\" loading=\"eager\" width=\"187\" height=\"187\" alt=\"Two people wearing headphones, smiling and talking into microphones while recording a podcast or radio show at a table.\" class=\"gallery-image one\" style=\"translate: none; rotate: none; scale: none; transform: translate3d(20%, 0px, 0px) scale(0.8, 0.8);\"><img src=\"https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae80479c3d1d1d530727148_Two.webp\" loading=\"eager\" width=\"236\" height=\"236\" alt=\"Two men with headphones engaged in a podcast or radio conversation at a table with microphones and one man holding a white mug under warm, purple lighting.\" class=\"gallery-image two\" style=\"translate: none; rotate: none; scale: none; transform: translate3d(-20%, 0px, 0px) scale(0.8, 0.8);\"><img src=\"https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae804781fa90828201f6d93_Three.webp\" loading=\"eager\" width=\"236\" height=\"236\" alt=\"Two people with headphones on, recording or broadcasting in a studio setting; a woman with long red hair speaking into a microphone and a man listening attentively.\" class=\"gallery-image three\" style=\"translate: none; rotate: none; scale: none; transform: translate3d(20%, 0px, 0px) scale(0.8, 0.8);\"><img src=\"https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae80478a7cc752ad8228d76_Four.webp\" loading=\"eager\" width=\"187\" height=\"187\" alt=\"Smiling man wearing glasses and a denim jacket speaking into a microphone in a room with purple lighting and framed pictures on the wall.\" class=\"gallery-image four\" style=\"translate: none; rotate: none; scale: none; transform: translate3d(-20%, 0px, 0px) scale(0.8, 0.8);\"></div></div>",
+    "homeNewsletter": "<div class=\"container\"><div class=\"cta-layout\" style=\"translate: none; rotate: none; scale: none; transform: translate3d(0px, 0%, 0px); opacity: 1;\"><div class=\"cta-box-wrap\"><img width=\"49\" height=\"87\" alt=\"Purple musical eighth note icon.\" src=\"https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6aed295d16ce867181b8fb6e_Music%20Icon.svg\" loading=\"eager\" class=\"left-icon\"><img width=\"92\" height=\"66\" alt=\"Orange musical note icon with two connected eighth notes.\" src=\"https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6aed295a04aa34248fa31580_Music%20Icon%20Two.svg\" loading=\"eager\" class=\"right-icon\"><div class=\"cta-info-form-wrap\"><div class=\"cta-title-text-wrap\"><h2 class=\"section-title cta\">Subscribe Today</h2><p class=\"cta-text\">Join thousands of curious minds who never miss an episode. Get fresh conversations, stories, and insights delivered straight to your inbox.</p></div><div class=\"cta-form w-form w-form-loading\"><form id=\"wf-form-CTA-Form\" name=\"wf-form-CTA-Form\" data-name=\"CTA Form\" method=\"get\" class=\"cta-box\" data-wf-page-id=\"6acdb92e4ca443dbda08af7b\" data-wf-element-id=\"9d52ee79-a2cd-c838-a5de-cd6825bf1c8d\" data-turnstile-sitekey=\"0x4AAAAAAAQTptj2So4dx43e\" aria-label=\"CTA Form\"><input class=\"cta-input-box w-input\" maxlength=\"256\" name=\"Subscribe-Email\" data-name=\"Subscribe Email\" aria-label=\"Email\" placeholder=\"Enter your email\" type=\"email\" id=\"Subscribe-Email\" required=\"\"><input type=\"submit\" data-wait=\"Please wait...\" class=\"cta-button w-button w-form-loading\" value=\"Subscribe\" disabled=\"\" style=\"background-color: rgb(141, 83, 255);\"><div><div><div></div><input type=\"hidden\" name=\"cf-turnstile-response\" id=\"cf-chl-widget-sugu5_response\"></div></div></form><div class=\"success-message w-form-done\" tabindex=\"-1\" role=\"region\" aria-label=\"CTA Form success\"><div class=\"sucess-text\">Thank you for contacting us. We’ll get back to you shortly.</div></div><div class=\"error-message w-form-fail\" tabindex=\"-1\" role=\"region\" aria-label=\"CTA Form failure\"><div class=\"error-text\">Your submission couldn't be completed. Please try again.</div></div></div></div></div></div></div>",
+    "footer": "<div class=\"container\"><div class=\"footer-layout\" style=\"translate: none; rotate: none; scale: none; transform: translate3d(0px, 0%, 0px); opacity: 1;\"><div class=\"footer-menu-item-list\"><div class=\"footer-menu-item one\"><div class=\"footer-menu-box\"><div class=\"footer-menu-title\">Main Pages</div><div class=\"footer-menu-list\"><a href=\"/\" aria-current=\"page\" class=\"menu-item w-inline-block w--current\"><div class=\"menu-link two\">Home</div><div class=\"menu-line two\" style=\"width: 0%;\"></div></a><a href=\"/about\" class=\"menu-item w-inline-block\"><div class=\"menu-link two\">About us</div><div class=\"menu-line two\" style=\"width: 0%;\"></div></a><a href=\"/episodes\" class=\"menu-item w-inline-block\"><div class=\"menu-link two\">Podcasts</div><div class=\"menu-line two\" style=\"width: 0%;\"></div></a><a href=\"/host\" class=\"menu-item w-inline-block\"><div class=\"menu-link two\">Host</div><div class=\"menu-line two\" style=\"width: 0%;\"></div></a><a href=\"/instructions\" class=\"menu-item w-inline-block\"><div class=\"menu-link two\">Instructions</div><div class=\"menu-line two\" style=\"width: 0%;\"></div></a></div></div></div><div class=\"footer-menu-item two\"><div class=\"footer-menu-box\"><div class=\"footer-menu-title\">Other Pages</div><div class=\"footer-menu-list\"><a href=\"/style-guide\" class=\"menu-item w-inline-block\"><div class=\"menu-link two\">Style Guide</div><div class=\"menu-line two\" style=\"width: 0%;\"></div></a><a href=\"/licenses\" class=\"menu-item w-inline-block\"><div class=\"menu-link two\">License</div><div class=\"menu-line two\" style=\"width: 0%;\"></div></a><a href=\"/changelog\" class=\"menu-item w-inline-block\"><div class=\"menu-link two\">Changelog</div><div class=\"menu-line two\" style=\"width: 0%;\"></div></a><a href=\"/401\" class=\"menu-item w-inline-block\"><div class=\"menu-link two\">Password Protection</div><div class=\"menu-line two\" style=\"width: 0%;\"></div></a><a href=\"/404\" class=\"menu-item w-inline-block\"><div class=\"menu-link two\">404</div><div class=\"menu-line two\" style=\"width: 0%;\"></div></a></div></div></div><div class=\"footer-menu-item three\"><div class=\"footer-menu-box\"><div class=\"footer-menu-title\">Information</div><div class=\"footer-menu-list\"><div class=\"menu-link-info\">Email: <a href=\"mailto:info@podlux.com\" class=\"menu-link-item\">info@podlux.com</a></div><div class=\"menu-link-info\">Phone: <a href=\"tel:(121)5685368\" class=\"menu-link-item\">(121) 568 5368</a></div></div></div></div></div><div class=\"footer-bottom\"><img width=\"1179\" height=\"221\" alt=\"Podlux logo\" src=\"https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6aed2e7b90bb60cd6d90a15b_1f06417d50215286899c9f1f76efd97f_Footer%20Logo%20Icon.svg\" loading=\"eager\" class=\"footer-logo\"></div><div class=\"footer-bottom info\"><div class=\"footer-bottom-text\">© Visioned and Crafted by&nbsp;&nbsp;<a href=\"https://flowgenstudio.framer.ai/\" target=\"_blank\" class=\"webflow-link\">Flowgen Studio</a>, Powered By&nbsp;&nbsp;<a href=\"https://webflow.com\" class=\"webflow-link\">Webflow</a><span>&nbsp;· Images designed by&nbsp;</span><a href=\"https://www.freepik.com\" class=\"webflow-link\">Freepik</a></div></div></div></div>"
+  }
+}

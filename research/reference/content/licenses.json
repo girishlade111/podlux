@@ -1,0 +1,43 @@
+{
+  "title": "License - Podlux - Webflow HTML website template",
+  "sections": [
+    {
+      "index": 0,
+      "className": "page-wrapper",
+      "textLen": 1898,
+      "textPreview": "About usPodcastsHostPricingBlogBook a CallAbout usPodcastsHostPricingBlogBook a CallLegalLicenseAll graphical assets in this template are licensed for personal and commercial use. If you'd like to use"
+    },
+    {
+      "index": 1,
+      "className": "",
+      "textLen": 0,
+      "textPreview": ""
+    }
+  ],
+  "episodes": [],
+  "hosts": [],
+  "pricing": [],
+  "faqs": [],
+  "blogs": [],
+  "testimonials": [],
+  "featured": [],
+  "richHtml": {
+    "episodeDetail": null,
+    "blogDetail": null,
+    "instructions": null,
+    "licenses": "<div class=\"license-text\">Podlux is built with assets that are free for personal and commercial use. Below is a full breakdown of every resource used across the template.</div><div class=\"license-content-wrap\"><div class=\"license-card\"><div class=\"number-item\">01</div><div class=\"font-item\">Fonts</div><div class=\"font-details\">The fonts used in this Webflow template are Manrope and BBH Hegarty, typefaces provided through Google Fonts. Both fonts are licensed under the <a href=\"https://openfontlicense.org/\" target=\"_blank\">SIL Open Font License (OFL)</a>.</div></div><div class=\"license-card\"><div class=\"number-item\">02</div><div class=\"font-item\">Images</div><div class=\"font-details\">Stock photos: all other images — the podcast studio and recording scenes, episode images and episode guest photos — are stock photos from Freepik (credited as \"Designed by Freepik\" in the footer), free for personal and commercial use under the <a href=\"https://www.magnific.com/ai/docs/licenses-attribution\">Freepik&nbsp;License.</a><br><br><span>AI-generated images: the portrait photos on plain light backgrounds — the host photos (Home \"Meet the Team\" and Host page), the testimonial photos (Home and About) and the portrait photos on blog post pages — are AI-generated images from Lummi (lummi.ai), free for personal and commercial use under the </span><a href=\"https://www.lummi.ai/terms\">Lummi License.</a></div></div><div class=\"license-card\"><div class=\"number-item\">03</div><div class=\"font-item\">Icons</div><div class=\"font-details\">Icons in the Podlux Webflow Template are either custom-designed for this template or come from open-source icon libraries: MingCute Icons (Apache License 2.0), Heroicons (MIT License) and Meteor Icons by zkreations (MIT License). All are free for personal and commercial use. <a href=\"https://icon-sets.iconify.design/\">View icon licenses on&nbsp;Iconify.</a></div></div><div class=\"license-card\"><div class=\"number-item\">04</div><div class=\"font-item\">Background Video</div><div class=\"font-details\">The background video is sourced from Pexels and is used under the Pexels License.<br><br><strong>Source:</strong> <a href=\"https://www.pexels.com/video/man-talking-in-the-microphone-while-using-laptop-8068263/\" target=\"_blank\">Man Talking in the Microphone While Using Laptop</a><br><strong>License</strong>: <a href=\"https://www.pexels.com/terms-of-service/\" target=\"_blank\">Pexels License</a></div></div></div>",
+    "changelog": null,
+    "styleGuide": null,
+    "aboutHero": null,
+    "aboutInfo": null,
+    "aboutFeather": null,
+    "aboutJourney": null,
+    "contact": null,
+    "homeHero": null,
+    "homeAbout": null,
+    "homeMarquee": null,
+    "homeGallery": null,
+    "homeNewsletter": null,
+    "footer": "<div class=\"container\"><div class=\"footer-layout\" style=\"translate: none; rotate: none; scale: none; transform: translate3d(0px, 0%, 0px); opacity: 1;\"><div class=\"footer-menu-item-list\"><div class=\"footer-menu-item one\"><div class=\"footer-menu-box\"><div class=\"footer-menu-title\">Main Pages</div><div class=\"footer-menu-list\"><a href=\"/\" class=\"menu-item w-inline-block\"><div class=\"menu-link two\">Home</div><div class=\"menu-line two\" style=\"width: 0%;\"></div></a><a href=\"/about\" class=\"menu-item w-inline-block\"><div class=\"menu-link two\">About us</div><div class=\"menu-line two\" style=\"width: 0%;\"></div></a><a href=\"/episodes\" class=\"menu-item w-inline-block\"><div class=\"menu-link two\">Podcasts</div><div class=\"menu-line two\" style=\"width: 0%;\"></div></a><a href=\"/host\" class=\"menu-item w-inline-block\"><div class=\"menu-link two\">Host</div><div class=\"menu-line two\" style=\"width: 0%;\"></div></a><a href=\"/instructions\" class=\"menu-item w-inline-block\"><div class=\"menu-link two\">Instructions</div><div class=\"menu-line two\" style=\"width: 0%;\"></div></a></div></div></div><div class=\"footer-menu-item two\"><div class=\"footer-menu-box\"><div class=\"footer-menu-title\">Other Pages</div><div class=\"footer-menu-list\"><a href=\"/style-guide\" class=\"menu-item w-inline-block\"><div class=\"menu-link two\">Style Guide</div><div class=\"menu-line two\" style=\"width: 0%;\"></div></a><a href=\"/licenses\" aria-current=\"page\" class=\"menu-item w-inline-block w--current\"><div class=\"menu-link two\">License</div><div class=\"menu-line two\" style=\"width: 0%;\"></div></a><a href=\"/changelog\" class=\"menu-item w-inline-block\"><div class=\"menu-link two\">Changelog</div><div class=\"menu-line two\" style=\"width: 0%;\"></div></a><a href=\"/401\" class=\"menu-item w-inline-block\"><div class=\"menu-link two\">Password Protection</div><div class=\"menu-line two\" style=\"width: 0%;\"></div></a><a href=\"/404\" class=\"menu-item w-inline-block\"><div class=\"menu-link two\">404</div><div class=\"menu-line two\" style=\"width: 0%;\"></div></a></div></div></div><div class=\"footer-menu-item three\"><div class=\"footer-menu-box\"><div class=\"footer-menu-title\">Information</div><div class=\"footer-menu-list\"><div class=\"menu-link-info\">Email: <a href=\"mailto:info@podlux.com\" class=\"menu-link-item\">info@podlux.com</a></div><div class=\"menu-link-info\">Phone: <a href=\"tel:(121)5685368\" class=\"menu-link-item\">(121) 568 5368</a></div></div></div></div></div><div class=\"footer-bottom\"><img width=\"1179\" height=\"221\" alt=\"Podlux logo\" src=\"https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6aed2e7b90bb60cd6d90a15b_1f06417d50215286899c9f1f76efd97f_Footer%20Logo%20Icon.svg\" loading=\"eager\" class=\"footer-logo\"></div><div class=\"footer-bottom info\"><div class=\"footer-bottom-text\">© Visioned and Crafted by&nbsp;&nbsp;<a href=\"https://flowgenstudio.framer.ai/\" target=\"_blank\" class=\"webflow-link\">Flowgen Studio</a>, Powered By&nbsp;&nbsp;<a href=\"https://webflow.com\" class=\"webflow-link\">Webflow</a><span>&nbsp;· Images designed by&nbsp;</span><a href=\"https://www.freepik.com\" class=\"webflow-link\">Freepik</a></div></div></div></div>"
+  }
+}

@@ -1,0 +1,2124 @@
+{
+  "discoveredLinks": [
+    "/",
+    "/401",
+    "/404",
+    "/about",
+    "/blog",
+    "/blog/behind-the-scenes-of-our-podcast",
+    "/blog/building-a-podcast-people-remember",
+    "/blog/ideas-that-can-change-your-perspective",
+    "/blog/lessons-from-our-most-inspiring-guests",
+    "/blog/the-power-of-meaningful-conversations",
+    "/blog/what-weve-learned-along-the-way",
+    "/changelog",
+    "/contact",
+    "/episode/building-ideas-into-successful-businesses",
+    "/episode/finding-purpose-through-creativity-and-passion",
+    "/episode/lessons-from-failure-growth-and-success",
+    "/episode/the-future-of-creativity-in-a-digital-world",
+    "/episode/the-mindset-behind-meaningful-achievements",
+    "/episodes",
+    "/host",
+    "/instructions",
+    "/licenses",
+    "/price",
+    "/style-guide"
+  ],
+  "featuredInfo": [
+    {
+      "index": 0,
+      "text": "01",
+      "className": "featured-item one active"
+    },
+    {
+      "index": 1,
+      "text": "02",
+      "className": "featured-item two"
+    },
+    {
+      "index": 2,
+      "text": "03",
+      "className": "featured-item three"
+    }
+  ],
+  "aboutTabs": [],
+  "contactForm": {
+    "action": "https://podlux.webflow.io/contact",
+    "method": "get",
+    "fields": [
+      {
+        "tag": "input",
+        "type": "text",
+        "name": "name",
+        "id": "name",
+        "placeholder": "Enter your name",
+        "required": true
+      },
+      {
+        "tag": "input",
+        "type": "email",
+        "name": "email",
+        "id": "email",
+        "placeholder": "Enter email address",
+        "required": true
+      },
+      {
+        "tag": "input",
+        "type": "tel",
+        "name": "Phone",
+        "id": "Phone",
+        "placeholder": "Enter phone number",
+        "required": true
+      },
+      {
+        "tag": "select",
+        "type": null,
+        "name": "Service",
+        "id": "Service",
+        "placeholder": null,
+        "required": false,
+        "options": [
+          {
+            "value": "",
+            "text": "Select Service"
+          },
+          {
+            "value": "First",
+            "text": "Podcast Production"
+          },
+          {
+            "value": "Second",
+            "text": "Audio Editing & Mixing"
+          },
+          {
+            "value": "Third",
+            "text": "Podcast Content Strategy"
+          }
+        ]
+      },
+      {
+        "tag": "textarea",
+        "type": null,
+        "name": "Message",
+        "id": "Message",
+        "placeholder": "Example Text",
+        "required": false
+      },
+      {
+        "tag": "input",
+        "type": "submit",
+        "name": null,
+        "id": "",
+        "placeholder": null,
+        "required": false
+      }
+    ]
+  },
+  "routeReport": [
+    {
+      "id": "home",
+      "path": "/",
+      "httpStatus": 200,
+      "title": "Podlux - Webflow HTML website template",
+      "wfPage": "6acdb92e4ca443dbda08af7b",
+      "scrollHeight": 12782,
+      "imageCount": 329,
+      "videoCount": 1,
+      "svgCount": 19,
+      "hasGsap": true,
+      "hasLenis": true
+    },
+    {
+      "id": "about",
+      "path": "/about",
+      "httpStatus": 200,
+      "title": "About - Podlux - Webflow HTML website template",
+      "wfPage": "6aef15c665f142476e26006d",
+      "scrollHeight": 8082,
+      "imageCount": 96,
+      "videoCount": 0,
+      "svgCount": 2,
+      "hasGsap": true,
+      "hasLenis": true
+    },
+    {
+      "id": "episodes-index",
+      "path": "/episodes",
+      "httpStatus": 200,
+      "title": "Episodes - Podlux - Webflow HTML website template",
+      "wfPage": "6aef15d6abe912c88cee4902",
+      "scrollHeight": 4999,
+      "imageCount": 63,
+      "videoCount": 0,
+      "svgCount": 0,
+      "hasGsap": true,
+      "hasLenis": true
+    },
+    {
+      "id": "host",
+      "path": "/host",
+      "httpStatus": 200,
+      "title": "Host - Podlux - Webflow HTML website template",
+      "wfPage": "6aef15f56e11fc678c4746d3",
+      "scrollHeight": 4212,
+      "imageCount": 16,
+      "videoCount": 0,
+      "svgCount": 18,
+      "hasGsap": true,
+      "hasLenis": true
+    },
+    {
+      "id": "price",
+      "path": "/price",
+      "httpStatus": 200,
+      "title": "Price - Podlux - Webflow HTML website template",
+      "wfPage": "6aef1602bb5031610bf0f14c",
+      "scrollHeight": 3716,
+      "imageCount": 26,
+      "videoCount": 0,
+      "svgCount": 0,
+      "hasGsap": true,
+      "hasLenis": true
+    },
+    {
+      "id": "blog-index",
+      "path": "/blog",
+      "httpStatus": 200,
+      "title": "Blog - Podlux - Webflow HTML website template",
+      "wfPage": "6aef15e72b61a6cfeb3456e7",
+      "scrollHeight": 3968,
+      "imageCount": 14,
+      "videoCount": 0,
+      "svgCount": 0,
+      "hasGsap": true,
+      "hasLenis": true
+    },
+    {
+      "id": "contact",
+      "path": "/contact",
+      "httpStatus": 200,
+      "title": "Contact - Podlux - Webflow HTML website template",
+      "wfPage": "6aef1619fc8446b6cc3e88ad",
+      "scrollHeight": 2849,
+      "imageCount": 3,
+      "videoCount": 0,
+      "svgCount": 0,
+      "hasGsap": true,
+      "hasLenis": true
+    },
+    {
+      "id": "instructions",
+      "path": "/instructions",
+      "httpStatus": 200,
+      "title": "Instructions - Podlux - Webflow HTML website template",
+      "wfPage": "6aef165665f142476e2610aa",
+      "scrollHeight": 9085,
+      "imageCount": 2,
+      "videoCount": 0,
+      "svgCount": 0,
+      "hasGsap": true,
+      "hasLenis": true
+    },
+    {
+      "id": "style-guide",
+      "path": "/style-guide",
+      "httpStatus": 200,
+      "title": "Style Guide - Podlux - Webflow HTML website template",
+      "wfPage": "6aef163691b2e5be0204bdee",
+      "scrollHeight": 4023,
+      "imageCount": 3,
+      "videoCount": 0,
+      "svgCount": 0,
+      "hasGsap": true,
+      "hasLenis": true
+    },
+    {
+      "id": "licenses",
+      "path": "/licenses",
+      "httpStatus": 200,
+      "title": "License - Podlux - Webflow HTML website template",
+      "wfPage": "6aef1647ab191d05fa6dba4f",
+      "scrollHeight": 2661,
+      "imageCount": 2,
+      "videoCount": 0,
+      "svgCount": 0,
+      "hasGsap": true,
+      "hasLenis": true
+    },
+    {
+      "id": "changelog",
+      "path": "/changelog",
+      "httpStatus": 200,
+      "title": "Changelog - Podlux - Webflow HTML website template",
+      "wfPage": "6aef167a5a24404e57e255f4",
+      "scrollHeight": 2505,
+      "imageCount": 2,
+      "videoCount": 0,
+      "svgCount": 0,
+      "hasGsap": true,
+      "hasLenis": true
+    },
+    {
+      "id": "401",
+      "path": "/401",
+      "httpStatus": 200,
+      "title": "401 - Podlux - Webflow HTML website template",
+      "wfPage": "6aef1623facfed70b8501a80",
+      "scrollHeight": 1806,
+      "imageCount": 3,
+      "videoCount": 0,
+      "svgCount": 0,
+      "hasGsap": true,
+      "hasLenis": true
+    },
+    {
+      "id": "404",
+      "path": "/404",
+      "httpStatus": 200,
+      "title": "404 - Podlux - Webflow HTML website template",
+      "wfPage": "6af7f3c5e9c33edad4be20e9",
+      "scrollHeight": 1806,
+      "imageCount": 2,
+      "videoCount": 0,
+      "svgCount": 0,
+      "hasGsap": true,
+      "hasLenis": true
+    },
+    {
+      "id": "ep-01",
+      "path": "/episode/the-future-of-creativity-in-a-digital-world",
+      "httpStatus": 200,
+      "title": "The Future of Creativity in a Digital World - Podlux - Webflow HTML website template",
+      "wfPage": "6af6ea289f265eee4bdaa6ab",
+      "scrollHeight": 4149,
+      "imageCount": 27,
+      "videoCount": 0,
+      "svgCount": 0,
+      "hasGsap": true,
+      "hasLenis": true
+    },
+    {
+      "id": "ep-02",
+      "path": "/episode/building-ideas-into-successful-businesses",
+      "httpStatus": 200,
+      "title": "Building Ideas Into Successful Businesses - Podlux - Webflow HTML website template",
+      "wfPage": "6af6ea289f265eee4bdaa6ab",
+      "scrollHeight": 4149,
+      "imageCount": 27,
+      "videoCount": 0,
+      "svgCount": 0,
+      "hasGsap": true,
+      "hasLenis": true
+    },
+    {
+      "id": "ep-03",
+      "path": "/episode/lessons-from-failure-growth-and-success",
+      "httpStatus": 200,
+      "title": "Lessons From Failure, Growth, and Success - Podlux - Webflow HTML website template",
+      "wfPage": "6af6ea289f265eee4bdaa6ab",
+      "scrollHeight": 4149,
+      "imageCount": 27,
+      "videoCount": 0,
+      "svgCount": 0,
+      "hasGsap": true,
+      "hasLenis": true
+    },
+    {
+      "id": "ep-04",
+      "path": "/episode/finding-purpose-through-creativity-and-passion",
+      "httpStatus": 200,
+      "title": "Finding Purpose Through Creativity and Passion - Podlux - Webflow HTML website template",
+      "wfPage": "6af6ea289f265eee4bdaa6ab",
+      "scrollHeight": 4149,
+      "imageCount": 27,
+      "videoCount": 0,
+      "svgCount": 0,
+      "hasGsap": true,
+      "hasLenis": true
+    },
+    {
+      "id": "ep-05",
+      "path": "/episode/the-mindset-behind-meaningful-achievements",
+      "httpStatus": 200,
+      "title": "The Mindset Behind Meaningful Achievements - Podlux - Webflow HTML website template",
+      "wfPage": "6af6ea289f265eee4bdaa6ab",
+      "scrollHeight": 4149,
+      "imageCount": 27,
+      "videoCount": 0,
+      "svgCount": 0,
+      "hasGsap": true,
+      "hasLenis": true
+    },
+    {
+      "id": "blog-01",
+      "path": "/blog/what-weve-learned-along-the-way",
+      "httpStatus": 200,
+      "title": "The Power of a New Perspective - Podlux - Webflow HTML website template",
+      "wfPage": "6af7044d2b625aa544a26455",
+      "scrollHeight": 4437,
+      "imageCount": 11,
+      "videoCount": 0,
+      "svgCount": 3,
+      "hasGsap": true,
+      "hasLenis": true
+    },
+    {
+      "id": "blog-02",
+      "path": "/blog/ideas-that-can-change-your-perspective",
+      "httpStatus": 200,
+      "title": "How Can Small Ideas Create Big Changes? - Podlux - Webflow HTML website template",
+      "wfPage": "6af7044d2b625aa544a26455",
+      "scrollHeight": 4416,
+      "imageCount": 11,
+      "videoCount": 0,
+      "svgCount": 3,
+      "hasGsap": true,
+      "hasLenis": true
+    },
+    {
+      "id": "blog-03",
+      "path": "/blog/building-a-podcast-people-remember",
+      "httpStatus": 200,
+      "title": "Turning Challenges Into Opportunities - Podlux - Webflow HTML website template",
+      "wfPage": "6af7044d2b625aa544a26455",
+      "scrollHeight": 4421,
+      "imageCount": 11,
+      "videoCount": 0,
+      "svgCount": 3,
+      "hasGsap": true,
+      "hasLenis": true
+    },
+    {
+      "id": "blog-04",
+      "path": "/blog/behind-the-scenes-of-our-podcast",
+      "httpStatus": 200,
+      "title": "The Power of Creativity in Personal Growth - Podlux - Webflow HTML website template",
+      "wfPage": "6af7044d2b625aa544a26455",
+      "scrollHeight": 4442,
+      "imageCount": 11,
+      "videoCount": 0,
+      "svgCount": 3,
+      "hasGsap": true,
+      "hasLenis": true
+    },
+    {
+      "id": "blog-05",
+      "path": "/blog/lessons-from-our-most-inspiring-guests",
+      "httpStatus": 200,
+      "title": "How Daily Habits Shape Your Future - Podlux - Webflow HTML website template",
+      "wfPage": "6af7044d2b625aa544a26455",
+      "scrollHeight": 4437,
+      "imageCount": 11,
+      "videoCount": 0,
+      "svgCount": 3,
+      "hasGsap": true,
+      "hasLenis": true
+    },
+    {
+      "id": "blog-06",
+      "path": "/blog/the-power-of-meaningful-conversations",
+      "httpStatus": 200,
+      "title": "The Power of a Positive Mindset - Podlux - Webflow HTML website template",
+      "wfPage": "6af7044d2b625aa544a26455",
+      "scrollHeight": 4363,
+      "imageCount": 11,
+      "videoCount": 0,
+      "svgCount": 3,
+      "hasGsap": true,
+      "hasLenis": true
+    }
+  ],
+  "discoveredAssets": [
+    {
+      "url": "https://ajax.googleapis.com/ajax/libs/webfont/1.6.26/webfont.js",
+      "status": 200,
+      "resourceType": "script",
+      "contentType": "text/javascript; charset=UTF-8",
+      "contentLength": "5437",
+      "routes": []
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/gsap/3.15.0/SplitText.min.js",
+      "status": 200,
+      "resourceType": "script",
+      "contentType": "text/javascript",
+      "contentLength": null,
+      "routes": []
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/gsap/3.15.0/ScrollTrigger.min.js",
+      "status": 200,
+      "resourceType": "script",
+      "contentType": "text/javascript",
+      "contentLength": null,
+      "routes": []
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/gsap/3.15.0/gsap.min.js",
+      "status": 200,
+      "resourceType": "script",
+      "contentType": "text/javascript",
+      "contentLength": null,
+      "routes": []
+    },
+    {
+      "url": "https://d3e54v103j8qbb.cloudfront.net/js/jquery-3.5.1.min.dc5e7f18c8.js?site=6acdb92c4ca443dbda08af53",
+      "status": 200,
+      "resourceType": "script",
+      "contentType": "application/javascript",
+      "contentLength": null,
+      "routes": []
+    },
+    {
+      "url": "https://validation-worker.createsomething.workers.dev/app-validator/snippet/review.js",
+      "status": 200,
+      "resourceType": "script",
+      "contentType": "text/javascript",
+      "contentLength": null,
+      "routes": []
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/css/podlux.webflow.shared.506018e09.css",
+      "status": 200,
+      "resourceType": "stylesheet",
+      "contentType": "text/css",
+      "contentLength": null,
+      "routes": []
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/js/webflow.e6b3c2d5.bf7bedbf15415394.js",
+      "status": 200,
+      "resourceType": "script",
+      "contentType": "text/javascript",
+      "contentLength": null,
+      "routes": []
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/js/webflow.schunk.35f987408297e18f.js",
+      "status": 200,
+      "resourceType": "script",
+      "contentType": "text/javascript",
+      "contentLength": null,
+      "routes": []
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/js/webflow.schunk.b6c4c7d7d3bcfe8e.js",
+      "status": 200,
+      "resourceType": "script",
+      "contentType": "text/javascript",
+      "contentLength": null,
+      "routes": []
+    },
+    {
+      "url": "https://unpkg.com/lenis@1.3.20/dist/lenis.css",
+      "status": 200,
+      "resourceType": "stylesheet",
+      "contentType": "text/css; charset=utf-8",
+      "contentLength": null,
+      "routes": []
+    },
+    {
+      "url": "https://unpkg.com/lenis@1.3.20/dist/lenis.min.js",
+      "status": 200,
+      "resourceType": "script",
+      "contentType": "text/javascript; charset=utf-8",
+      "contentLength": null,
+      "routes": []
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53%2F6af83a7972f986bd38711688_Podcust_poster.0000000.jpg",
+      "status": 200,
+      "resourceType": "image",
+      "contentType": "image/jpeg",
+      "contentLength": "55985",
+      "routes": []
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6afd9ab79fcbd42a6b5759d7_Footer%20Bog.webp",
+      "status": 200,
+      "resourceType": "image",
+      "contentType": "image/webp",
+      "contentLength": "3926",
+      "routes": []
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6022af993a6b2191db3ed10c/628299f8aa233b83918e24fd_Pause.svg",
+      "status": 200,
+      "resourceType": "image",
+      "contentType": "image/svg+xml",
+      "contentLength": null,
+      "routes": [
+        "/"
+      ]
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53%2F6af83a7972f986bd38711688_Podcust_mp4.mp4",
+      "status": 206,
+      "resourceType": "media",
+      "contentType": "video/mp4",
+      "contentLength": "1271085",
+      "routes": []
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ad6cf6a13e26881c04f9d70_Micor.webp",
+      "status": 200,
+      "resourceType": "image",
+      "contentType": "image/webp",
+      "contentLength": "51470",
+      "routes": [
+        "/"
+      ]
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ad6bfc939d8c3b16a41609c_2442741209e3b8c3748c26cd58908543_Logo.svg",
+      "status": 200,
+      "resourceType": "image",
+      "contentType": "image/svg+xml",
+      "contentLength": null,
+      "routes": [
+        "/",
+        "/about",
+        "/episodes",
+        "/host",
+        "/price",
+        "/blog",
+        "/contact",
+        "/instructions",
+        "/style-guide",
+        "/licenses",
+        "/changelog",
+        "/401",
+        "/404",
+        "/episode/the-future-of-creativity-in-a-digital-world",
+        "/episode/building-ideas-into-successful-businesses",
+        "/episode/lessons-from-failure-growth-and-success",
+        "/episode/finding-purpose-through-creativity-and-passion",
+        "/episode/the-mindset-behind-meaningful-achievements",
+        "/blog/what-weve-learned-along-the-way",
+        "/blog/ideas-that-can-change-your-perspective",
+        "/blog/building-a-podcast-people-remember",
+        "/blog/behind-the-scenes-of-our-podcast",
+        "/blog/lessons-from-our-most-inspiring-guests",
+        "/blog/the-power-of-meaningful-conversations"
+      ]
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ad6c9f8cd66b38f4a6b37dd_Icon.svg",
+      "status": 200,
+      "resourceType": "image",
+      "contentType": "image/svg+xml",
+      "contentLength": null,
+      "routes": [
+        "/"
+      ]
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ad6cca4cd66b38f4a6bf686_Wave%20Icon.svg",
+      "status": 200,
+      "resourceType": "image",
+      "contentType": "image/svg+xml",
+      "contentLength": null,
+      "routes": [
+        "/"
+      ]
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6aed295a04aa34248fa31580_Music%20Icon%20Two.svg",
+      "status": 200,
+      "resourceType": "image",
+      "contentType": "image/svg+xml",
+      "contentLength": null,
+      "routes": [
+        "/",
+        "/about",
+        "/host",
+        "/price"
+      ]
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6aed295d16ce867181b8fb6e_Music%20Icon.svg",
+      "status": 200,
+      "resourceType": "image",
+      "contentType": "image/svg+xml",
+      "contentLength": null,
+      "routes": [
+        "/",
+        "/about",
+        "/host",
+        "/price"
+      ]
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ad9994c6d36a47e5ddef14e_Sound%20Icon.svg",
+      "status": 200,
+      "resourceType": "image",
+      "contentType": "image/svg+xml",
+      "contentLength": null,
+      "routes": [
+        "/",
+        "/about"
+      ]
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ad6cf0266a4025030c7863a_Round%20Box.webp",
+      "status": 200,
+      "resourceType": "image",
+      "contentType": "image/webp",
+      "contentLength": "28628",
+      "routes": [
+        "/"
+      ]
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6adc349fa79153ce7b3a63ec_Banner%20Image.webp",
+      "status": 200,
+      "resourceType": "image",
+      "contentType": "image/webp",
+      "contentLength": "42286",
+      "routes": [
+        "/"
+      ]
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6022af993a6b2191db3ed10c/628298b20ae0236682d4b87f_Play-24.svg",
+      "status": 200,
+      "resourceType": "image",
+      "contentType": "image/svg+xml",
+      "contentLength": null,
+      "routes": [
+        "/"
+      ]
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6add96a7fc1021a5c26eaecf_White%20Icon.svg",
+      "status": 200,
+      "resourceType": "image",
+      "contentType": "image/svg+xml",
+      "contentLength": null,
+      "routes": [
+        "/",
+        "/episodes",
+        "/episode/the-future-of-creativity-in-a-digital-world",
+        "/episode/building-ideas-into-successful-businesses",
+        "/episode/lessons-from-failure-growth-and-success",
+        "/episode/finding-purpose-through-creativity-and-passion",
+        "/episode/the-mindset-behind-meaningful-achievements"
+      ]
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6add96e384aac2f5a36006fe_Arrow%20Icon.svg",
+      "status": 200,
+      "resourceType": "image",
+      "contentType": "image/svg+xml",
+      "contentLength": null,
+      "routes": [
+        "/",
+        "/episodes",
+        "/episode/the-future-of-creativity-in-a-digital-world",
+        "/episode/building-ideas-into-successful-businesses",
+        "/episode/lessons-from-failure-growth-and-success",
+        "/episode/finding-purpose-through-creativity-and-passion",
+        "/episode/the-mindset-behind-meaningful-achievements"
+      ]
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6add977657ea53ae58ee056d_Watch%20Icon.svg",
+      "status": 200,
+      "resourceType": "image",
+      "contentType": "image/svg+xml",
+      "contentLength": null,
+      "routes": [
+        "/",
+        "/episodes",
+        "/episode/the-future-of-creativity-in-a-digital-world",
+        "/episode/building-ideas-into-successful-businesses",
+        "/episode/lessons-from-failure-growth-and-success",
+        "/episode/finding-purpose-through-creativity-and-passion",
+        "/episode/the-mindset-behind-meaningful-achievements"
+      ]
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6add9b367cf0487f2049d917_Micophone.svg",
+      "status": 200,
+      "resourceType": "image",
+      "contentType": "image/svg+xml",
+      "contentLength": null,
+      "routes": [
+        "/",
+        "/episodes",
+        "/episode/the-future-of-creativity-in-a-digital-world",
+        "/episode/building-ideas-into-successful-businesses",
+        "/episode/lessons-from-failure-growth-and-success",
+        "/episode/finding-purpose-through-creativity-and-passion",
+        "/episode/the-mindset-behind-meaningful-achievements"
+      ]
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae7ff2bd883432b311c18f0_Icon%20Two.svg",
+      "status": 200,
+      "resourceType": "image",
+      "contentType": "image/svg+xml",
+      "contentLength": null,
+      "routes": [
+        "/",
+        "/episodes",
+        "/episode/the-future-of-creativity-in-a-digital-world",
+        "/episode/building-ideas-into-successful-businesses",
+        "/episode/lessons-from-failure-growth-and-success",
+        "/episode/finding-purpose-through-creativity-and-passion",
+        "/episode/the-mindset-behind-meaningful-achievements"
+      ]
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae7ff2bf56a03d13d55280c_Icon%20Four.svg",
+      "status": 200,
+      "resourceType": "image",
+      "contentType": "image/svg+xml",
+      "contentLength": null,
+      "routes": [
+        "/",
+        "/episodes",
+        "/episode/the-future-of-creativity-in-a-digital-world",
+        "/episode/building-ideas-into-successful-businesses",
+        "/episode/lessons-from-failure-growth-and-success",
+        "/episode/finding-purpose-through-creativity-and-passion",
+        "/episode/the-mindset-behind-meaningful-achievements"
+      ]
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae7ff2b4c5f5b90312cd5e6_Icon%20Three.svg",
+      "status": 200,
+      "resourceType": "image",
+      "contentType": "image/svg+xml",
+      "contentLength": null,
+      "routes": [
+        "/",
+        "/episodes",
+        "/episode/the-future-of-creativity-in-a-digital-world",
+        "/episode/building-ideas-into-successful-businesses",
+        "/episode/lessons-from-failure-growth-and-success",
+        "/episode/finding-purpose-through-creativity-and-passion",
+        "/episode/the-mindset-behind-meaningful-achievements"
+      ]
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae7ff2bd5d7d3e0a45b5651_Icon%20one.svg",
+      "status": 200,
+      "resourceType": "image",
+      "contentType": "image/svg+xml",
+      "contentLength": null,
+      "routes": [
+        "/",
+        "/episodes",
+        "/episode/the-future-of-creativity-in-a-digital-world",
+        "/episode/building-ideas-into-successful-businesses",
+        "/episode/lessons-from-failure-growth-and-success",
+        "/episode/finding-purpose-through-creativity-and-passion",
+        "/episode/the-mindset-behind-meaningful-achievements"
+      ]
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae7ff2be86c687666c2a9b5_Icon%20Five.svg",
+      "status": 200,
+      "resourceType": "image",
+      "contentType": "image/svg+xml",
+      "contentLength": null,
+      "routes": [
+        "/",
+        "/episodes",
+        "/episode/the-future-of-creativity-in-a-digital-world",
+        "/episode/building-ideas-into-successful-businesses",
+        "/episode/lessons-from-failure-growth-and-success",
+        "/episode/finding-purpose-through-creativity-and-passion",
+        "/episode/the-mindset-behind-meaningful-achievements"
+      ]
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6add9bfe86ce994badcc7fc2_Micor%20Icon.svg",
+      "status": 200,
+      "resourceType": "image",
+      "contentType": "image/svg+xml",
+      "contentLength": null,
+      "routes": [
+        "/",
+        "/episodes",
+        "/episode/the-future-of-creativity-in-a-digital-world",
+        "/episode/building-ideas-into-successful-businesses",
+        "/episode/lessons-from-failure-growth-and-success",
+        "/episode/finding-purpose-through-creativity-and-passion",
+        "/episode/the-mindset-behind-meaningful-achievements"
+      ]
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6af6ea277677c1a2aa85315d/6af6ec41e44fa3d6464faa1b_Image%20Two.webp",
+      "status": 200,
+      "resourceType": "image",
+      "contentType": "image/webp",
+      "contentLength": "33584",
+      "routes": [
+        "/",
+        "/episodes",
+        "/episode/the-future-of-creativity-in-a-digital-world",
+        "/episode/lessons-from-failure-growth-and-success",
+        "/episode/finding-purpose-through-creativity-and-passion",
+        "/episode/the-mindset-behind-meaningful-achievements"
+      ]
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6af6ea277677c1a2aa85315d/6af6ebf01ff4560a0b5c22e5_One.webp",
+      "status": 200,
+      "resourceType": "image",
+      "contentType": "image/webp",
+      "contentLength": "26942",
+      "routes": [
+        "/",
+        "/episodes",
+        "/episode/building-ideas-into-successful-businesses",
+        "/episode/lessons-from-failure-growth-and-success",
+        "/episode/finding-purpose-through-creativity-and-passion",
+        "/episode/the-mindset-behind-meaningful-achievements"
+      ]
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6af6ea277677c1a2aa85315d/6af6ec68793de0811192bb0a_Three.webp",
+      "status": 200,
+      "resourceType": "image",
+      "contentType": "image/webp",
+      "contentLength": "23842",
+      "routes": [
+        "/",
+        "/episodes",
+        "/episode/the-future-of-creativity-in-a-digital-world",
+        "/episode/building-ideas-into-successful-businesses"
+      ]
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6af6ea277677c1a2aa85315d/6af6ec8c1ac74c6ac69de170_Four.webp",
+      "status": 200,
+      "resourceType": "image",
+      "contentType": "image/webp",
+      "contentLength": "21852",
+      "routes": [
+        "/",
+        "/episodes"
+      ]
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6af6ea277677c1a2aa85315d/6af6eca9855fd406311f6f78_Five.webp",
+      "status": 200,
+      "resourceType": "image",
+      "contentType": "image/webp",
+      "contentLength": "27440",
+      "routes": [
+        "/",
+        "/episodes"
+      ]
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae80478c515c98bc5aac948_Oe.webp",
+      "status": 200,
+      "resourceType": "image",
+      "contentType": "image/webp",
+      "contentLength": "10222",
+      "routes": [
+        "/"
+      ]
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae80479c3d1d1d530727148_Two.webp",
+      "status": 200,
+      "resourceType": "image",
+      "contentType": "image/webp",
+      "contentLength": "10180",
+      "routes": [
+        "/"
+      ]
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae804781fa90828201f6d93_Three.webp",
+      "status": 200,
+      "resourceType": "image",
+      "contentType": "image/webp",
+      "contentLength": "13250",
+      "routes": [
+        "/"
+      ]
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae80478a7cc752ad8228d76_Four.webp",
+      "status": 200,
+      "resourceType": "image",
+      "contentType": "image/webp",
+      "contentLength": "8126",
+      "routes": [
+        "/"
+      ]
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae81368e1b0ba8cd7cba223_Featured%20Image.webp",
+      "status": 200,
+      "resourceType": "image",
+      "contentType": "image/webp",
+      "contentLength": "51372",
+      "routes": [
+        "/"
+      ]
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6af00e26b184b2f5a68beb1c_Image%20Left%20Two.webp",
+      "status": 200,
+      "resourceType": "image",
+      "contentType": "image/webp",
+      "contentLength": "33912",
+      "routes": [
+        "/"
+      ]
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6af00e2cf1f7f9c3e5b0ebee_Image%20Left%20Three.webp",
+      "status": 200,
+      "resourceType": "image",
+      "contentType": "image/webp",
+      "contentLength": "30732",
+      "routes": [
+        "/",
+        "/about"
+      ]
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae81789f56a03d13d5a93e0_Feature%20Box%20Image.webp",
+      "status": 200,
+      "resourceType": "image",
+      "contentType": "image/webp",
+      "contentLength": "9904",
+      "routes": [
+        "/"
+      ]
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6af00cc9afd1b8985f17d659_Image%20Two.webp",
+      "status": 200,
+      "resourceType": "image",
+      "contentType": "image/webp",
+      "contentLength": "7230",
+      "routes": [
+        "/"
+      ]
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6af00cc95db187a49dfa2a13_Image%20Three.webp",
+      "status": 200,
+      "resourceType": "image",
+      "contentType": "image/webp",
+      "contentLength": "9452",
+      "routes": [
+        "/"
+      ]
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6aea94ca6c74c420ea427f05_7b11bcadcdf682c201fea190774855f3_Image%20One.webp",
+      "status": 200,
+      "resourceType": "image",
+      "contentType": "image/webp",
+      "contentLength": "12764",
+      "routes": [
+        "/",
+        "/host"
+      ]
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6aea94c7181bb038bdfda9e9_Image%20Two.webp",
+      "status": 200,
+      "resourceType": "image",
+      "contentType": "image/webp",
+      "contentLength": "13696",
+      "routes": [
+        "/",
+        "/host"
+      ]
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6aea94c3ff3e1acb140b8ed3_Image%20Three.webp",
+      "status": 200,
+      "resourceType": "image",
+      "contentType": "image/webp",
+      "contentLength": "19632",
+      "routes": [
+        "/",
+        "/host"
+      ]
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6aeacc1567ea436a85ae230e_Star%20ICon.svg",
+      "status": 200,
+      "resourceType": "image",
+      "contentType": "image/svg+xml",
+      "contentLength": null,
+      "routes": [
+        "/",
+        "/price"
+      ]
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ad99ddc9291300ea51b384a_Label%20Icon.svg",
+      "status": 200,
+      "resourceType": "image",
+      "contentType": "image/svg+xml",
+      "contentLength": null,
+      "routes": [
+        "/",
+        "/about"
+      ]
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6af950b579c0e4f0e73d7626_Mar%20Bottom.png",
+      "status": 200,
+      "resourceType": "image",
+      "contentType": "image/png",
+      "contentLength": "2863",
+      "routes": [
+        "/",
+        "/about"
+      ]
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6adc3726399c5cc018e98ce4_Sound.svg",
+      "status": 200,
+      "resourceType": "image",
+      "contentType": "image/svg+xml",
+      "contentLength": null,
+      "routes": [
+        "/"
+      ]
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6af950b51224a3892dd7bcf0_Mar%20Top.png",
+      "status": 200,
+      "resourceType": "image",
+      "contentType": "image/png",
+      "contentLength": "2898",
+      "routes": [
+        "/",
+        "/about"
+      ]
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6af831e3b85b58bb9a821f11_d2b95ce9863a2dc60b47302ac5678497_BG%20Image.png",
+      "status": 200,
+      "resourceType": "image",
+      "contentType": "image/png",
+      "contentLength": "114353",
+      "routes": []
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6aea8f6f1c60ec5428bbbcb0_Host%20Bg%20Image.webp",
+      "status": 200,
+      "resourceType": "image",
+      "contentType": "image/webp",
+      "contentLength": "1140",
+      "routes": []
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6aeaca0c24a46ea58e5deffb_Icon%20White.svg",
+      "status": 200,
+      "resourceType": "image",
+      "contentType": "image/svg+xml",
+      "contentLength": null,
+      "routes": [
+        "/",
+        "/price"
+      ]
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6aeacd3dde1d57b95fea8395_Cross%20Icon.svg",
+      "status": 200,
+      "resourceType": "image",
+      "contentType": "image/svg+xml",
+      "contentLength": null,
+      "routes": [
+        "/",
+        "/price"
+      ]
+    },
+    {
+      "url": "https://fonts.googleapis.com/css?family=BBH+Hegarty:400%7CManrope:300,400,500,600",
+      "status": 200,
+      "resourceType": "stylesheet",
+      "contentType": "text/css; charset=utf-8",
+      "contentLength": null,
+      "routes": []
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6af860627ab7472980d10aa1_c7c2a0f4e6acacb2e67e8bff9ef4a2cb_Image%20One.webp",
+      "status": 200,
+      "resourceType": "image",
+      "contentType": "image/webp",
+      "contentLength": "11766",
+      "routes": [
+        "/"
+      ]
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6b05a78522d768ba48597516_podlux-star.svg",
+      "status": 200,
+      "resourceType": "image",
+      "contentType": "image/svg+xml",
+      "contentLength": null,
+      "routes": [
+        "/",
+        "/about"
+      ]
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6aeb4efc970096c683072e01_Qoutation%20Icon.svg",
+      "status": 200,
+      "resourceType": "image",
+      "contentType": "image/svg+xml",
+      "contentLength": null,
+      "routes": [
+        "/",
+        "/about"
+      ]
+    },
+    {
+      "url": "https://challenges.cloudflare.com/turnstile/v0/api.js",
+      "status": 302,
+      "resourceType": "script",
+      "contentType": "",
+      "contentLength": "0",
+      "routes": []
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6aeb4bf54334fe9e041c9a1c_d478111d2a9a3c54f0e95a7d13732bda_Tes%20Image.webp",
+      "status": 200,
+      "resourceType": "image",
+      "contentType": "image/webp",
+      "contentLength": "12536",
+      "routes": [
+        "/"
+      ]
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6aed23fe643e646ea6ddd578_Arrwo%20Icon%20FAQ.svg",
+      "status": 200,
+      "resourceType": "image",
+      "contentType": "image/svg+xml",
+      "contentLength": null,
+      "routes": [
+        "/",
+        "/about",
+        "/episodes",
+        "/host",
+        "/price",
+        "/blog",
+        "/blog/what-weve-learned-along-the-way",
+        "/blog/ideas-that-can-change-your-perspective",
+        "/blog/building-a-podcast-people-remember",
+        "/blog/behind-the-scenes-of-our-podcast",
+        "/blog/lessons-from-our-most-inspiring-guests",
+        "/blog/the-power-of-meaningful-conversations"
+      ]
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6aed2e7b90bb60cd6d90a15b_1f06417d50215286899c9f1f76efd97f_Footer%20Logo%20Icon.svg",
+      "status": 200,
+      "resourceType": "image",
+      "contentType": "image/svg+xml",
+      "contentLength": null,
+      "routes": [
+        "/",
+        "/about",
+        "/episodes",
+        "/host",
+        "/price",
+        "/blog",
+        "/contact",
+        "/instructions",
+        "/style-guide",
+        "/licenses",
+        "/changelog",
+        "/401",
+        "/404",
+        "/episode/the-future-of-creativity-in-a-digital-world",
+        "/episode/building-ideas-into-successful-businesses",
+        "/episode/lessons-from-failure-growth-and-success",
+        "/episode/finding-purpose-through-creativity-and-passion",
+        "/episode/the-mindset-behind-meaningful-achievements",
+        "/blog/what-weve-learned-along-the-way",
+        "/blog/ideas-that-can-change-your-perspective",
+        "/blog/building-a-podcast-people-remember",
+        "/blog/behind-the-scenes-of-our-podcast",
+        "/blog/lessons-from-our-most-inspiring-guests",
+        "/blog/the-power-of-meaningful-conversations"
+      ]
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6b05a78581215f109d4dba16_podlux-arrow-left.svg",
+      "status": 200,
+      "resourceType": "image",
+      "contentType": "image/svg+xml",
+      "contentLength": null,
+      "routes": [
+        "/",
+        "/about"
+      ]
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6b05a785000aec916bd0b4c8_podlux-arrow-right.svg",
+      "status": 200,
+      "resourceType": "image",
+      "contentType": "image/svg+xml",
+      "contentLength": null,
+      "routes": [
+        "/",
+        "/about"
+      ]
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6af8606bfb2e13f8c6203007_e0086893ea240fd920ccd84b6a136224_Image%20Three.webp",
+      "status": 200,
+      "resourceType": "image",
+      "contentType": "image/webp",
+      "contentLength": "11284",
+      "routes": [
+        "/"
+      ]
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6af86067e60d5ea5c447ee2d_6a5a25414e3b41fcec1bbd5ceef7b6d3_Image%20Two.webp",
+      "status": 200,
+      "resourceType": "image",
+      "contentType": "image/webp",
+      "contentLength": "14760",
+      "routes": [
+        "/"
+      ]
+    },
+    {
+      "url": "https://challenges.cloudflare.com/turnstile/v0/g/b9d4778be3d9/api.js",
+      "status": 200,
+      "resourceType": "script",
+      "contentType": "application/javascript; charset=UTF-8",
+      "contentLength": null,
+      "routes": []
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/bbhhegarty/v1/yYLt0hbb_dvjg8talgb5vAHW8NY.woff2",
+      "status": 200,
+      "resourceType": "font",
+      "contentType": "font/woff2",
+      "contentLength": "10420",
+      "routes": []
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/manrope/v23/xn7gYHE41ni1AdIRggexSg.woff2",
+      "status": 200,
+      "resourceType": "font",
+      "contentType": "font/woff2",
+      "contentLength": "24532",
+      "routes": []
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/js/webflow.f0659e92.c871af3e8c0c0052.js",
+      "status": 200,
+      "resourceType": "script",
+      "contentType": "text/javascript",
+      "contentLength": null,
+      "routes": []
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6af4004486ed7e29e8dbf642_Card%20Icon%20Three.svg",
+      "status": 200,
+      "resourceType": "image",
+      "contentType": "image/svg+xml",
+      "contentLength": null,
+      "routes": [
+        "/about"
+      ]
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6af3fe82ecc9702c7a097e53_Card%20Icon.svg",
+      "status": 200,
+      "resourceType": "image",
+      "contentType": "image/svg+xml",
+      "contentLength": null,
+      "routes": [
+        "/about"
+      ]
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6af3fa4dc140a5e0d98307cb_About%20Banner%20Image.webp",
+      "status": 200,
+      "resourceType": "image",
+      "contentType": "image/webp",
+      "contentLength": "116340",
+      "routes": [
+        "/about"
+      ]
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6af40049364465a1feb2a7bd_Card%20Icon%20Two.svg",
+      "status": 200,
+      "resourceType": "image",
+      "contentType": "image/svg+xml",
+      "contentLength": null,
+      "routes": [
+        "/about"
+      ]
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6b05a785000aec916bd0b4db_podlux-feature-award.svg",
+      "status": 200,
+      "resourceType": "image",
+      "contentType": "image/svg+xml",
+      "contentLength": null,
+      "routes": [
+        "/about"
+      ]
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6b05a785000aec916bd0b4fe_podlux-feature-users.svg",
+      "status": 200,
+      "resourceType": "image",
+      "contentType": "image/svg+xml",
+      "contentLength": null,
+      "routes": [
+        "/about"
+      ]
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6b05a78574f7c6eeee60aa13_podlux-feature-shield.svg",
+      "status": 200,
+      "resourceType": "image",
+      "contentType": "image/svg+xml",
+      "contentLength": null,
+      "routes": [
+        "/about"
+      ]
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6af53f87644a6e1125d6927a_Journy%20Image.webp",
+      "status": 200,
+      "resourceType": "image",
+      "contentType": "image/webp",
+      "contentLength": "28050",
+      "routes": [
+        "/about"
+      ]
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6af54be6f1a1c823365d2c43_aca41be7e27f32324d31642474eba9a2_Image%20Three.png",
+      "status": 200,
+      "resourceType": "image",
+      "contentType": "image/png",
+      "contentLength": "5663",
+      "routes": [
+        "/about"
+      ]
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6af542ce47907d0f958c334f_64e660ac0c1b9f6347911f2d867813f5_Image%20Two.png",
+      "status": 200,
+      "resourceType": "image",
+      "contentType": "image/png",
+      "contentLength": "5418",
+      "routes": [
+        "/about"
+      ]
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6af54be274e47a86a258720d_818ff6d9e43166ad967b7d8299d96a61_Image%20Four.png",
+      "status": 200,
+      "resourceType": "image",
+      "contentType": "image/png",
+      "contentLength": "5515",
+      "routes": [
+        "/about"
+      ]
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6af542d2a8806f8d35025215_e1da37a2a89952184251c1d7b3247054_Imgae%20One.png",
+      "status": 200,
+      "resourceType": "image",
+      "contentType": "image/png",
+      "contentLength": "5256",
+      "routes": [
+        "/about"
+      ]
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6af54bd9ee940d6959fcd21e_c2218402da36ebb4a7a8ea51210c4fde_Image%20Six.png",
+      "status": 200,
+      "resourceType": "image",
+      "contentType": "image/png",
+      "contentLength": "5719",
+      "routes": [
+        "/about"
+      ]
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6af54bdff1a1c823365d2b19_ace11ce3d9cb4b94db362ba39fe8c5e6_Image%20Five.png",
+      "status": 200,
+      "resourceType": "image",
+      "contentType": "image/png",
+      "contentLength": "5786",
+      "routes": [
+        "/about"
+      ]
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/js/webflow.9ac65676.f636b8ce70d53630.js",
+      "status": 200,
+      "resourceType": "script",
+      "contentType": "text/javascript",
+      "contentLength": null,
+      "routes": []
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6aea94bfeb0b756185b50d50_Image%20Four.webp",
+      "status": 200,
+      "resourceType": "image",
+      "contentType": "image/webp",
+      "contentLength": "12536",
+      "routes": [
+        "/host"
+      ]
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6afd94d4974cf9bcd47268b0_Jhon.png",
+      "status": 200,
+      "resourceType": "image",
+      "contentType": "image/png",
+      "contentLength": "108160",
+      "routes": [
+        "/host"
+      ]
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6afaa0de8c7f75cb7d1128e2_Lou%20Image.png",
+      "status": 200,
+      "resourceType": "image",
+      "contentType": "image/png",
+      "contentLength": "112365",
+      "routes": [
+        "/host"
+      ]
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/js/webflow.5c40f8b0.d3be5df2eabb64de.js",
+      "status": 200,
+      "resourceType": "script",
+      "contentType": "text/javascript",
+      "contentLength": null,
+      "routes": []
+    },
+    {
+      "url": "blob:https://challenges.cloudflare.com/9786f1d1-b325-4316-a687-e3135e3a77ed",
+      "status": 200,
+      "resourceType": "script",
+      "contentType": "text/javascript",
+      "contentLength": "368",
+      "routes": []
+    },
+    {
+      "url": "https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/ci/a60ff9c54d1cdb90/1795770374771/CikP_Zr7zCqjuC14kmeOamByEkGLqHSWgegiKfUDXvBmguPgNPv0rKPvUABaXRWnIRs66rFXPV_GmTYWcnC3apT0DMs3uWKkCCMzAHYh_jL57q0EvFDWmRmemDvjkt2G-stElLui2BKBr05qQp6QqGv72RyfFXAnvUO_aN21-zWCLyxhNw2TBTU1QuaWHObwKdLuQ0tqP2jBm98AOXm3TuVUoDF9GksKPgS1c32cXlA7yBaLW3Gin5m7_ZnEvK5XLcfTfEkTu6LglmkDfncHA8KgnQf3_k481bbfoIRu-am2dIPThJ1jONic9uP5z3nn_iGIwm3iVGeXE-eaMj8sSLV_CQDzr6Djsx7ck8bVfKCHnAA_RZdJEx88-k0_tbDjFrikQdgOfS5OYu5v4L2G4qlzo6J53XR5imPTSrFqQlmz2v8B0mZFee0ZrBct3MZgp6JjUPb5cYdEawAbklfndkCyjqX5JQ_-imxVlNoV8BdVGmsTspyvxwiauiCg6S_PF9NS40f4VGm6OuQFNuUcMv90HqHrNpBAtOyyKpfX80gHbiyvDNHUXB4VSqn_0LkqKJMI2VhoGmkiQUvM",
+      "status": 200,
+      "resourceType": "image",
+      "contentType": "image/png",
+      "contentLength": "620",
+      "routes": []
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/js/webflow.51f5872f.6f79ec2d70555d14.js",
+      "status": 200,
+      "resourceType": "script",
+      "contentType": "text/javascript",
+      "contentLength": null,
+      "routes": []
+    },
+    {
+      "url": "blob:https://challenges.cloudflare.com/34bffc99-867a-4798-b2d8-3980603e71c8",
+      "status": 200,
+      "resourceType": "script",
+      "contentType": "text/javascript",
+      "contentLength": "368",
+      "routes": []
+    },
+    {
+      "url": "https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/ci/a60ff9f15bbbdb90/1795770381385/CoA7fG2vxrSrVzVe3TWmDgKt9EPlVWRBsdH5AKgaTr0yNwKsgDhYFr8P_qE128mFJZtqOFkyUkceR3aPxYuE_Agi2QD8Sk291ZLGeaSErmX0uIFf4PrgfrxOUKoOlpj5JKNmV1YfsDDcPysoKuNlqgskRcPyPUX0WlKHKxvy2pT_rZ2Zb9lkrr_mbO9-A06GKeEdQYXJOgvhtYjmWfTcO1Z2thCK3lv7o8PSHtVZ_yAWfYUO8l3tn4j9_C7sQwarn7Z86yhtSKfruZM_IvOgKwVuXkWXl-030Jp9PohxfyBbddYaCjaO9z03m1smwV0KInZXhoInlsWe8THGfshNxGIk1PUe-dIYVD8dTRw25gH3M2hx4j4CUSfvaW-VCsFws3U-vAhFmcTmmsOAEDLiWRmS9hSwJ3Q6ioz1pW1pQCAMSyXuDIezNuryBUFJzl7isibAVKrUB45kZB-PUtwftrVgd9vdrZw_hyE7v2ZuU0S4LB0OtJB7DFOE4yodB0WZXEjAnfnrnZh7q-tvZ1Wy9vCNmlslVeroY0JEHGartzSLYWjNLAZ8h-8tamdwTWcRr3nnFtlmuf9HU8fsTw",
+      "status": 200,
+      "resourceType": "image",
+      "contentType": "image/png",
+      "contentLength": "5600",
+      "routes": []
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/js/webflow.a8320fef.64963d289526359d.js",
+      "status": 200,
+      "resourceType": "script",
+      "contentType": "text/javascript",
+      "contentLength": null,
+      "routes": []
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6af6ea277677c1a2aa85315d/6af70a3ef6467d07c3b8fcc9_Blog%20Six.webp",
+      "status": 200,
+      "resourceType": "image",
+      "contentType": "image/webp",
+      "contentLength": "20666",
+      "routes": [
+        "/blog"
+      ]
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6af6ea277677c1a2aa85315d/6af709d93020f144022a8584_Blog%20FIve.webp",
+      "status": 200,
+      "resourceType": "image",
+      "contentType": "image/webp",
+      "contentLength": "17078",
+      "routes": [
+        "/blog"
+      ]
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6af6ea277677c1a2aa85315d/6af709a4d81aef46cbac1551_Blog%20Four.webp",
+      "status": 200,
+      "resourceType": "image",
+      "contentType": "image/webp",
+      "contentLength": "26110",
+      "routes": [
+        "/blog"
+      ]
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6af6ea277677c1a2aa85315d/6af707ed794f66222ebd2a1f_Blog%20One.webp",
+      "status": 200,
+      "resourceType": "image",
+      "contentType": "image/webp",
+      "contentLength": "17912",
+      "routes": [
+        "/blog"
+      ]
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6af6ea277677c1a2aa85315d/6af70930b96dbab9e878e6fc_Blog%20Two.webp",
+      "status": 200,
+      "resourceType": "image",
+      "contentType": "image/webp",
+      "contentLength": "7302",
+      "routes": [
+        "/blog"
+      ]
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6af6ea277677c1a2aa85315d/6af7097098628af79b8f882d_Blog%20Three.webp",
+      "status": 200,
+      "resourceType": "image",
+      "contentType": "image/webp",
+      "contentLength": "13746",
+      "routes": [
+        "/blog"
+      ]
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/js/webflow.49ba4e54.6eb341816c1d6442.js",
+      "status": 200,
+      "resourceType": "script",
+      "contentType": "text/javascript",
+      "contentLength": null,
+      "routes": []
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6af72ec8d85f9337c935638c_Contact%20Banner%20Image.webp",
+      "status": 200,
+      "resourceType": "image",
+      "contentType": "image/webp",
+      "contentLength": "26604",
+      "routes": [
+        "/contact"
+      ]
+    },
+    {
+      "url": "blob:https://challenges.cloudflare.com/d8e91566-4ccb-4e9f-9270-a13dbf5d5bca",
+      "status": 200,
+      "resourceType": "script",
+      "contentType": "text/javascript",
+      "contentLength": "368",
+      "routes": []
+    },
+    {
+      "url": "https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/ci/a60ffa370cf8db90/1795770392528/CquMuf0C_3CIP8QesleJHc2hMAMpB5RBRDdKv5bG3Xz9RTjZjH-w4dzxzYXw7KFWrbb5PS-BrYJKkX83V_VsY-EPQzFmGsFUsZYmQZoQBhGpPirZ_VNfatA-eGSqimIPaLdr9EKcMP8i-wUIs-FPJVl8CVpI0fmT-OtUD88awnnOo_lYw8hyuSghtbCUjFS4w2g3luzMUWRD9JN2mE2XAMOwh8M5V4ivesp-bePZCoKiHRsG_AkWKyXd-VWo7bKbyy0mBtucaYkzkinyNWSqGswsE8fabuYehxzZFt2-i2170BlemN-hirv5knP3ue5izjRp0cF7-DjxAkZdgjRwRK7wlKFzpWG9djz0a170ftlvNel20vc51_eSsONDXeEmD82wtcepu78AsH_VCnRAsfPoX5ywSkWkbxHIOUOKaBL3dOK34_37OUAPgBtKmtNwidBzDPoLoLaHAcN8QFDKwr8coxx2D0_pTNwhlduREjp7ZyH5q8O3YFJR90o3T3ixh9mQMA61v3FTF5a8ssrcjlNbJ5pck8L2RT3OAapgHVQw3kzFNdjTyswv4-j0kfHj5r_QppFwoTOidX49g2DgIQ",
+      "status": 200,
+      "resourceType": "image",
+      "contentType": "image/png",
+      "contentLength": "3216",
+      "routes": []
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/js/webflow.86d37ce6.eecb0fa0882ff27d.js",
+      "status": 200,
+      "resourceType": "script",
+      "contentType": "text/javascript",
+      "contentLength": null,
+      "routes": []
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/js/webflow.ca420b25.0d5b7bd31d371c4e.js",
+      "status": 200,
+      "resourceType": "script",
+      "contentType": "text/javascript",
+      "contentLength": null,
+      "routes": []
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6af7dc4fb85b58bb9a78a94f_Podlux.webp",
+      "status": 200,
+      "resourceType": "image",
+      "contentType": "image/webp",
+      "contentLength": "574",
+      "routes": [
+        "/style-guide"
+      ]
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/js/webflow.87a343d2.c760a9328d9fbbce.js",
+      "status": 200,
+      "resourceType": "script",
+      "contentType": "text/javascript",
+      "contentLength": null,
+      "routes": []
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/js/webflow.900b3522.14806ce2f8842802.js",
+      "status": 200,
+      "resourceType": "script",
+      "contentType": "text/javascript",
+      "contentLength": null,
+      "routes": []
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/js/webflow.4c489600.3cd0ba1fc4b44194.js",
+      "status": 200,
+      "resourceType": "script",
+      "contentType": "text/javascript",
+      "contentLength": null,
+      "routes": []
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6af7f1e500c4433bf924e0e1_Lock%20Icon.webp",
+      "status": 200,
+      "resourceType": "image",
+      "contentType": "image/webp",
+      "contentLength": "1032",
+      "routes": [
+        "/401"
+      ]
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/js/webflow.b6da8877.c2babfbd0cf37ad2.js",
+      "status": 200,
+      "resourceType": "script",
+      "contentType": "text/javascript",
+      "contentLength": null,
+      "routes": []
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6af7eb8561ae74f71bee12a7_White%20Icon%20Item.png",
+      "status": 200,
+      "resourceType": "image",
+      "contentType": "image/png",
+      "contentLength": "397",
+      "routes": [
+        "/episode/the-future-of-creativity-in-a-digital-world",
+        "/episode/building-ideas-into-successful-businesses",
+        "/episode/lessons-from-failure-growth-and-success",
+        "/episode/finding-purpose-through-creativity-and-passion",
+        "/episode/the-mindset-behind-meaningful-achievements"
+      ]
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6af7eb23c7280f9ee2c794c7_Time%20Icon.png",
+      "status": 200,
+      "resourceType": "image",
+      "contentType": "image/png",
+      "contentLength": "311",
+      "routes": [
+        "/episode/the-future-of-creativity-in-a-digital-world",
+        "/episode/building-ideas-into-successful-businesses",
+        "/episode/lessons-from-failure-growth-and-success",
+        "/episode/finding-purpose-through-creativity-and-passion",
+        "/episode/the-mindset-behind-meaningful-achievements"
+      ]
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/js/webflow.e0bac95c.35d2c76b57fd927a.js",
+      "status": 200,
+      "resourceType": "script",
+      "contentType": "text/javascript",
+      "contentLength": null,
+      "routes": []
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6af6ea277677c1a2aa85315d/6af7ee3feae56f54a599d5cc_Epi%20One.webp",
+      "status": 200,
+      "resourceType": "image",
+      "contentType": "image/webp",
+      "contentLength": "59528",
+      "routes": [
+        "/episode/the-future-of-creativity-in-a-digital-world"
+      ]
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6af6ea277677c1a2aa85315d/6af7ee1b1224a3892dac4783_Epi%20Two.webp",
+      "status": 200,
+      "resourceType": "image",
+      "contentType": "image/webp",
+      "contentLength": "36772",
+      "routes": [
+        "/episode/building-ideas-into-successful-businesses"
+      ]
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6af6ea277677c1a2aa85315d/6af7ee0e78008228b62e4c83_Epid%20Three.webp",
+      "status": 200,
+      "resourceType": "image",
+      "contentType": "image/webp",
+      "contentLength": "23176",
+      "routes": [
+        "/episode/lessons-from-failure-growth-and-success"
+      ]
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6af6ea277677c1a2aa85315d/6af7edff56e6ddc7453141b8_Epi%20Four.webp",
+      "status": 200,
+      "resourceType": "image",
+      "contentType": "image/webp",
+      "contentLength": "24106",
+      "routes": [
+        "/episode/finding-purpose-through-creativity-and-passion"
+      ]
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6af6ea277677c1a2aa85315d/6af7edd0c154f2a749e2fa7b_Epi%20Five.webp",
+      "status": 200,
+      "resourceType": "image",
+      "contentType": "image/webp",
+      "contentLength": "25774",
+      "routes": [
+        "/episode/the-mindset-behind-meaningful-achievements"
+      ]
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6af6ea277677c1a2aa85315d/6af70a83168a74e89fe6ceec_Banner%20Six.webp",
+      "status": 200,
+      "resourceType": "image",
+      "contentType": "image/webp",
+      "contentLength": "56938",
+      "routes": [
+        "/blog/what-weve-learned-along-the-way"
+      ]
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/js/webflow.dbae04ce.cec6482d82f5e7ab.js",
+      "status": 200,
+      "resourceType": "script",
+      "contentType": "text/javascript",
+      "contentLength": null,
+      "routes": []
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6af6ea277677c1a2aa85315d/6afd9c9c8426cd4eaebd1783_One-p-500.jpeg",
+      "status": 200,
+      "resourceType": "image",
+      "contentType": "image/jpeg",
+      "contentLength": "36659",
+      "routes": [
+        "/blog/what-weve-learned-along-the-way"
+      ]
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6af6ea277677c1a2aa85315d/6af70866ebfd079082887765_Rich%20Image.webp",
+      "status": 200,
+      "resourceType": "image",
+      "contentType": "image/webp",
+      "contentLength": "12048",
+      "routes": [
+        "/blog/what-weve-learned-along-the-way",
+        "/blog/ideas-that-can-change-your-perspective",
+        "/blog/building-a-podcast-people-remember",
+        "/blog/behind-the-scenes-of-our-podcast",
+        "/blog/lessons-from-our-most-inspiring-guests",
+        "/blog/the-power-of-meaningful-conversations"
+      ]
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6af6ea277677c1a2aa85315d/6afd9d413f5e3f89c7bfe383_Two-p-500.jpeg",
+      "status": 200,
+      "resourceType": "image",
+      "contentType": "image/jpeg",
+      "contentLength": "37872",
+      "routes": [
+        "/blog/ideas-that-can-change-your-perspective"
+      ]
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6af6ea277677c1a2aa85315d/6af709e4d113813d628d4af4_Banner%20Five.webp",
+      "status": 200,
+      "resourceType": "image",
+      "contentType": "image/webp",
+      "contentLength": "45018",
+      "routes": [
+        "/blog/ideas-that-can-change-your-perspective"
+      ]
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6af6ea277677c1a2aa85315d/6af709add113813d628d2f6d_Banner%20Four.webp",
+      "status": 200,
+      "resourceType": "image",
+      "contentType": "image/webp",
+      "contentLength": "78200",
+      "routes": [
+        "/blog/building-a-podcast-people-remember"
+      ]
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6af6ea277677c1a2aa85315d/6afd9d75b868c7a33cc002a5_Three-p-500.jpeg",
+      "status": 200,
+      "resourceType": "image",
+      "contentType": "image/jpeg",
+      "contentLength": "31321",
+      "routes": [
+        "/blog/building-a-podcast-people-remember"
+      ]
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6af6ea277677c1a2aa85315d/6afd9d8b6b27b040702f0a5c_Four-p-500.jpeg",
+      "status": 200,
+      "resourceType": "image",
+      "contentType": "image/jpeg",
+      "contentLength": "32994",
+      "routes": [
+        "/blog/behind-the-scenes-of-our-podcast"
+      ]
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6af6ea277677c1a2aa85315d/6af70979ccd067747862b9f7_Banner%20Three.webp",
+      "status": 200,
+      "resourceType": "image",
+      "contentType": "image/webp",
+      "contentLength": "28086",
+      "routes": [
+        "/blog/behind-the-scenes-of-our-podcast"
+      ]
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6af6ea277677c1a2aa85315d/6af7093bfa9846b5cfd9cb66_Banner%20Tw.webp",
+      "status": 200,
+      "resourceType": "image",
+      "contentType": "image/webp",
+      "contentLength": "13584",
+      "routes": [
+        "/blog/lessons-from-our-most-inspiring-guests"
+      ]
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6af6ea277677c1a2aa85315d/6afd9d9e8426cd4eaebd8828_Five-p-500.jpeg",
+      "status": 200,
+      "resourceType": "image",
+      "contentType": "image/jpeg",
+      "contentLength": "30439",
+      "routes": [
+        "/blog/lessons-from-our-most-inspiring-guests"
+      ]
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6af6ea277677c1a2aa85315d/6af70803f858f3ee967f6b7b_Banner%20One.webp",
+      "status": 200,
+      "resourceType": "image",
+      "contentType": "image/webp",
+      "contentLength": "50160",
+      "routes": [
+        "/blog/the-power-of-meaningful-conversations"
+      ]
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6af6ea277677c1a2aa85315d/6afd9db1974cf9bcd4775271_Six-p-500.jpeg",
+      "status": 200,
+      "resourceType": "image",
+      "contentType": "image/jpeg",
+      "contentLength": "38299",
+      "routes": [
+        "/blog/the-power-of-meaningful-conversations"
+      ]
+    },
+    {
+      "url": "blob:https://challenges.cloudflare.com/1e4c0c3a-11a6-4782-a87f-5550386dba9f",
+      "status": 200,
+      "resourceType": "script",
+      "contentType": "text/javascript",
+      "contentLength": "368",
+      "routes": []
+    },
+    {
+      "url": "https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/ci/a60ffcc0cca47fdd/1795770496748/Cs7-rtDlTGn3tC74vFZ-r70SeAKYvPXE-Uylyy8aUj3EW5u2sF83zP8o1SyPaR8ATImq6bsPAS4NanSJJhXUACFxhW8J6uPMpoisI6DPiQiNU8aJVRNjvB2NweQmeU2Vyz1kr3Q6Q-Dxcffsoh8yczD29v_Uo5GPTeDwUxcg0ZFc3iBRI6xMrAsXJp68yJQEZu9KpCVogSolvpEKwEJZ2-J0VgEv4wUZ_g6QV_nbqsgFYx8Q02Cs3FRcAFkeu44ted-rXfeuswg0Hxl-YXFtfAyeFJdv6gvY3rr99l-G5pxa05o1Tw20UTGliJ8oRQoy8mqmgTXjM2hYtkIYJCmgeIQ0Tm6WjfFVMpeutNCrYTT85Lu05A9Q-lzuCkNFr9yfpIWQL17dcHGzHAdfAb14gTlSC4sK2HcO_VWq5sN50xgt2PE7CFkZK4_VdtjpkpvvikooJxkAIDWrP-813b2zJKpmHwrQb4KhwVbCh6alDjv4P7mHVdiyizmFjfvRl4ZbvmP6-lm5WHScfso0fOWpxOFcIQ-bMdH8UQgeeNnQ8xMOzTPRkKwWc0CrH5IhtJjL51Jk_qE6eCzSbgQQ2g",
+      "status": 200,
+      "resourceType": "image",
+      "contentType": "image/png",
+      "contentLength": "2960",
+      "routes": []
+    },
+    {
+      "url": "blob:https://challenges.cloudflare.com/90eaef3d-0af1-4abb-b010-5b2e485df4ff",
+      "status": 200,
+      "resourceType": "script",
+      "contentType": "text/javascript",
+      "contentLength": "368",
+      "routes": []
+    },
+    {
+      "url": "blob:https://challenges.cloudflare.com/dbdca76e-eac7-4086-b1b8-de19a9b506df",
+      "status": 200,
+      "resourceType": "script",
+      "contentType": "text/javascript",
+      "contentLength": "368",
+      "routes": []
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6af3fa4dc140a5e0d98307cb_About%20Banner%20Image-p-800.webp",
+      "status": 200,
+      "resourceType": "image",
+      "contentType": "image/webp",
+      "contentLength": "20610",
+      "routes": []
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6af72ec8d85f9337c935638c_Contact%20Banner%20Image-p-800.webp",
+      "status": 200,
+      "resourceType": "image",
+      "contentType": "image/webp",
+      "contentLength": "14278",
+      "routes": []
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ad6cf0266a4025030c7863a_Round%20Box-p-500.png",
+      "status": 200,
+      "resourceType": "image",
+      "contentType": "image/png",
+      "contentLength": "26134",
+      "routes": []
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ad6cf6a13e26881c04f9d70_Micor-p-500.webp",
+      "status": 200,
+      "resourceType": "image",
+      "contentType": "image/webp",
+      "contentLength": "21656",
+      "routes": []
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6adc349fa79153ce7b3a63ec_Banner%20Image-p-500.webp",
+      "status": 200,
+      "resourceType": "image",
+      "contentType": "image/webp",
+      "contentLength": "15210",
+      "routes": []
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6ae81368e1b0ba8cd7cba223_Featured%20Image-p-500.webp",
+      "status": 200,
+      "resourceType": "image",
+      "contentType": "image/webp",
+      "contentLength": "36386",
+      "routes": []
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6af00e26b184b2f5a68beb1c_Image%20Left%20Two-p-500.webp",
+      "status": 200,
+      "resourceType": "image",
+      "contentType": "image/webp",
+      "contentLength": "28634",
+      "routes": []
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6af00e2cf1f7f9c3e5b0ebee_Image%20Left%20Three-p-500.webp",
+      "status": 200,
+      "resourceType": "image",
+      "contentType": "image/webp",
+      "contentLength": "25092",
+      "routes": []
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6af860627ab7472980d10aa1_c7c2a0f4e6acacb2e67e8bff9ef4a2cb_Image%20One-p-500.webp",
+      "status": 200,
+      "resourceType": "image",
+      "contentType": "image/webp",
+      "contentLength": "11022",
+      "routes": []
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6af8606bfb2e13f8c6203007_e0086893ea240fd920ccd84b6a136224_Image%20Three-p-500.webp",
+      "status": 200,
+      "resourceType": "image",
+      "contentType": "image/webp",
+      "contentLength": "10978",
+      "routes": []
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6af86067e60d5ea5c447ee2d_6a5a25414e3b41fcec1bbd5ceef7b6d3_Image%20Two-p-500.webp",
+      "status": 200,
+      "resourceType": "image",
+      "contentType": "image/webp",
+      "contentLength": "11420",
+      "routes": []
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6aeb4bf54334fe9e041c9a1c_d478111d2a9a3c54f0e95a7d13732bda_Tes%20Image-p-500.webp",
+      "status": 200,
+      "resourceType": "image",
+      "contentType": "image/webp",
+      "contentLength": "11802",
+      "routes": []
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6af53f87644a6e1125d6927a_Journy%20Image-p-500.webp",
+      "status": 200,
+      "resourceType": "image",
+      "contentType": "image/webp",
+      "contentLength": "25300",
+      "routes": []
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6af3fa4dc140a5e0d98307cb_About%20Banner%20Image-p-500.webp",
+      "status": 200,
+      "resourceType": "image",
+      "contentType": "image/webp",
+      "contentLength": "11686",
+      "routes": []
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6af6ea277677c1a2aa85315d/6af709a4d81aef46cbac1551_Blog%20Four-p-500.webp",
+      "status": 200,
+      "resourceType": "image",
+      "contentType": "image/webp",
+      "contentLength": "23720",
+      "routes": []
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6af6ea277677c1a2aa85315d/6af70a3ef6467d07c3b8fcc9_Blog%20Six-p-500.webp",
+      "status": 200,
+      "resourceType": "image",
+      "contentType": "image/webp",
+      "contentLength": "19482",
+      "routes": []
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6af72ec8d85f9337c935638c_Contact%20Banner%20Image-p-500.webp",
+      "status": 200,
+      "resourceType": "image",
+      "contentType": "image/webp",
+      "contentLength": "7536",
+      "routes": []
+    }
+  ]
+}

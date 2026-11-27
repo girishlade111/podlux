@@ -1,0 +1,49 @@
+{
+  "title": "Contact - Podlux - Webflow HTML website template",
+  "sections": [
+    {
+      "index": 0,
+      "className": "page-wrapper",
+      "textLen": 608,
+      "textPreview": "About usPodcastsHostPricingBlogBook a CallAbout usPodcastsHostPricingBlogBook a CallContact UsI will be in touch within the next 24 hours!Name *Email *Phone *Subject *Select ServicePodcast ProductionA"
+    },
+    {
+      "index": 1,
+      "className": "",
+      "textLen": 0,
+      "textPreview": ""
+    },
+    {
+      "index": 2,
+      "className": "",
+      "textLen": 0,
+      "textPreview": ""
+    }
+  ],
+  "episodes": [],
+  "hosts": [],
+  "pricing": [],
+  "faqs": [],
+  "blogs": [],
+  "testimonials": [],
+  "featured": [],
+  "richHtml": {
+    "episodeDetail": null,
+    "blogDetail": null,
+    "instructions": null,
+    "licenses": null,
+    "changelog": null,
+    "styleGuide": null,
+    "aboutHero": null,
+    "aboutInfo": null,
+    "aboutFeather": null,
+    "aboutJourney": null,
+    "contact": "<div class=\"container\"><div class=\"contact-layout\"><div class=\"contact-label-title-wrap\" style=\"translate: none; rotate: none; scale: none; transform: translate3d(0px, 0%, 0px); opacity: 1;\"><div class=\"contact-label-title-box\"><div class=\"episod-lable-wrap\"><div class=\"box none\"></div><h1 class=\"page-title text-center\">Contact Us</h1></div><div class=\"contact-title\">I will be in touch within the next 24 hours!</div></div><div class=\"contact-banner-image\"><img src=\"https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6af72ec8d85f9337c935638c_Contact%20Banner%20Image.webp\" loading=\"eager\" width=\"1336\" height=\"551\" alt=\"Smartphone with a headphone icon on the screen lying on a surface next to a coiled audio cable and a connector jack plugged into a device.\" srcset=\"https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6af72ec8d85f9337c935638c_Contact%20Banner%20Image-p-500.webp 500w, https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6af72ec8d85f9337c935638c_Contact%20Banner%20Image-p-800.webp 800w, https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6af72ec8d85f9337c935638c_Contact%20Banner%20Image-p-1080.webp 1080w, https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6af72ec8d85f9337c935638c_Contact%20Banner%20Image.webp 1336w\" sizes=\"(max-width: 1336px) 100vw, 1336px\" class=\"contact-image\"></div></div><div class=\"contact-form-wrap\" style=\"translate: none; rotate: none; scale: none; transform: translate3d(0px, 0%, 0px); opacity: 1;\"><div class=\"contact-form w-form w-form-loading\"><form id=\"wf-form-Contact-Form\" name=\"wf-form-Contact-Form\" data-name=\"Contact Form\" method=\"get\" class=\"form\" data-wf-page-id=\"6aef1619fc8446b6cc3e88ad\" data-wf-element-id=\"845de632-df09-7b01-326b-c64e0887b486\" data-turnstile-sitekey=\"0x4AAAAAAAQTptj2So4dx43e\" aria-label=\"Contact Form\"><div class=\"input-info-wrap\"><label for=\"name\" class=\"input-label\">Name *</label><input class=\"input-field w-input\" maxlength=\"256\" name=\"name\" data-name=\"Name\" placeholder=\"Enter your name\" type=\"text\" id=\"name\" required=\"\"></div><div class=\"grid\"><div class=\"grid-item\"><label for=\"email\" class=\"input-label\">Email *</label><input class=\"input-field w-input\" maxlength=\"256\" name=\"email\" data-name=\"Email\" placeholder=\"Enter email address\" type=\"email\" id=\"email\" required=\"\"></div><div class=\"grid-item\"><label for=\"Phone\" class=\"input-label\">Phone *</label><input class=\"input-field w-input\" maxlength=\"256\" name=\"Phone\" data-name=\"Phone\" placeholder=\"Enter phone number\" type=\"tel\" id=\"Phone\" required=\"\"></div></div><div class=\"input-info-wrap\"><label for=\"Service\" class=\"input-label\">Subject *</label><div class=\"input-field select\"><select id=\"Service\" name=\"Service\" data-name=\"Service\" class=\"select-field w-select\"><option value=\"\">Select Service</option><option value=\"First\">Podcast Production</option><option value=\"Second\">Audio Editing &amp; Mixing</option><option value=\"Third\">Podcast Content Strategy</option></select></div></div><div class=\"input-info-wrap\"><label for=\"Message\" class=\"input-label\">Message *</label><textarea placeholder=\"Example Text\" maxlength=\"5000\" id=\"Message\" name=\"Message\" data-name=\"Message\" class=\"message-box w-input\"></textarea></div><input type=\"submit\" data-wait=\"Please wait...\" class=\"submit-button w-button w-form-loading\" value=\"Submit message\" disabled=\"\"><div><div><input type=\"hidden\" name=\"cf-turnstile-response\" id=\"cf-chl-widget-vcklz_response\"></div></div></form><div class=\"success-message-contact w-form-done\" tabindex=\"-1\" role=\"region\" aria-label=\"Contact Form success\"><div class=\"sucess-text\">Your submission is complete. We appreciate your interest!</div></div><div class=\"error-message-two w-form-fail\" tabindex=\"-1\" role=\"region\" aria-label=\"Contact Form failure\"><div class=\"error-text\">Unable to submit your request. Please try again.</div></div></div></div></div></div>",
+    "homeHero": null,
+    "homeAbout": null,
+    "homeMarquee": null,
+    "homeGallery": null,
+    "homeNewsletter": null,
+    "footer": "<div class=\"container\"><div class=\"footer-layout\" style=\"translate: none; rotate: none; scale: none; transform: translate3d(0px, 0%, 0px); opacity: 1;\"><div class=\"footer-menu-item-list\"><div class=\"footer-menu-item one\"><div class=\"footer-menu-box\"><div class=\"footer-menu-title\">Main Pages</div><div class=\"footer-menu-list\"><a href=\"/\" class=\"menu-item w-inline-block\"><div class=\"menu-link two\">Home</div><div class=\"menu-line two\" style=\"width: 0%;\"></div></a><a href=\"/about\" class=\"menu-item w-inline-block\"><div class=\"menu-link two\">About us</div><div class=\"menu-line two\" style=\"width: 0%;\"></div></a><a href=\"/episodes\" class=\"menu-item w-inline-block\"><div class=\"menu-link two\">Podcasts</div><div class=\"menu-line two\" style=\"width: 0%;\"></div></a><a href=\"/host\" class=\"menu-item w-inline-block\"><div class=\"menu-link two\">Host</div><div class=\"menu-line two\" style=\"width: 0%;\"></div></a><a href=\"/instructions\" class=\"menu-item w-inline-block\"><div class=\"menu-link two\">Instructions</div><div class=\"menu-line two\" style=\"width: 0%;\"></div></a></div></div></div><div class=\"footer-menu-item two\"><div class=\"footer-menu-box\"><div class=\"footer-menu-title\">Other Pages</div><div class=\"footer-menu-list\"><a href=\"/style-guide\" class=\"menu-item w-inline-block\"><div class=\"menu-link two\">Style Guide</div><div class=\"menu-line two\" style=\"width: 0%;\"></div></a><a href=\"/licenses\" class=\"menu-item w-inline-block\"><div class=\"menu-link two\">License</div><div class=\"menu-line two\" style=\"width: 0%;\"></div></a><a href=\"/changelog\" class=\"menu-item w-inline-block\"><div class=\"menu-link two\">Changelog</div><div class=\"menu-line two\" style=\"width: 0%;\"></div></a><a href=\"/401\" class=\"menu-item w-inline-block\"><div class=\"menu-link two\">Password Protection</div><div class=\"menu-line two\" style=\"width: 0%;\"></div></a><a href=\"/404\" class=\"menu-item w-inline-block\"><div class=\"menu-link two\">404</div><div class=\"menu-line two\" style=\"width: 0%;\"></div></a></div></div></div><div class=\"footer-menu-item three\"><div class=\"footer-menu-box\"><div class=\"footer-menu-title\">Information</div><div class=\"footer-menu-list\"><div class=\"menu-link-info\">Email: <a href=\"mailto:info@podlux.com\" class=\"menu-link-item\">info@podlux.com</a></div><div class=\"menu-link-info\">Phone: <a href=\"tel:(121)5685368\" class=\"menu-link-item\">(121) 568 5368</a></div></div></div></div></div><div class=\"footer-bottom\"><img width=\"1179\" height=\"221\" alt=\"Podlux logo\" src=\"https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6aed2e7b90bb60cd6d90a15b_1f06417d50215286899c9f1f76efd97f_Footer%20Logo%20Icon.svg\" loading=\"eager\" class=\"footer-logo\"></div><div class=\"footer-bottom info\"><div class=\"footer-bottom-text\">© Visioned and Crafted by&nbsp;&nbsp;<a href=\"https://flowgenstudio.framer.ai/\" target=\"_blank\" class=\"webflow-link\">Flowgen Studio</a>, Powered By&nbsp;&nbsp;<a href=\"https://webflow.com\" class=\"webflow-link\">Webflow</a><span>&nbsp;· Images designed by&nbsp;</span><a href=\"https://www.freepik.com\" class=\"webflow-link\">Freepik</a></div></div></div></div>"
+  }
+}

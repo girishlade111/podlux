@@ -1,0 +1,117 @@
+{
+  "title": "Blog - Podlux - Webflow HTML website template",
+  "sections": [
+    {
+      "index": 0,
+      "className": "page-wrapper",
+      "textLen": 2103,
+      "textPreview": "About usPodcastsHostPricingBlogBook a CallAbout usPodcastsHostPricingBlogBook a CallRecent EpisodesLatest Article( Creativity )November 10, 2026The Power of a New PerspectiveBook a Call( Technology )N"
+    },
+    {
+      "index": 1,
+      "className": "",
+      "textLen": 0,
+      "textPreview": ""
+    }
+  ],
+  "episodes": [],
+  "hosts": [],
+  "pricing": [],
+  "faqs": [
+    {
+      "question": "How can I listen to your podcast episodes?",
+      "answer": "You can stream every episode directly from the Podlux website, or find us on Spotify, Apple Podcasts, Google Podcasts, SoundCloud, and Pocket Casts new episodes drop regularly.",
+      "iconSrc": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6aed23fe643e646ea6ddd578_Arrwo%20Icon%20FAQ.svg"
+    },
+    {
+      "question": "Can I suggest a topic or guest for the show?",
+      "answer": "Absolutely — we love hearing from our listeners. Send your topic or guest suggestions through our contact page or email us directly, and our team will review every submission.",
+      "iconSrc": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6aed23fe643e646ea6ddd578_Arrwo%20Icon%20FAQ.svg"
+    },
+    {
+      "question": "Do you accept sponsorships or brand collaborations?",
+      "answer": "Yes, Podlux partners with brands and businesses for sponsored episodes and collaborations. Reach out via our contact form with your proposal, and our team will get back to you.",
+      "iconSrc": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6aed23fe643e646ea6ddd578_Arrwo%20Icon%20FAQ.svg"
+    },
+    {
+      "question": "How can I become a guest on the podcast?",
+      "answer": "If you have a story, expertise, or insight worth sharing, fill out our guest application form on the Host page. Our team reviews applications and reaches out to schedule a recording.",
+      "iconSrc": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6aed23fe643e646ea6ddd578_Arrwo%20Icon%20FAQ.svg"
+    },
+    {
+      "question": "Where can I access new episode notifications?",
+      "answer": "Subscribe to our newsletter or follow us on YouTube, Instagram, Facebook, TikTok, and X to get notified the moment a new episode goes live.",
+      "iconSrc": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6aed23fe643e646ea6ddd578_Arrwo%20Icon%20FAQ.svg"
+    },
+    {
+      "question": "How can I contact Podlux for more information?",
+      "answer": "You can reach us anytime at info@podlux.com or through the contact form on our website — we typically respond within 1–2 business days.",
+      "iconSrc": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6aed23fe643e646ea6ddd578_Arrwo%20Icon%20FAQ.svg"
+    }
+  ],
+  "blogs": [
+    {
+      "coverSrc": "https://cdn.prod.website-files.com/6af6ea277677c1a2aa85315d/6af70a3ef6467d07c3b8fcc9_Blog%20Six.webp",
+      "category": "( Creativity )",
+      "date": "November 10, 2026",
+      "title": "The Power of a New Perspective",
+      "ctaText": ""
+    },
+    {
+      "coverSrc": "https://cdn.prod.website-files.com/6af6ea277677c1a2aa85315d/6af709d93020f144022a8584_Blog%20FIve.webp",
+      "category": "( Technology )",
+      "date": "November 9, 2026",
+      "title": "How Can Small Ideas Create Big Changes?",
+      "ctaText": ""
+    },
+    {
+      "coverSrc": "https://cdn.prod.website-files.com/6af6ea277677c1a2aa85315d/6af709a4d81aef46cbac1551_Blog%20Four.webp",
+      "category": "( Business )",
+      "date": "November 10, 2026",
+      "title": "Turning Challenges Into Opportunities",
+      "ctaText": ""
+    },
+    {
+      "coverSrc": "https://cdn.prod.website-files.com/6af6ea277677c1a2aa85315d/6af7097098628af79b8f882d_Blog%20Three.webp",
+      "category": "( Guest Stories )",
+      "date": "November 11, 2026",
+      "title": "The Power of Creativity in Personal Growth",
+      "ctaText": ""
+    },
+    {
+      "coverSrc": "https://cdn.prod.website-files.com/6af6ea277677c1a2aa85315d/6af70930b96dbab9e878e6fc_Blog%20Two.webp",
+      "category": "( Behind the Scenes )",
+      "date": "November 10, 2026",
+      "title": "How Daily Habits Shape Your Future",
+      "ctaText": ""
+    },
+    {
+      "coverSrc": "https://cdn.prod.website-files.com/6af6ea277677c1a2aa85315d/6af707ed794f66222ebd2a1f_Blog%20One.webp",
+      "category": "( Podcast News )",
+      "date": "November 11, 2026",
+      "title": "The Power of a Positive Mindset",
+      "ctaText": ""
+    }
+  ],
+  "testimonials": [],
+  "featured": [],
+  "richHtml": {
+    "episodeDetail": null,
+    "blogDetail": null,
+    "instructions": null,
+    "licenses": null,
+    "changelog": null,
+    "styleGuide": null,
+    "aboutHero": null,
+    "aboutInfo": null,
+    "aboutFeather": null,
+    "aboutJourney": null,
+    "contact": null,
+    "homeHero": null,
+    "homeAbout": null,
+    "homeMarquee": null,
+    "homeGallery": null,
+    "homeNewsletter": null,
+    "footer": "<div class=\"container\"><div class=\"footer-layout\" style=\"translate: none; rotate: none; scale: none; transform: translate3d(0px, 0%, 0px); opacity: 1;\"><div class=\"footer-menu-item-list\"><div class=\"footer-menu-item one\"><div class=\"footer-menu-box\"><div class=\"footer-menu-title\">Main Pages</div><div class=\"footer-menu-list\"><a href=\"/\" class=\"menu-item w-inline-block\"><div class=\"menu-link two\">Home</div><div class=\"menu-line two\" style=\"width: 0%;\"></div></a><a href=\"/about\" class=\"menu-item w-inline-block\"><div class=\"menu-link two\">About us</div><div class=\"menu-line two\" style=\"width: 0%;\"></div></a><a href=\"/episodes\" class=\"menu-item w-inline-block\"><div class=\"menu-link two\">Podcasts</div><div class=\"menu-line two\" style=\"width: 0%;\"></div></a><a href=\"/host\" class=\"menu-item w-inline-block\"><div class=\"menu-link two\">Host</div><div class=\"menu-line two\" style=\"width: 0%;\"></div></a><a href=\"/instructions\" class=\"menu-item w-inline-block\"><div class=\"menu-link two\">Instructions</div><div class=\"menu-line two\" style=\"width: 0%;\"></div></a></div></div></div><div class=\"footer-menu-item two\"><div class=\"footer-menu-box\"><div class=\"footer-menu-title\">Other Pages</div><div class=\"footer-menu-list\"><a href=\"/style-guide\" class=\"menu-item w-inline-block\"><div class=\"menu-link two\">Style Guide</div><div class=\"menu-line two\" style=\"width: 0%;\"></div></a><a href=\"/licenses\" class=\"menu-item w-inline-block\"><div class=\"menu-link two\">License</div><div class=\"menu-line two\" style=\"width: 0%;\"></div></a><a href=\"/changelog\" class=\"menu-item w-inline-block\"><div class=\"menu-link two\">Changelog</div><div class=\"menu-line two\" style=\"width: 0%;\"></div></a><a href=\"/401\" class=\"menu-item w-inline-block\"><div class=\"menu-link two\">Password Protection</div><div class=\"menu-line two\" style=\"width: 0%;\"></div></a><a href=\"/404\" class=\"menu-item w-inline-block\"><div class=\"menu-link two\">404</div><div class=\"menu-line two\" style=\"width: 0%;\"></div></a></div></div></div><div class=\"footer-menu-item three\"><div class=\"footer-menu-box\"><div class=\"footer-menu-title\">Information</div><div class=\"footer-menu-list\"><div class=\"menu-link-info\">Email: <a href=\"mailto:info@podlux.com\" class=\"menu-link-item\">info@podlux.com</a></div><div class=\"menu-link-info\">Phone: <a href=\"tel:(121)5685368\" class=\"menu-link-item\">(121) 568 5368</a></div></div></div></div></div><div class=\"footer-bottom\"><img width=\"1179\" height=\"221\" alt=\"Podlux logo\" src=\"https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6aed2e7b90bb60cd6d90a15b_1f06417d50215286899c9f1f76efd97f_Footer%20Logo%20Icon.svg\" loading=\"eager\" class=\"footer-logo\"></div><div class=\"footer-bottom info\"><div class=\"footer-bottom-text\">© Visioned and Crafted by&nbsp;&nbsp;<a href=\"https://flowgenstudio.framer.ai/\" target=\"_blank\" class=\"webflow-link\">Flowgen Studio</a>, Powered By&nbsp;&nbsp;<a href=\"https://webflow.com\" class=\"webflow-link\">Webflow</a><span>&nbsp;· Images designed by&nbsp;</span><a href=\"https://www.freepik.com\" class=\"webflow-link\">Freepik</a></div></div></div></div>"
+  }
+}

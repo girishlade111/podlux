@@ -1,0 +1,153 @@
+{
+  "title": "Price - Podlux - Webflow HTML website template",
+  "sections": [
+    {
+      "index": 0,
+      "className": "page-wrapper",
+      "textLen": 2403,
+      "textPreview": "About usPodcastsHostPricingBlogBook a CallAbout usPodcastsHostPricingBlogBook a CallRecent EpisodesPlans That FitPremiumPerfect for loyal listeners$9.00/ per MonthAd-free episodesEarly access to new e"
+    },
+    {
+      "index": 1,
+      "className": "",
+      "textLen": 0,
+      "textPreview": ""
+    }
+  ],
+  "episodes": [],
+  "hosts": [],
+  "pricing": [
+    {
+      "name": "Premium",
+      "description": "Perfect for loyal listeners",
+      "price": "$9.00",
+      "period": "/ per Month",
+      "iconSrc": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6aeacc1567ea436a85ae230e_Star%20ICon.svg",
+      "features": [
+        {
+          "label": "Ad-free episodes",
+          "iconSrc": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6aeaca0c24a46ea58e5deffb_Icon%20White.svg"
+        },
+        {
+          "label": "Early access to new episodes",
+          "iconSrc": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6aeaca0c24a46ea58e5deffb_Icon%20White.svg"
+        },
+        {
+          "label": "Exclusive bonus episodes",
+          "iconSrc": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6aeaca0c24a46ea58e5deffb_Icon%20White.svg"
+        },
+        {
+          "label": "Monthly members-only Q&A",
+          "iconSrc": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6aeaca0c24a46ea58e5deffb_Icon%20White.svg"
+        },
+        {
+          "label": "Downloadable episode notes",
+          "iconSrc": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6aeaca0c24a46ea58e5deffb_Icon%20White.svg"
+        },
+        {
+          "label": "Host-read sponsor shoutouts",
+          "iconSrc": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6aeacd3dde1d57b95fea8395_Cross%20Icon.svg"
+        },
+        {
+          "label": "Dedicated sponsored segment",
+          "iconSrc": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6aeacd3dde1d57b95fea8395_Cross%20Icon.svg"
+        }
+      ],
+      "ctaText": "Get Started",
+      "ctaHref": "/contact"
+    },
+    {
+      "name": "Enterprise",
+      "description": "Tailored for brands and sponsors",
+      "price": "$320.00",
+      "period": "/ per Month",
+      "iconSrc": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6aeacc1567ea436a85ae230e_Star%20ICon.svg",
+      "features": [
+        {
+          "label": "Host-read ad in every episode",
+          "iconSrc": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6aeaca0c24a46ea58e5deffb_Icon%20White.svg"
+        },
+        {
+          "label": "Logo placement in show notes",
+          "iconSrc": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6aeaca0c24a46ea58e5deffb_Icon%20White.svg"
+        },
+        {
+          "label": "One dedicated sponsored segment",
+          "iconSrc": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6aeaca0c24a46ea58e5deffb_Icon%20White.svg"
+        },
+        {
+          "label": "Social media shoutouts",
+          "iconSrc": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6aeaca0c24a46ea58e5deffb_Icon%20White.svg"
+        },
+        {
+          "label": "Newsletter feature placement",
+          "iconSrc": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6aeaca0c24a46ea58e5deffb_Icon%20White.svg"
+        },
+        {
+          "label": "Monthly listener performance report",
+          "iconSrc": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6aeaca0c24a46ea58e5deffb_Icon%20White.svg"
+        },
+        {
+          "label": "Priority guest collaboration",
+          "iconSrc": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6aeaca0c24a46ea58e5deffb_Icon%20White.svg"
+        }
+      ],
+      "ctaText": "Get Started",
+      "ctaHref": "/contact"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How can I listen to your podcast episodes?",
+      "answer": "You can stream every episode directly from the Podlux website, or find us on Spotify, Apple Podcasts, Google Podcasts, SoundCloud, and Pocket Casts new episodes drop regularly.",
+      "iconSrc": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6aed23fe643e646ea6ddd578_Arrwo%20Icon%20FAQ.svg"
+    },
+    {
+      "question": "Can I suggest a topic or guest for the show?",
+      "answer": "Absolutely — we love hearing from our listeners. Send your topic or guest suggestions through our contact page or email us directly, and our team will review every submission.",
+      "iconSrc": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6aed23fe643e646ea6ddd578_Arrwo%20Icon%20FAQ.svg"
+    },
+    {
+      "question": "Do you accept sponsorships or brand collaborations?",
+      "answer": "Yes, Podlux partners with brands and businesses for sponsored episodes and collaborations. Reach out via our contact form with your proposal, and our team will get back to you.",
+      "iconSrc": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6aed23fe643e646ea6ddd578_Arrwo%20Icon%20FAQ.svg"
+    },
+    {
+      "question": "How can I become a guest on the podcast?",
+      "answer": "If you have a story, expertise, or insight worth sharing, fill out our guest application form on the Host page. Our team reviews applications and reaches out to schedule a recording.",
+      "iconSrc": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6aed23fe643e646ea6ddd578_Arrwo%20Icon%20FAQ.svg"
+    },
+    {
+      "question": "Where can I access new episode notifications?",
+      "answer": "Subscribe to our newsletter or follow us on YouTube, Instagram, Facebook, TikTok, and X to get notified the moment a new episode goes live.",
+      "iconSrc": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6aed23fe643e646ea6ddd578_Arrwo%20Icon%20FAQ.svg"
+    },
+    {
+      "question": "How can I contact Podlux for more information?",
+      "answer": "You can reach us anytime at info@podlux.com or through the contact form on our website — we typically respond within 1–2 business days.",
+      "iconSrc": "https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6aed23fe643e646ea6ddd578_Arrwo%20Icon%20FAQ.svg"
+    }
+  ],
+  "blogs": [],
+  "testimonials": [],
+  "featured": [],
+  "richHtml": {
+    "episodeDetail": null,
+    "blogDetail": null,
+    "instructions": null,
+    "licenses": null,
+    "changelog": null,
+    "styleGuide": null,
+    "aboutHero": null,
+    "aboutInfo": null,
+    "aboutFeather": null,
+    "aboutJourney": null,
+    "contact": null,
+    "homeHero": null,
+    "homeAbout": null,
+    "homeMarquee": null,
+    "homeGallery": null,
+    "homeNewsletter": "<div class=\"container\"><div class=\"cta-layout\" style=\"translate: none; rotate: none; scale: none; transform: translate3d(0px, 0%, 0px); opacity: 1;\"><div class=\"cta-box-wrap\"><img width=\"49\" height=\"87\" alt=\"Purple musical eighth note icon.\" src=\"https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6aed295d16ce867181b8fb6e_Music%20Icon.svg\" loading=\"eager\" class=\"left-icon\"><img width=\"92\" height=\"66\" alt=\"Orange musical note icon with two connected eighth notes.\" src=\"https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6aed295a04aa34248fa31580_Music%20Icon%20Two.svg\" loading=\"eager\" class=\"right-icon\"><div class=\"cta-info-form-wrap\"><div class=\"cta-title-text-wrap\"><h2 class=\"section-title cta\">Subscribe Today</h2><p class=\"cta-text\">Join thousands of curious minds who never miss an episode. Get fresh conversations, stories, and insights delivered straight to your inbox.</p></div><div class=\"cta-form w-form w-form-loading\"><form id=\"wf-form-CTA-Form\" name=\"wf-form-CTA-Form\" data-name=\"CTA Form\" method=\"get\" class=\"cta-box\" data-wf-page-id=\"6aef1602bb5031610bf0f14c\" data-wf-element-id=\"9d52ee79-a2cd-c838-a5de-cd6825bf1c8d\" data-turnstile-sitekey=\"0x4AAAAAAAQTptj2So4dx43e\" aria-label=\"CTA Form\"><input class=\"cta-input-box w-input\" maxlength=\"256\" name=\"Subscribe-Email\" data-name=\"Subscribe Email\" aria-label=\"Email\" placeholder=\"Enter your email\" type=\"email\" id=\"Subscribe-Email\" required=\"\"><input type=\"submit\" data-wait=\"Please wait...\" class=\"cta-button w-button w-form-loading\" value=\"Subscribe\" disabled=\"\" style=\"background-color: rgb(141, 83, 255);\"><div><div><div></div><input type=\"hidden\" name=\"cf-turnstile-response\" id=\"cf-chl-widget-mibph_response\"></div></div></form><div class=\"success-message w-form-done\" tabindex=\"-1\" role=\"region\" aria-label=\"CTA Form success\"><div class=\"sucess-text\">Thank you for contacting us. We’ll get back to you shortly.</div></div><div class=\"error-message w-form-fail\" tabindex=\"-1\" role=\"region\" aria-label=\"CTA Form failure\"><div class=\"error-text\">Your submission couldn't be completed. Please try again.</div></div></div></div></div></div></div>",
+    "footer": "<div class=\"container\"><div class=\"footer-layout\" style=\"translate: none; rotate: none; scale: none; transform: translate3d(0px, 0%, 0px); opacity: 1;\"><div class=\"footer-menu-item-list\"><div class=\"footer-menu-item one\"><div class=\"footer-menu-box\"><div class=\"footer-menu-title\">Main Pages</div><div class=\"footer-menu-list\"><a href=\"/\" class=\"menu-item w-inline-block\"><div class=\"menu-link two\">Home</div><div class=\"menu-line two\" style=\"width: 0%;\"></div></a><a href=\"/about\" class=\"menu-item w-inline-block\"><div class=\"menu-link two\">About us</div><div class=\"menu-line two\" style=\"width: 0%;\"></div></a><a href=\"/episodes\" class=\"menu-item w-inline-block\"><div class=\"menu-link two\">Podcasts</div><div class=\"menu-line two\" style=\"width: 0%;\"></div></a><a href=\"/host\" class=\"menu-item w-inline-block\"><div class=\"menu-link two\">Host</div><div class=\"menu-line two\" style=\"width: 0%;\"></div></a><a href=\"/instructions\" class=\"menu-item w-inline-block\"><div class=\"menu-link two\">Instructions</div><div class=\"menu-line two\" style=\"width: 0%;\"></div></a></div></div></div><div class=\"footer-menu-item two\"><div class=\"footer-menu-box\"><div class=\"footer-menu-title\">Other Pages</div><div class=\"footer-menu-list\"><a href=\"/style-guide\" class=\"menu-item w-inline-block\"><div class=\"menu-link two\">Style Guide</div><div class=\"menu-line two\" style=\"width: 0%;\"></div></a><a href=\"/licenses\" class=\"menu-item w-inline-block\"><div class=\"menu-link two\">License</div><div class=\"menu-line two\" style=\"width: 0%;\"></div></a><a href=\"/changelog\" class=\"menu-item w-inline-block\"><div class=\"menu-link two\">Changelog</div><div class=\"menu-line two\" style=\"width: 0%;\"></div></a><a href=\"/401\" class=\"menu-item w-inline-block\"><div class=\"menu-link two\">Password Protection</div><div class=\"menu-line two\" style=\"width: 0%;\"></div></a><a href=\"/404\" class=\"menu-item w-inline-block\"><div class=\"menu-link two\">404</div><div class=\"menu-line two\" style=\"width: 0%;\"></div></a></div></div></div><div class=\"footer-menu-item three\"><div class=\"footer-menu-box\"><div class=\"footer-menu-title\">Information</div><div class=\"footer-menu-list\"><div class=\"menu-link-info\">Email: <a href=\"mailto:info@podlux.com\" class=\"menu-link-item\">info@podlux.com</a></div><div class=\"menu-link-info\">Phone: <a href=\"tel:(121)5685368\" class=\"menu-link-item\">(121) 568 5368</a></div></div></div></div></div><div class=\"footer-bottom\"><img width=\"1179\" height=\"221\" alt=\"Podlux logo\" src=\"https://cdn.prod.website-files.com/6acdb92c4ca443dbda08af53/6aed2e7b90bb60cd6d90a15b_1f06417d50215286899c9f1f76efd97f_Footer%20Logo%20Icon.svg\" loading=\"eager\" class=\"footer-logo\"></div><div class=\"footer-bottom info\"><div class=\"footer-bottom-text\">© Visioned and Crafted by&nbsp;&nbsp;<a href=\"https://flowgenstudio.framer.ai/\" target=\"_blank\" class=\"webflow-link\">Flowgen Studio</a>, Powered By&nbsp;&nbsp;<a href=\"https://webflow.com\" class=\"webflow-link\">Webflow</a><span>&nbsp;· Images designed by&nbsp;</span><a href=\"https://www.freepik.com\" class=\"webflow-link\">Freepik</a></div></div></div></div>"
+  }
+}
